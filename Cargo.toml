@@ -1,0 +1,26 @@
+[package]
+name = "pgnum"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Writes and reads numbers with the templates of to_char and to_number of PostgreSQL, such as 9,999.99, FM999.00, S99, 99PR, RN and 9.99EEEE"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/pgnum"
+documentation = "https://docs.rs/pgnum"
+readme = "README.md"
+keywords = ["to_char", "to_number", "postgres", "number", "format"]
+categories = ["value-formatting", "database"]
+exclude = [".github/", "docs/"]
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }

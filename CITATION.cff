@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: pgnum
+abstract: "Writes and reads numbers with the templates of to_char and to_number of PostgreSQL, such as 9,999.99, FM999.00, S99, 99PR, RN and 9.99EEEE"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/pgnum
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"

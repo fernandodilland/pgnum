@@ -1,0 +1,4287 @@
+numeric	-12345	09D90PR	<##.##>
+numeric	1	FM09D9TH	01.
+numeric	-1234567.891	LPLFM99$"x",	 -##$x,
+numeric	52577.4251	9999999Sth9099FM	+5th2577
+numeric	100	FM99G0V90	1,000
+numeric	112	90	 ##
+numeric	3	"y"G"y"0D,"y"0SP	y y 3. y0
+numeric	0.0001	FM99, 9.909S	 .00+
+numeric	9	ththBMI9B	thth 9
+numeric	-1.5	GSGGB	 - 
+numeric	9.5	.MI	. 
+numeric	-123.456	SG9thV90	-###
+numeric	-21	FMth99999D99PL	-21.
+numeric	-1234	"y".	y-.
+numeric	-116326203.9923	99999$99999	 -1163$26204
+numeric	935.5	0,D	 #,.
+numeric	12345	9909.0PR	 ####.# 
+numeric	0.95	9,9	   1
+numeric	0.95	FMFMthFMBSG,D	+.
+numeric	1.25	9	 1
+numeric	12.5	99PLVxCCth"y"	 13+xthy
+numeric	12	LPL9SGCthMI	 +#+ 
+numeric	-2.5	9SG$	3-$
+numeric	9.5	Dx,TH	 .x 
+numeric	9.995	9SGPLSG	#+++
+numeric	-0.5	9xFM0LPR	x<1> 
+numeric	-99	9990L	  -99 
+numeric	-0.5	V9TH9	-50
+numeric	2	PLL	+ 
+numeric	3.3541	L9.9999999999999999999EEEE	 3.3541000000000000000e+00
+numeric	-12.5	90,0D99	 -1,2.50
+numeric	663232562.449	9999FMS999L0B	+####### #
+numeric	12.34	D9	 .#
+numeric	0.95	SPx0	x 1
+numeric	-10	SPB"y"9FM0Sth9	y-10
+numeric	0.5	9D	 1
+numeric	1.25	SG9x	+1x
+numeric	-99	"x"é.999	xé-.###
+numeric	1234567.891	 	 
+numeric	448633	FM0 9099V9S	+# #####
+numeric	-9.5	FM99B.909S	9.50-
+numeric	-710026	9999999009"a,9",FMDSG99	710026a,9,.-
+numeric	100	S9 9999	   +100
+numeric	100	90SPGSPth.	 ##,.
+numeric	9	x"y"	xy
+numeric	-12.34	CV"y"	y
+numeric	0.0001	90,09th	  0,00th
+numeric	52408147.1	x9.99eeee	 5.24e+07
+numeric	-3	Dth	-.
+numeric	13	B9$th	 #$
+numeric	-1000	V"y"	y
+numeric	0.0001	B9	 0
+numeric	12	GG0FM0	12
+numeric	1000	FM0TH99D9099	###.####
+numeric	-99.95	$	$
+numeric	-112	99G9	-11,2
+numeric	-13	$9.S09"z"	$#.##-z
+numeric	-0.0001	DL	 . 
+numeric	1234	SPV9PRx	 # x
+numeric	-99	0thTHPLFMB 	-# 
+numeric	0.95	-90.99	-  0.95
+numeric	324060.44353	99999S99-.9990	 +324060-.4435
+numeric	999	"y"SP.9 xC"y"	y .# xy
+numeric	-1675.240	TH"a,9"99DS09	a,9##.##-
+numeric	-99.5	FM"x"09	x-##
+numeric	0.999	9TH999"x"9PLMI	 ST   x1+ 
+numeric	-99	BV0"y"FM99FM	-#y##
+numeric	1.25	x,SGC	x +
+numeric	-0.0001	S999TH9.99L	    +.00 
+numeric	1	0THTHth	 1STSTst
+numeric	12.50	é0D99	é #.##
+numeric	-0	9B0.BSGFM	0+
+numeric	0.0001	C0	 0
+numeric	-21	th099GBSGth	021,-
+numeric	-0.450	FMé999PL	é0+
+numeric	-10	FM99"a,9"	-10a,9
+numeric	0.0001	DCG 0thG	 .  #,
+numeric	1.25	999SG9D	   +1
+numeric	224655790	FM90099PR	#####
+numeric	-1	FM,90L	-1 
+numeric	-99.5	CBthC9th"y"9	-#y#
+numeric	123.456	FM.	.
+numeric	1.25	"y""y"	yy
+numeric	-1000	 xDthFM	 x-.
+numeric	9.95	0PRVth	 # 
+numeric	-9.995	9.G	-#. 
+numeric	1	 .xMI	 .x 
+numeric	123.456	.xC,9PRTH	 .x # 
+numeric	0.0001	PLSP	+
+numeric	7326519	9.999EEEE	 7.327e+06
+numeric	6332562	MI, 99990	   #####
+numeric	-1	D9	-.#
+numeric	-0.005	,.09FMMI	.##-
+numeric	-99	,0LPLSG.9	 #  -.#
+numeric	999	FM 9x	 #x
+numeric	0.05	CSGBSG	++
+numeric	4000	,9	  #
+numeric	485	PL0.	+ #.
+numeric	-99.95	FMthGPR	
+numeric	5.01293	xrn9	x              v
+numeric	-12.5	é9.99PL	é-#.## 
+numeric	-1	9RNL"x"%	############### x%
+numeric	1289794.5	00D00EEEE x	 1.29e+06
+numeric	2	 S"y"	 y
+numeric	-0.5	$9$VTH9TH9	$ $-50
+numeric	0.999	$9FM99	$1
+numeric	-0.05	9"y"09MI.	 y00 
+numeric	NaN	L	 
+numeric	0.05	9MIGth99L	   th 0 
+numeric	999	9THx	 #x
+numeric	9.5	FM99L9	1 0
+numeric	-2481445	éV999FM	é-###
+numeric	-1000	$FM.999MI	$.###-
+numeric	25287.15	PR	
+numeric	2	TH9	ND 2
+numeric	9999	FMSG99D99th	+##.##
+numeric	0.999	S99"a,9"$	 +1a,9$
+numeric	0.0001	0,09	 0,00
+numeric	99	th,.	  .
+numeric	8.30193443	PL9.99	+ 8.30
+numeric	-100	 CL0V9, 	  -##, 
+numeric	99.5	MIVSGG9	 + #
+numeric	9	thTH0.0999SG"z"	9.0000+z
+numeric	2	FML"a,9"99SG	 a,92+
+numeric	2	,,0x	   2x
+numeric	99.95	-9D090PR	- #.### 
+numeric	-0.5	9,	-1,
+numeric	21	S09999D909	+00021.000
+numeric	0.5	thG0D	  1
+numeric	-9318.43	LrnFM	 ###############
+numeric	-11	9FMMI	#-
+numeric	1000	009thD99	 ###.##
+numeric	21	Dx90	 .x##
+numeric	0	9B9	  0
+numeric	62585.0903	,9D99	  #.##
+numeric	9	 09	  09
+numeric	9	9DCSPG0	 9. 0
+numeric	1	9	 1
+numeric	-100	 S0,Vx	 -#,x
+numeric	-9.995	G	 
+numeric	4000	SGL. L	+ .  
+numeric	2438.3	9999FM$9,9	24$3,8
+numeric	-2	BTHMITH 	- 
+numeric	975898030.3	L	 
+numeric	99	9CSP0THMI0SP	 9TH 9
+numeric	-2469.92200	MIL99D9	- ##.#
+numeric	4000	,RN	 ###############
+numeric	0.5	GCMIx0	  x1
+numeric	99.95	99.9L	 ##.# 
+numeric	-1234567.891	%	%
+numeric	-9.95	999MI	 10-
+numeric	-1.25	SPS9	-1
+numeric	0	LVCxx	 xx
+numeric	0.5	Dth	 .
+numeric	-0.0001	B0.90	 0.00
+numeric	2459.91531	9V9	 ##
+numeric	0.0001	 BPLB0MI	 +0 
+numeric	12.50	-9.0090PL	- #.####+
+numeric	0.00012345	.MIGMI"x"9	.   x#
+numeric	112	.BPL	 .+
+numeric	-2	9"y"	-2y
+numeric	3	9th"y"	 3rdy
+numeric	0	D	 .
+numeric	-100	G0,09.0090	 -1,00.0000
+numeric	-3	 Cx9FMFM"y"0	 xy-3
+numeric	-999	9L9.99PL	-# #.## 
+numeric	9999	090L99S$	099 99+$
+numeric	-112	, FMV	 
+numeric	9.24310	99999TH09990VS	     TH00009+
+numeric	0	%L L	%   
+numeric	12.5	PL9é,D909	+ #é,.###
+numeric	1e20	VPR	
+numeric	-9.99	SG909	- 10
+numeric	-9.99	90L"x"990GD99	 -0 x009,.99
+numeric	-0.95	FM"x"99é999.09	xé-.95
+numeric	1234.5	TH9 .999	 # .###
+numeric	99	G9VPL09G	  9+90,
+numeric	2.5	FM9,99	3
+numeric	2.5	99-,990D09	  -    2.50
+numeric	0.05	9"y"thLC,PL	 0yth ,+
+numeric	53.9	00099,PR	 00054 ,
+numeric	-1.5	TH9SPL	-2 
+numeric	9	FM9SG999D	+9
+numeric	47577	9999.99	 ####.##
+numeric	1234567.891	L,	  
+numeric	99.5	BSP0	 #
+numeric	12.34	9	 #
+numeric	-17890.1	9"x"0990L.99	-1x7890 .10
+numeric	11	PLLSPR9"y"B9SG	+ R1y1+
+numeric	-0.999	9909	  -01
+numeric	0.95	MIFMB	
+numeric	-1	G	 
+numeric	1.5	SPLFMC	 
+numeric	-0.05	SPSGMI	+ 
+numeric	-7	TH9999.99999999999999900S	   7.00000000000000000-
+numeric	9.99	$,.99S	$ .##+
+numeric	1234	FM9G	#,
+numeric	9.99	FM9.9999	9.99
+numeric	0.1	FM9D9990	.1000
+numeric	-0.5	9G0é9	  -0é1
+numeric	2.5	S999L	  +3 
+numeric	1.25	FM9909PR	01
+numeric	90606709.35401	C.9EEEE x	 9.1e+07
+numeric	45.00305	FMTHS9,BD99999999999999999990	+#,.####################
+numeric	12345	9th9DPR	 ##. 
+numeric	123.456	90	 ##
+numeric	3	990FM,MI$	3,$
+numeric	0	0D909	 0.000
+numeric	-10	SPSP09	-10
+numeric	0.999	FMMI99	1
+numeric	-99.5	FMB9S	#-
+numeric	-1234567.891	90TH9	-###
+numeric	0	DPR"x"	 . x
+numeric	1	FM .9999	 .####
+numeric	7	9.eeee	 7e+00
+numeric	12.34	SPL99THSPx	  12THx
+numeric	112	"y"9th9V"y"G	y ##y,
+numeric	36962.31422	90V	 ##
+numeric	-1	999SGx	  1-x
+numeric	9.95	9009B9"a,9"	  0010a,9
+numeric	101	FMBPR	
+numeric	999	C "y".B	 y .
+numeric	12.34	09PR	 12 
+numeric	-0	9G	 0,
+numeric	-0.004	9é-9	 é- 0
+numeric	-123.456	C9.BBTHPR	<#.>
+numeric	9.5	,99.0999	   9.5000
+numeric	-2.5	999FM9PL"x" D9	-2x .5
+numeric	-125650422.245954	9THPRTH	<#>
+numeric	-99	9"y"	-#y
+numeric	-9.95	00D,900	-09. 950
+numeric	1.25	9TH999V9PR	 TH   13 
+numeric	1234567.891	9%RN9L	%############### 
+numeric	-0.1	SP09GS9x	+00,0x
+numeric	-100	SP9xMI9	#x-#
+numeric	11	9G.99PR	 #,.## 
+numeric	12.5	0.99	 #.##
+numeric	2	9	 2
+numeric	-4559827.5	L9.9EEEE	-4.6e+06
+numeric	100	09909.99$	 00100.00$
+numeric	1e20	.FM	.
+numeric	-440577139.23	99999999999	  -440577139
+numeric	2	FM99D	2
+numeric	1234	 L9	   #
+numeric	-9.995	0LS	#- 
+numeric	-0.5	99-D0999	  --.5000
+numeric	17962994.5922194	99TH99FM99	######
+numeric	9.5	FMth9GD	#,.
+numeric	-12.34	VBTH9	-#
+numeric	100	FMPLPL0MICth	++#
+numeric	-0.1	GG99.9	    -.1
+numeric	3285425	9999999999FM	3285425
+numeric	-11	99B0thS	 11-
+numeric	-0.5	th99LSGD90"z"	   -.50z
+numeric	-9.5	D0"z"99	-.#z##
+numeric	-98135944.244	99999FM9.9PR	<######.#>
+numeric	-999	, G	   
+numeric	2.5	S09909.990	+00002.500
+numeric	-0.5	"y",SP0C9DFM 	y-01 
+numeric	9999	99th99LD00	 9999 .00
+numeric	9.95	9SGPLSG	#+++
+numeric	1000	FMVTH9PL	#+
+numeric	0.95	S99TH.9999	  +.9500
+numeric	0.5	PR	
+numeric	10	B B	 
+numeric	-999	 SG9PL9	 -# #
+numeric	1	V9x,	 #x,
+numeric	0.1	SPxL,	x  
+numeric	999	9MI9PL	# #+
+numeric	112	xTH9THS 	x#+ 
+numeric	-86847833.9010043	99éD999	-##é.###
+numeric	-0.5	SG,"x"MI	- x-
+numeric	-1000	FM9PL9990V	-1000
+numeric	55264.22545	9L990	 # ###
+numeric	101.01	FM99.9909	##.####
+numeric	1e20	"x"SG	x+
+numeric	-12345	MIth0,0THMIV	-#,#-
+numeric	-1234	. SG	. -
+numeric	9	9th99FMCSP9	th9
+numeric	123.456	PL09th	+ ##
+numeric	-123.456	0V	-#
+numeric	-10	TH90PRFM	<10>
+numeric	12.34	9PL0L,Bth"y"	 1+2 ,thy
+numeric	-99.5	CD MI00BB,	. -##,
+numeric	123.456	L"y",0Vth	 y  #
+numeric	-9	LC,PR.	  <.>
+numeric	-1234567.891	 FM.	 -.
+numeric	0.05	D9	 .#
+numeric	-21	FM9	-#
+numeric	11	FML	 
+numeric	-1234	"y"09"y""y"SGB	y##yy-
+numeric	1.5	FMTHé999SG.9990	é1+.5000
+numeric	-0.999	FM9V9	-10
+numeric	-9.5	LV	 
+numeric	NaN	D990L	 .### 
+numeric	0.5	SP0DL"y"th9FM0	0. y50
+numeric	77181067.99519525	.99MI	.## 
+numeric	-999	PLBG9SG	  #-
+numeric	-12345	0BLSG 90	# - ##
+numeric	12	FMPL9B 9V	+1 2
+numeric	3	"y"ththth9,	yrdrdrd 3,
+numeric	199481	FM999	###
+numeric	-13	9999L9.99$	   -1 3.00$
+numeric	514	99.9	 ##.#
+numeric	99	xC"y"9 MI9	xy9  9
+numeric	-999	.,GFM00	-.##
+numeric	-0.999	FM9DPR	<1>
+numeric	3	GFM0	3
+numeric	1	0D,PR	 1  
+numeric	-99	 999.99SG	  99.00-
+numeric	-3	.MI	.-
+numeric	112	"y"FMG9G9	y#,#
+numeric	-0.5	MIG	- 
+numeric	1.25	 VPR	 
+numeric	-0.001	%SG9	%+0
+numeric	-99.5	thBV	
+numeric	0.1	THL"y"SP0	TH y 0
+numeric	12.5	"x".90	x .##
+numeric	432832.1495401	FM99"a,9"	##a,9
+numeric	10	."y"	 .y
+numeric	-99	BGC	 
+numeric	-0	099	 000
+numeric	-1	SPPR	
+numeric	100	SP090	 100
+numeric	0.0001	.MI0LFMGPL	.# ,+
+numeric	-63936312	990G"z"D99999999999	-###,z.###########
+numeric	-1234	9 9999D999	  -1234.000
+numeric	-0.5	"y"SP0G9	y-0,1
+numeric	0.05	09	 00
+numeric	NaN	LFMTHD%SFM9	 .%#+
+numeric	9	th9,909D009MIth	   09.000 
+numeric	0.5	SG	+
+numeric	99.5	G99	  ##
+numeric	1234	,.,PL	  . +
+numeric	-12.34	0x9FM99	-0x012
+numeric	-999	 9,"y"GSP	 -#,y,
+numeric	999	FM999V099	99900
+numeric	-9.99	9TH.9PL	-#.# 
+numeric	-123.456	999 SD999	123 .456-
+numeric	-99	FM0Gé99D999S9	0,é99.-
+numeric	67981429.92021459	FM990MIé99	###é##
+numeric	-1	FMB"y"	y
+numeric	958554322	PL-9th0	+- ##
+numeric	-0.5	9C	-1
+numeric	99.5	FMD	.
+numeric	-71	09.99EEEE	-7.10e+01
+numeric	-21	D 	-. 
+numeric	0.004	0,99L	 0,00 
+numeric	-0.0001	xSP09	x 00
+numeric	-2	FMG	
+numeric	-90.5212	90D99PL	-90.52 
+numeric	NaN	S9	+#
+numeric	0.004	SG 	+ 
+numeric	-1234567.891	LRN$L	 ###############$ 
+numeric	123.456	9TH9MI09	 RD1 23
+numeric	485	 LEEEE"x"	 5e+02
+numeric	60079.94215	RNFM	###############
+numeric	-0.95	SGL	- 
+numeric	1.25	CFMCS.	.+
+numeric	58827.9	9999999999 0D999999999999$	       5882 7.900000000000$
+numeric	100	09099	 00100
+numeric	-12345	PRFMTHC	
+numeric	0.005	99D999SG	  .005+
+numeric	123.456	D9	 .#
+numeric	-0.1	xx	xx
+numeric	9	099.99FM	009.
+numeric	1.5	G,,GPRBD	     . 
+numeric	-10	S9SP	-#
+numeric	2	9LthTHL.	 2  
+numeric	-10	FM9$9D99MI	1$0.-
+numeric	1e20	"x"	x
+numeric	8.3313334	L9.99eeee	 8.33e+00
+numeric	-0	FMTH999G$.	0,$
+numeric	-0.95	BD99SG	.##-
+numeric	-3	9,thBFML	-3, 
+numeric	-0.5	VS	
+numeric	-12	G0 FM,SG.SP 	# ,-. 
+numeric	0.00012345	909MI$G,MI	 00 $,, 
+numeric	-1234	S9TH"y"G	-#y,
+numeric	0.05	G99	   0
+numeric	0.005	-9PR	- 0 
+numeric	-10	99V99	-1000
+numeric	-0.0001	0LGMISGTH9	0 , +TH0
+numeric	9.95	FM9PL09	+10
+numeric	-1	909.9	 -01.0
+numeric	3	VCPRPRGV	 
+numeric	-10	CC.0S	.#-
+numeric	-0.05	9PRC	 0 
+numeric	-2	GPRthx,,B"y" 	 x  y 
+numeric	-5114908	9999999909MI99.99999999L09	     51149-08.00000000 00
+numeric	-100	thPL	 
+numeric	-99.95	9$099D9099SG	 $099.9500-
+numeric	485	 V9SPR	  #R
+numeric	-1	PL.	 -.
+numeric	1	0TH	 1ST
+numeric	3	FM9SG00	+03
+numeric	-21	 ,90SP	  -21
+numeric	12.50	 	 
+numeric	1.5	9$99D909PL	 $  1.500+
+numeric	1000	FM0MI	#
+numeric	-685126.99	SG9,V	-#,
+numeric	3	PLB0 LFMPL"y"	+3  +y
+numeric	0.1	xG"y"FM9C C	xy0 
+numeric	-12	FMPL9"x"	-#x
+numeric	-3		
+numeric	-0.999	é9PL	é-1 
+numeric	999	SB9999	 +999
+numeric	772	99999999"x"	      772x
+numeric	-0.0001	"y",B	y 
+numeric	-Infinity	99999999909.99	   -Infinity
+numeric	9.99	PL9,9$D9999	+   9$.9900
+numeric	101	-.PL	- .+
+numeric	999	 9x00FM	 9x99
+numeric	9	09VG0	 00,9
+numeric	-21	,99L	 -21 
+numeric	-2292336.9	999990D009	-######.###
+numeric	-12.5	9th.SG"y"	#.-y
+numeric	-0.0001	9PR"y"FM	0y
+numeric	0.5	9	 1
+numeric	1000	9BTHSPL	 # 
+numeric	-21	FM9,0.99	-2,1.
+numeric	-99	99.99S9	99.000-
+numeric	-0.005	"a,9"99090D990PR	a,9  <000.005>
+numeric	-489878431	099PL	-### 
+numeric	9986	FM ,99D9	 ##.#
+numeric	-12	9,9	-1,2
+numeric	9.95	0x0SPG	 1x0,
+numeric	0.004	FMB9SP	0
+numeric	38.1130943	"a" RN	a         XXXVIII
+numeric	NaN	Gth9TH9	  ##
+numeric	0.95	999é90.99	   é  0.95
+numeric	-1.25	x9C	x-1
+numeric	-99.5	9 .FM	-# .
+numeric	-12.34	SFM	
+numeric	-4185426.333442	FM99$D9999999999999PL9	-##$.##############
+numeric	-2777.590915	FM-	-
+numeric	-1000	.9SGSGFM	.#--
+numeric	2	FMMI990.99	2.
+numeric	0.05	CVSGL0	+ 0
+numeric	0.1	L0SG99	 0+00
+numeric	.5	FM9,90TH	1ST
+numeric	123.456	.9xTH9FMFM	.#x#
+numeric	-3.505343	C9EEEE x	-4e+00
+numeric	4000	0D0	 #.#
+numeric	-0.5	PL9THMIL	 1- 
+numeric	3	SVGG	  
+numeric	12345	0TH9xLG.th	 ##x ,.
+numeric	-12345	FM"a,9"SG	a,9-
+numeric	-1740.1930	x9Deeee	-2e+03
+numeric	1	 S	 
+numeric	0	FM9th	0th
+numeric	101	9999,9.009	   10,1.000
+numeric	-9.5	S$	$
+numeric	123.456	B90LPR	 ##  
+numeric	3	90B9S	 03+
+numeric	0	9SG99G09	 +   00
+numeric	99.5	FM9"z"09PR	1z00
+numeric	-1000	  SP	  
+numeric	-12.50	9999.09PR	  <12.50>
+numeric	-0.5	00PR,	<01>,
+numeric	13790.013090	PLé9GD99	+é #,.##
+numeric	-8885.4294	999FMSG99thD99L	88-85.43 
+numeric	41688.0153	S9DL	+#. 
+numeric	-21	PLB9	 -#
+numeric	0.5	FM99PL990	+1
+numeric	-0.5	TH999.PL99	   -. 50
+numeric	0	CFMSPSGMIC	+
+numeric	0.005	9BV09MI$	 00 $
+numeric	112	SG99"x"9LTH	+11x2 TH
+numeric	-12	999"y"9SGSG FM	1y2-- 
+numeric	4375	FMS99.	+##.
+numeric	1234	SPthth,.SC	 .+
+numeric	-1234567.891	thS0D"x"	-#.x
+numeric	-0.5	09TH0C"y"	-001y
+numeric	-3	,0th	 -3
+numeric	21	0FMD9	#.#
+numeric	12	9"z"09	 z 12
+numeric	4000	SG	+
+numeric	9999	99$	 ##$
+numeric	0	0TH,V"y"SGGFM	0TH,y+,
+numeric	-1.5	SG$99909	-$   02
+numeric	-9	09.909	-09.000
+numeric	0.05	MI9909	   00
+numeric	1.25	thD 9xth	 . #x
+numeric	1234	,MIC0	  #
+numeric	-0.05	thTH0	thTH 0
+numeric	0	L90BTHG	   0TH,
+numeric	9	99V	  9
+numeric	-0.1	LFM 	  
+numeric	-1.5	MI9	-2
+numeric	0.999	S99990	    +1
+numeric	914680885.59	99999,PR	 ##### ,
+numeric	12345	FMMIDGCSPTH	.
+numeric	0.5	9	 1
+numeric	21	thLMI9L0L	st  2 1 
+numeric	-0.5	MIPLx"y"00SG	- xy01-
+numeric	-884286114.52225953	9-9V909	-#-####
+numeric	1.5	x"y"x09999	xyx 00002
+numeric	10	999.9990	  10.0000
+numeric	-9.99	99VTH	-10
+numeric	1234	FM$9D99	$#.##
+numeric	-9.95	C9,9B	-1,0
+numeric	0	SP.MIxC0	. x#
+numeric	12.5	FML9.09	 #.##
+numeric	-1234	90,9"a,9"V	-##,#a,9
+numeric	123.456	PLMIG,0SG SPSP	+   #+ 
+numeric	1e20	90 th 	 ##  
+numeric	-5.12102	FMMI"x"90	-x5
+numeric	1	90 0	  0 1
+numeric	-3	TH09.9C0G"y"	-03.00,y
+numeric	-1.25	999-99SG	   - 1-
+numeric	-112	xPLSGx9	x -x#
+numeric	554.2	999,PR	 554 ,
+numeric	-12.5	0$9"a,9"99D9PR	<0$0a,912.5>
+numeric	1234	DC	 .
+numeric	100	th90FMCPRFMD	##.
+numeric	1.5	SGB0.0	+1.5
+numeric	-9	$9D99	$-9.00
+numeric	1	D	 .
+numeric	-12.5	THD0090	-.####
+numeric	112	G0	  #
+numeric	-8.34	99"x"99.9999	  x -8.3400
+numeric	0.0001	9CFM.BB99	0.
+numeric	9.95	999FM G	10 ,
+numeric	-9.5	TH0G9"y"CSG	1,0y-
+numeric	-9762494.09	99999999TH9099.	     -9762494
+numeric	112	0MI "y"B9	#  y#
+numeric	9.95	.x,	 .x 
+numeric	1	D9SGth 	.#+ 
+numeric	-99	LSG"y"9	 -y#
+numeric	-99.5	th0FMS,D 0G	#,. #-,
+numeric	-9069.0335	TH9990G$9.	 -906,$9
+numeric	-999	,FM9	-#
+numeric	-0	0x 	 0x 
+numeric	-8.523352	S9$0999	 $-0009
+numeric	-1.25	"x"D999	x-.###
+numeric	-1234567.891	0V	-#
+numeric	2.5	"x"	x
+numeric	-0.0001	999.PL	   0+
+numeric	-21	9BSP"y"FMx0S	2yx1-
+numeric	123.456	0THLMID990th	#  .###
+numeric	0.0001	,	 
+numeric	12345	9999S	####+
+numeric	0	G,%9	  % 0
+numeric	-10	0MI0SP	1-0
+numeric	-3190.515	99999999 9-SG	     319 1--
+numeric	-100	BSGFM0G9	-#,#
+numeric	123.456	thC.SG MI,	.+   
+numeric	1000	9D9	 #.#
+numeric	-9.995	"x"PL	x 
+numeric	100	B0SGx	#+x
+numeric	-1000	999	-###
+numeric	9.99	99SFM	10+
+numeric	0.004	THS9 C	TH+0 
+numeric	-9	.PLB090SP9SP	-. ####
+numeric	0	L"x"DSG0	 x.+#
+numeric	74213.219321	99999FM.09PR	74213.22
+numeric	1234	PL$99	+$ ##
+numeric	99.5	SPthLFM0	 #
+numeric	-1	G,SGTHL	  - 
+numeric	-9.995	L	 
+numeric	-1	FM99th99D990	-1.000
+numeric	-10	B B	 
+numeric	NaN	9	 #
+numeric	-3		
+numeric	4149.33	9999999999PR	       4149 
+numeric	1	9"x"V9	 1x0
+numeric	7664755.43140330	909.90	 ###.##
+numeric	0	B,	 
+numeric	-9.5	xCL	x 
+numeric	-2	099th"y"09	-000y02
+numeric	-100	0"y"	-#y
+numeric	100	S0	+#
+numeric	0	9SPRVG	 0R,
+numeric	-999	B0.9	-#.#
+numeric	9.5	"y",S099	y +010
+numeric	13	SGD9999	+.####
+numeric	99.5	9999.9	   99.5
+numeric	-21	0SG	#-
+numeric	-2	SPVthSGC	-
+numeric	0.05	0V9	 01
+numeric	99	FM0L9D9	9 9.
+numeric	-12	FM90"a,9"	-12a,9
+numeric	0.004	9VSPSP	 0
+numeric	683.4329	C9.EEEE	 7e+02
+numeric	123.456	,GMI9	   #
+numeric	-9856595.9434	FMSG9THL9D9999	-# #.####
+numeric	-0.95	9D9TH00	 -.950
+numeric	-11	SG99L	-11 
+numeric	-1.5	L0PLSP	 -2 
+numeric	-12.34	FMxPR,	x
+numeric	9.995	G%%9"x"	 %% #x
+numeric	123.456	0TH0"a,9".09SG	##a,9.##+
+numeric	-0.95	."y"	-.y
+numeric	99.5	9.0PL	 #.#+
+numeric	21	VSCx	x
+numeric	-2	 thx	 x
+numeric	99.5	09FM99	0100
+numeric	-0.004	0909MI, x	0000 , x
+numeric	9021.1		
+numeric	12.50	S9D09	+#.##
+numeric	11	FM9D99PR	#.##
+numeric	128	"a" rnL	a         cxxviii 
+numeric	-0.5	.0thSG	.#-
+numeric	-11	FM0999D999	-0011.
+numeric	-9.995	DSG	.-
+numeric	-11	9SG	#-
+numeric	-1234	thSGSG "y"	-- y
+numeric	-9.95	thSP	
+numeric	-99.5	BBSG	-
+numeric	-1234.5	MI0999.099	-1234.500
+numeric	-101	9999	 -101
+numeric	9.5	9999	   10
+numeric	-99	FM99é.99	-99é.
+numeric	485	L	 
+numeric	9	9B 9MI	  9 
+numeric	-0	FMSPSGB	+
+numeric	-12.34	FM09.999S	12.34-
+numeric	319433720.5501004	x9.99EEEE	 3.19e+08
+numeric	12.5	9CB00	  13
+numeric	-12345	PL0	 -#
+numeric	99	.999PL	 .###+
+numeric	999	SGL0PLTH9FM.	+ #+#.
+numeric	-100	9TH.099TH	-#.###
+numeric	0	GFM	
+numeric	13	"a,9"999$.99S	a,9 13$.00+
+numeric	-1.5	9"y"9S	 y2-
+numeric	85	FMrn9	lxxxv
+numeric	-0	9D9MI9	 .0 0
+numeric	1234.5	FM9MI0	##
+numeric	-0.001	DMI0	. #
+numeric	2379635	FM990.99	###.##
+numeric	1234567.891	S0$$	+#$$
+numeric	12.5	PLSPthD"y"thTH	+ .y
+numeric	221543368	,0	  #
+numeric	-12.5	9 "y"GPR"y"DBB	<# y,y.>
+numeric	-12345	9SGTHxx	#-xx
+numeric	1.5	90SGD900	 1+.500
+numeric	1	th0S9	st+01
+numeric	12	FMSGxCGCD	+x.
+numeric	-9.5	Sth"x"9V90	x -95
+numeric	4000	0	 #
+numeric	1234	SPSP	
+numeric	-123.456	BC,MI	 -
+numeric	-0	SG D0th	+ .#
+numeric	4000	PL	+
+numeric	-0.1	B"y"	y
+numeric	100	FM0$099D	0$100
+numeric	999	SGSGSG.0G,	+++.#,,
+numeric	9.995	9D	 #.
+numeric	-9.95	thC	
+numeric	4000	9TH"x"09"x"	 #x##x
+numeric	-123.456	"y"SG,	y- 
+numeric	112	SP00BSBB	##+
+numeric	12.5	x9FM"y"THL	x#y 
+numeric	112	B,V	 
+numeric	-99	TH9,SG	#,-
+numeric	-99	SPFMMISPx.B9	-x.#
+numeric	-0.1	00SGPL	00++
+numeric	-601813.25313044	FM99.9	-##.#
+numeric	-12345	Sth99	-##
+numeric	0.95	0 S	1+ 
+numeric	-0	SGMI9G	+ 0,
+numeric	-87.5133104	FM0-9 99.9	-0-0 87.5
+numeric	12.50	SGD0th0PL	+.##+
+numeric	1.25	 9S9"y"	  +1y
+numeric	0	FM,	
+numeric	11	,L9DPRTH	   #. 
+numeric	-8118307	09L9.90S	## #.##-
+numeric	12345	"y"LTHx9	y x #
+numeric	1.25	CGSG9MIx9.G	 +  x1 
+numeric	0.1	GTHthGthth9VFM	THththth0
+numeric	-123.456	SP0S9V	-##
+numeric	-784246	099SD999	###.###-
+numeric	101	,99$09	   1$01
+numeric	435959	L9.EEEE	 4e+05
+numeric	-72298531.0135191	09.9eeee	-7.2e+07
+numeric	1000	CBC	
+numeric	-1000	FM$S0TH	$-#
+numeric	-9.95	99D99PR	 <9.95>
+numeric	-12.34	Cx "y"thVC0	x y-#
+numeric	-101	$SG0B"z"	$-#z
+numeric	88177200.10	"a" RN	a ###############
+numeric	21	SG99LL"y",	+21  y,
+numeric	180.405	99"a,9"$.9	 ##a,9$.#
+numeric	21	09TH99D990PL	 0021.000+
+numeric	791046839	999	 ###
+numeric	112	SBD	.+
+numeric	1	,,x	  x
+numeric	32603.02943992	x9.9999999999999999999999999EEEE	 3.2603029439920000000000000e+04
+numeric	-0.0001	FM D99	 .##
+numeric	2782.291	9999999,9	     278,2
+numeric	-0.004	LD	  .
+numeric	99.5	.FMth	.
+numeric	12.34	SGB99D909	+12.340
+numeric	11	FM0S$	#+$
+numeric	123.456	.CCB0	 .#
+numeric	12.34	9G9999D	     12
+numeric	11	L9DPL9L	  #.+# 
+numeric	99	FM9L9D90	9 9.00
+numeric	101	DMI999	. ###
+numeric	1	x 9FMG	x 1,
+numeric	-0.1	CPLTH,0	+TH  0
+numeric	12.50	FM909D00th	12.50
+numeric	-8.45	9999-9999	    -   -8
+numeric	9.995	THL 9PLFM,D	  #+,.
+numeric	-12.5	"y" 	y 
+numeric	-2	PRTH	
+numeric	-13	99	-13
+numeric	99.5	 xSPGVMISGL	 x  + 
+numeric	12.34	é"z"SG909FMéD9PL	éz+12é.3+
+numeric	-0.004	SG9FMB9THth	+0THth
+numeric	0	9999L.9990PR	      .0000 
+numeric	123.456	SPFM PL,9B G	 +# ,
+numeric	99	S0"a,9"00D	+0a,999
+numeric	5851.444	MIMI	  
+numeric	50326866.233435	FM99B.9th9	##.##
+numeric	99.5	S9THVFM"y"09TH	+9THy95TH
+numeric	-3	0V9L0	-03 0
+numeric	1.25	FM,	
+numeric	10	L,9,.SGTHSGL	  #,.++ 
+numeric	-5.90	"a" rn	a ###############
+numeric	13	909DFMPR	13
+numeric	1	0LPRCV"y"	 1  y
+numeric	-10	FM"z"9$DPR	z<#$.>
+numeric	0.33	C0EEEE	 3e-01
+numeric	1000	x9S	x#+
+numeric	1.25	FM99$D99	1$.25
+numeric	1	9PR	 1 
+numeric	11	9D	 #.
+numeric	760070.931241	9	 #
+numeric	12.50	FM	
+numeric	13	90999B.999PR	  0013.000 
+numeric	113	FMS99999	+113
+numeric	-10	FMthDPL99	-.##
+numeric	0.5	90"y"0SGL	 0y1+ 
+numeric	-0.95	BthPL 0x	  -1x
+numeric	9	S99999.9	    +9.0
+numeric	-2.5E3	9L99.9999	-# ##.####
+numeric	-1234567.891	RN	###############
+numeric	-21	CFMTH9PLMI9	2-1
+numeric	0.005	FM00	00
+numeric	1	FMFM"y"MIMI	y
+numeric	-0.05	FM9"x"9	x0
+numeric	-12.34	 xFMB	 x
+numeric	9.5	0990VthSG99	0009th+50
+numeric	-101	MI.	-.
+numeric	-10	9S$	#-$
+numeric	-0.999	99	 -1
+numeric	-12	,MI	 -
+numeric	9.99	$9D	$ #.
+numeric	-21	G0	 -#
+numeric	-3	TH Cth.S	 .-
+numeric	-0.005	9SG0L	 +0 
+numeric	1234567.891	MISG	 +
+numeric	-112	SPSPR 9	R -#
+numeric	-9	GD	 -.
+numeric	-12345	99"y""y"CFM	-##yy
+numeric	838.11	FM9B9G9.S	83,8+
+numeric	112	Vth0	 #
+numeric	-100	B"y".BTHth	y-.
+numeric	9.95	$0D99FM	$9.95
+numeric	-1234	9B,9CD	-#,#.
+numeric	-1	FMthB0.09	-1.0
+numeric	-605268	FM-PL	-
+numeric	11	FM9B.9999	#.####
+numeric	-3	9SP0x9 GVth	 -0x3 ,
+numeric	-12345	0"y"9PL.	-#y# .
+numeric	-73.09	rn	###############
+numeric	1	L9x9	  x 1
+numeric	-99	thSP	
+numeric	14421235.4022	FM090,0.PRth	###,#.
+numeric	-1.5	.B9G9 PRFMFM	<.#,#> 
+numeric	82.12210159	,9	  #
+numeric	12	th9TH9	th 1TH2
+numeric	0.1	thMI9CLth.	 0 
+numeric	2.332553	99S9"a,9"0	   a,9+2
+numeric	-0.5	9$RNTH	$###############
+numeric	-12.5	,0th0FM.	-13
+numeric	-0.0001	,0STH B	 0+TH 
+numeric	0.0001	9999VPL	    0+
+numeric	-9.5	9th9LPR,PRG	<10> ,,
+numeric	-12.50	FM90é99	-0é13
+numeric	-999	SPB,.0	 -.#
+numeric	4000	"x"9PRV	x # 
+numeric	99	FMFM"y"V9th,	y#,
+numeric	42059.319	999999999999099Dth999	           42059.319
+numeric	2	G9th	  2nd
+numeric	0.1	,9 9C9	     0
+numeric	0.004	MI99th	  0th
+numeric	-101	FMPL90 0PLV99TH	-10 100
+numeric	-999	9MI	#-
+numeric	-10	9TH	-#
+numeric	2	99th GS	 2+nd ,
+numeric	-99.5	FM0 09.0990	-0 99.5000
+numeric	12.5	9G"y"99PL	  y 13+
+numeric	-3	0SG SP9CGL	0- 3, 
+numeric	3	FMLé9éD999	 é3é.
+numeric	0.5	PL909-.90	+  00-.50
+numeric	100	MITH9	 #
+numeric	-8851416	"a" rn	a ###############
+numeric	-12	09999D9	-00012.0
+numeric	485	MIG%SG	  %+
+numeric	965602.9595219	09THD99	 ##.##
+numeric	0.0001	CSLGSP	  
+numeric	-9.5	SG	-
+numeric	12	,9FM090	012
+numeric	-0.004	PLFML9LLMIL	+ 0   
+numeric	7060.4	 rn x	 ############### x
+numeric	-21	99,.	-21,
+numeric	1234.5	SFM.	.+
+numeric	-9.5	PL9G	 -#,
+numeric	1.5	SP.FMBSC	.+
+numeric	-9.95	th9G,PLSP9GTH	-1,, 0,
+numeric	0	,"x"FM	x
+numeric	0.5	0C9B	 01
+numeric	-889103.43503219	FMG9.999999	-#.######
+numeric	1000	SG9thL	+# 
+numeric	1234	S9SPGSP	+#,
+numeric	7651110.4292	99,D0900PR	 ##,.#### 
+numeric	-0	D999	 .###
+numeric	10	,9.	  #.
+numeric	-0.95	xL0C,"y"	x -1,y
+numeric	-9.5	999FMthSPD"y"SP	-10y
+numeric	99.5	,MI	  
+numeric	-0.1	99xS9TH"y"9	  x THy+0
+numeric	-100	MI0xSGBC	-#x-
+numeric	0	G0%"x"MI	 0%x 
+numeric	9.95	FM$.S	$.+
+numeric	126932749.092	99999LL9909.0SG	12693  2749.1+
+numeric	1	,SPLCPL9SPMI	  +1 
+numeric	99	PL"y"	+y
+numeric	101	0$D99	 #$.##
+numeric	-99	TH9MIx9FM09	-x99
+numeric	-10	B B9	 -#
+numeric	-3	9.	-3
+numeric	99.5	0%,9	 #%,#
+numeric	-7789848.49020533	9V99	-###
+numeric	1.25	L 0SG,	  1+,
+numeric	101.01	FM9.09PR	#.##
+numeric	1000	9.PL	 #.+
+numeric	-1234567.891	PL	 
+numeric	0.1	C0,FMSPRS9SP	+0,R0
+numeric	Infinity	xRN	x###############
+numeric	-99	L9DTH0	 -#.#
+numeric	-999	,C,	  
+numeric	12.34	0B	 #
+numeric	NaN	"x"	x
+numeric	1	, D9990	   .####
+numeric	0.005	FM,9th00PR	th00
+numeric	9	FM"x"	x
+numeric	1.25	9,99"a,9".MI9909"z"	   1a,9. 2500z
+numeric	0.94992	 RN	               I
+numeric	0.95	DSG9SP	.+#
+numeric	-0.1	SV9"y"C	-1y
+numeric	4000	00LDTHG	 ## . 
+numeric	123.456	FM$9909,0SG	$12,3+
+numeric	-1000	FM09D999	-##.###
+numeric	0.05	VSG 	+ 
+numeric	1.5	FM9PLG,99D9	+1.5
+numeric	1	909D099	  01.000
+numeric	0.999	FM90V000	0001
+numeric	1000	SPFM990MIL.	### .
+numeric	99.95	FMS099,9.9"z"990	+009,9.9z500
+numeric	1234	FM0B	#
+numeric	-0.004	9D90th	  .00
+numeric	3	LPLTH000GSP9	 +RD 000,3
+numeric	12.34	9PRFMVPR	#
+numeric	123.456	90FM	##
+numeric	-111.304544	999999999"a,9"D99	      -111a,9.30
+numeric	1e20	 00PL0.FMSG	 ##+#.+
+numeric	-3	0BSPSP	-3
+numeric	1.5	SG999G9MI9D	+      2
+numeric	499176.99221535	FMPR	
+numeric	1000	 BLSG	  +
+numeric	-0.95	9V9Gx	-10,x
+numeric	21	x9.9eeee	 2.1e+01
+numeric	-9.99	FMé90999.99	é-0009.99
+numeric	-0.999	"z"FM90,9thD90SG	z0,1.00-
+numeric	0.95	xV	x
+numeric	12	9GSPTH9PR,	 1,TH2 ,
+numeric	9	FM90VPL90	0+90
+numeric	0	DBFM	.
+numeric	12.50	,9	  #
+numeric	1000	 LSP 	   
+numeric	-61611061	FM999th	-###
+numeric	-10	S99"a,9"9L	 -1a,90 
+numeric	1.25	999xB090G	   x 001,
+numeric	-9.95	90BTHD99	 -9.95
+numeric	0.5	FM 9MI$9	 $1
+numeric	-9	xTH	x
+numeric	531948	"a" rn	a ###############
+numeric	100	"y"thGFM9	y#
+numeric	12	.G,0MI	.  # 
+numeric	100	LL09xPL.Cth	   ##x+.
+numeric	0.0001	FM	
+numeric	1234	TH0MIMI99D9	#  ##.#
+numeric	-9.5	FM99$0.09MI	$9.5-
+numeric	-0.0001	MISGSG	 ++
+numeric	-9.95	9FM	-#
+numeric	-123.456	SG.0SG9PR"y"B	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	1.5	Dx90VxSP	!cannot use "V" and decimal point together
+numeric	12.50	PLS"x"	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	9.995	SS"x"	!cannot use "S" twice
+numeric	99.5	GEEEEEEEE$	!cannot use "EEEE" twice
+numeric	0	THDxD0 	!multiple decimal points
+numeric	3999	SGEEEEMI"x"	!"EEEE" is incompatible with other formats
+numeric	12.50	$EEEE$thV	!"EEEE" must be the last pattern used
+numeric	-9.995	9,0S,,S	!cannot use "S" twice
+numeric	NaN	SG$LPRVLMI	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	-9.95	PLS09Bth0	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	0.1	.0PR9PRPLFM9	!"9" must be ahead of "PR"
+numeric	9.995	"x"RNFMS	!"RN" is incompatible with other formats
+numeric	10	  0SPS.9S	!cannot use "S" twice
+numeric	3999	RN9$90SG0	!"RN" is incompatible with other formats
+numeric	0.5	9S9L0 VPRL	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	112	9LSV CTHMI	!cannot use "S" and "MI" together
+numeric	2	FMGSS	!cannot use "S" twice
+numeric	12.50	MIth 0EEEE"x"THTHFM	!"EEEE" is incompatible with other formats
+numeric	1234	VFMG9.	!cannot use "V" and decimal point together
+numeric	-1234567.891	EEEES0TH FMDPR.	!"EEEE" must be the last pattern used
+numeric	NaN	"x"SG9S0th"x"Dth	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	9	PRMIFM90	!"9" must be ahead of "PR"
+numeric	0.00012345	RN90EEEERN0 %	!"RN" is incompatible with other formats
+numeric	-0.05	SSPPL.DVSG9	!cannot use "S" and "PL" together
+numeric	10	PRPLFM9CS	!"9" must be ahead of "PR"
+numeric	-1234567.891	SLTHRN90%VPR	!"RN" is incompatible with other formats
+numeric	0.1	 SP .SMI	!cannot use "S" and "MI" together
+numeric	-1	VV9EEEETH	!"EEEE" is incompatible with other formats
+numeric	-0	D99D9,.FMx	!multiple decimal points
+numeric	-12.34	9PL S9	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	99	SP9...SG	!multiple decimal points
+numeric	3999	GPL0LD0THPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	1234	DPRthS"y"0 	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	1	$0EEEETH	!"EEEE" must be the last pattern used
+numeric	2	.thMIxV9THSG"y"	!cannot use "V" and decimal point together
+numeric	9.95	SGx9PR,	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	1.25	S99TH,PLV	!cannot use "S" and "PL" together
+numeric	-3	PRMI0S"y" ,L9	!"0" must be ahead of "PR"
+numeric	21	PR,.BB9	!"9" must be ahead of "PR"
+numeric	4000	PR.9SLPLL	!"9" must be ahead of "PR"
+numeric	0.5	 "x"THRN00THthG	!"RN" is incompatible with other formats
+numeric	-1.5	VSPPR9MI	!"9" must be ahead of "PR"
+numeric	-2	 . V9SPVG	!cannot use "V" and decimal point together
+numeric	99.5	DEEEES,PLVG	!"EEEE" must be the last pattern used
+numeric	99.5	thGthVSGSGD	!cannot use "V" and decimal point together
+numeric	1	0VD0GTHGPL	!cannot use "V" and decimal point together
+numeric	0.05	V9 "y"D9xPR	!cannot use "V" and decimal point together
+numeric	0.00012345	EEEE9th.,V"x""x"	!"EEEE" must be the last pattern used
+numeric	-1.5	0TH0LV0SGD 	!cannot use "V" and decimal point together
+numeric	NaN	EEEEth9	!"EEEE" must be the last pattern used
+numeric	4000	9FMEEEERNMI	!"EEEE" is incompatible with other formats
+numeric	-0.004	9D"y"9PR9	!"9" must be ahead of "PR"
+numeric	-3	.S S	!cannot use "S" twice
+numeric	1000	V 90D9PL	!cannot use "V" and decimal point together
+numeric	0.00012345	PREEEEPL."x"9 9RN	!"EEEE" is incompatible with other formats
+numeric	12.50	RN00MI 0.MIPR	!"RN" is incompatible with other formats
+numeric	99.5	D99RN"x"TH,	!"RN" is incompatible with other formats
+numeric	12	SS9x0	!cannot use "S" twice
+numeric	12	0thPR0	!"0" must be ahead of "PR"
+numeric	10	SGCD.	!multiple decimal points
+numeric	4000	EEEERNDRNV	!"EEEE" must be the last pattern used
+numeric	12.34	VTHMI.	!cannot use "V" and decimal point together
+numeric	0.1	9DPLDDTH00TH	!multiple decimal points
+numeric	-999	MIFMCL B0PR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	9.5	0LTH"y"PR09	!"0" must be ahead of "PR"
+numeric	123.456	."y"PRBPRthMI.0	!multiple decimal points
+numeric	0.00012345	9THTH99.PLEEEE	!"EEEE" is incompatible with other formats
+numeric	9.995	RNEEEEPRPRS0%	!"EEEE" is incompatible with other formats
+numeric	-0.0001	BSP9 S THPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	0	S9GTH0SG9C,	!cannot use "S" and "SG" together
+numeric	-12.5	 S9S9.DTH	!cannot use "S" twice
+numeric	0.1	PR99MIPLthG90	!"9" must be ahead of "PR"
+numeric	-1.5	0xDGSPVSSPV	!cannot use "V" and decimal point together
+numeric	9	DLG9DxxSG	!multiple decimal points
+numeric	-1	.MIPRS0PLthG9	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	-9.95	MI 9.Bth9"y"S	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	-1234	VPRCFMPR9	!"9" must be ahead of "PR"
+numeric	9.95	9FMB"y"SD"y"MI	!cannot use "S" and "MI" together
+numeric	10	SLDxthxSGD9	!cannot use "S" and "SG" together
+numeric	-9.95	x.LFMCD	!multiple decimal points
+numeric	12.50	RNRN%SPLPL	!cannot use "RN" twice
+numeric	9.995	PLTH."x"DGEEEE9G	!multiple decimal points
+numeric	12345	09MIMICFMPRDPL	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	NaN	"x"PRMI9RN	!"9" must be ahead of "PR"
+numeric	1	EEEE$EEEE$	!cannot use "EEEE" twice
+numeric	-9.995	DDVPLTH	!multiple decimal points
+numeric	1e20	SV.	!cannot use "V" and decimal point together
+numeric	0.004	G9DV	!cannot use "V" and decimal point together
+numeric	-0.05	SSPFMPR099	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	123.456	"y"SSVVSP	!cannot use "S" twice
+numeric	-12.34	B"y"SPR SGxPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	-12	9x9SMIBPR	!cannot use "S" and "MI" together
+numeric	-0.001	TH.thS%MI	!cannot use "S" and "MI" together
+numeric	0.00012345	,"x"PLSGS000	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	10	PLPR9MI.SP9,	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	0	0th,MIMIEEEESG9V	!"EEEE" is incompatible with other formats
+numeric	-0.05	PRB,9	!"9" must be ahead of "PR"
+numeric	0.5	G 9MIFM9PR 	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	-1234	PL0.S	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	-0.0001	9V9SD	!cannot use "V" and decimal point together
+numeric	0.1	SP9PRFM0"y"SP99	!"0" must be ahead of "PR"
+numeric	0.0001	PRS	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	-1	thFMPLTHMIMID0S	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	100	9.DS	!multiple decimal points
+numeric	-112	SG 9PR"y"9V	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	1000	DthVPL9L	!cannot use "V" and decimal point together
+numeric	0.00012345	.MI$S$	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	9.95	thSGS9x9	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	9.95	SGx0PRV	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	-10	,., THDthTH	!multiple decimal points
+numeric	-11	LLMIMI9PR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	-11	D.	!multiple decimal points
+numeric	9.95	LSPSC9SGMI9	!cannot use "S" and "SG" together
+numeric	1234	"y"xD9SP.FM	!multiple decimal points
+numeric	1234567.891	THSGG$MIPRG	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	100	V00SG9S x	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	1234	"y"0xPR9G	!"9" must be ahead of "PR"
+numeric	NaN	EEEE00MI0"x"VSG	!"EEEE" must be the last pattern used
+numeric	4000	L.9%SGFM,MIPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	0.5	.B9SGx.	!multiple decimal points
+numeric	12.5	VD..	!cannot use "V" and decimal point together
+numeric	-21	"y"MI"y"0 ,PRFMTH	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	10	CBMIFMGPRx	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	21	FM.GDMIFM"y"9V	!multiple decimal points
+numeric	0	thSMI%09%9$	!cannot use "S" and "MI" together
+numeric	9.995	PLFM0.PR.MIV,	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+numeric	4000	9FMEEEE	!"EEEE" is incompatible with other formats
+numeric	-0.95	 99 DSV0	!cannot use "V" and decimal point together
+numeric	4000	9EEEEEEEEL"x"0VMI0	!cannot use "EEEE" twice
+numeric	9.5	09 VPRCSP9PL	!"9" must be ahead of "PR"
+numeric	-999	9SG.thSGVB	!cannot use "V" and decimal point together
+numeric	0.05	,0FMSGS	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	-99	90L FMS S	!cannot use "S" twice
+numeric	-12.5	DL,FMPR09	!"0" must be ahead of "PR"
+numeric	1	PR9 S9PLMISG9	!"9" must be ahead of "PR"
+numeric	-9.995	S%$RN.0th	!"RN" is incompatible with other formats
+numeric	-1234567.891	THVS9MI"x"TH G	!cannot use "S" and "MI" together
+numeric	112	PRSG"y"TH0C	!"0" must be ahead of "PR"
+numeric	11	00 DSGGthPLD	!multiple decimal points
+numeric	0.0001	G.MI,9th.,,	!multiple decimal points
+numeric	123.456	.V	!cannot use "V" and decimal point together
+numeric	0.95	thLPL0S.	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+numeric	-0.0001	9PRth9PR	!"9" must be ahead of "PR"
+numeric	485	RNDth	!"RN" is incompatible with other formats
+numeric	-9.995	GV09V.$0	!cannot use "V" and decimal point together
+numeric	10	SC"y"FMMIFMMI"y"SG	!cannot use "S" and "MI" together
+numeric	-0.5	Sx9PLthMI9	!cannot use "S" and "PL" together
+numeric	1000	99x0V9D"y"	!cannot use "V" and decimal point together
+numeric	4000	EEEE.EEEE 99RNTHTH	!"EEEE" must be the last pattern used
+double	-0.006299188709302945	LRNth	 ###############
+double	-0	L9.9EEEE x	-0.0e+00
+double	-4995.5	09.9999999999999999999999999EEEE	-4.9955000000000000000000000e+03
+double	6346.683427394985	L.9EEEE x	 6.3e+03
+double	-5867.0	FM99.9909S	##.####-
+double	-Infinity	9,99FM9.PLTH	-#,###.
+double	Infinity	 rn x	 ############### x
+double	1.7976931348623157e308	FMG9V9	##
+double	-407.6	FM.0999	-.####
+double	-9.622347815037662e+19	999999999FMS D	######### .-
+double	-4.6	SG9FM9"a,9"D999	-4a,9.6
+double	-0.5	,9thPR"x"	 <0>x
+double	-1075.75	xrn x	x############### x
+double	-0.0	9.EEEE	-0e+00
+double	597.25	9 D990	 # .###
+double	602103.0188	99"x"9G	 ##x#,
+double	-779.2	FM,9TH9099	-779
+double	-9517424552851.44	9999FMS	####-
+double	485	,	 
+double	99.5	Gth0"x"FMSG.	#x+.
+double	-275.845	99999é9-.9	   -27é5-.8
+double	265104.042706	00D00EEEE	 2.65e+05
+double	0.0028	99999999999999FMD9S	0.+
+double	-9.406593907672346e+16	"x"9L	x-# 
+double	381.65	99.	 ##.
+double	-278.4375	FM"x"9B999.90MI$	x278.44-$
+double	1.201	SG90G99	+ 0,01
+double	1550.75	FMB09	##
+double	-886.5	FMMI9"a,9"99	-8a,986
+double	2748.0	PL90D9099	+ ##.####
+double	-79279.0	99999L	-79279 
+double	NaN	999999999FM"a,9"9"a,9"PR	Naa,9Na,9
+double	55046674.35770459	999FM 	### 
+double	0.0152	FMS990.99	+0.02
+double	-9.995	0PL0,TH	-1 0,
+double	-408.3317	999999999999FM"x"9"x"90.099	x-4x08.332
+double	0	09.EEEE	 0e+00
+double	2.5409395815371117e+17	999990	 ######
+double	0.81885	09.999EEEE x	 8.188e-01
+double	-439.53	90FM.9PR	<##.#>
+double	285.9	999999999999PL	          286+
+double	-0.0	FM9999.9999999999999	-0.
+double	-74269.75253	999	-###
+double	89929.986081	99999999990 90	         899 30
+double	0.00012345	MI."x"9GSG9$	 .x#,+#$
+double	0.0	MIMIFM-	-
+double	9.408	9999999999PL999TH	          +   9TH
+double	0.00012345	RN"x"G	###############x 
+double	65113.83943	999th99D99	 65113.84
+double	0.556	PL"x"0 D09	+x 0 .56
+double	316.7	99SGD0	##+.#
+double	2.8868240208316642	9MI99"x"9."z"	    x3z
+double	0.5	99999999FM9"x"9V0	x0
+double	-89274.7	x9.99999999eeee	-8.92747000e+04
+double	-80855.48577952084	09.999EEEE	-8.086e+04
+double	-821214.547	S$9	$-#
+double	-27.10557	C9DEEEE	-3e+01
+double	8.189321705269336e-08	999FM9B-.90	-.00
+double	-4.2372662117734696e+16	"x"9thV90	x-###
+double	-0.0	99090D99999999PL	  -000.00000000 
+double	8155.570809272035	x99eeee	 8e+03
+double	0.42	C0D00EEEE x	 4.20e-01
+double	-58.371451	9EEEE x	-6e+01
+double	440.9	0-	 #-
+double	-10255.84268280868	990	-###
+double	605318.78961	909é90D990MI9	###é##.### #
+double	403.347	 rn,	           cdiii 
+double	-52.1875	099eeee	-5e+01
+double	738464083413.3389	099B9GD9099S	####,.###+
+double	226.76435	99999999909V999	         226764
+double	-21.0	999999099MI	      021-
+double	0.149	TH99é.9	  é .1
+double	0.0	é.MI	é. 
+double	0.9776	Lrn9	               i
+double	53.125	0.	 #.
+double	0.5	.	 .
+double	2024.7129	FMD9S	.#+
+double	790.7	999999999FMMIG9	79,1
+double	0.00012345	S.L	.+ 
+double	6.343963623753804e-06	MIth$0th	 th$0th
+double	-65058.672963	FMS99.09	-##.##
+double	-668.7	9"x"th99FM09	x-669
+double	0.000995	FMS9 9D9999999999999999999999	 +.000995
+double	526.557543	999999SG9thé0	     5+2thé7
+double	12.50	V%$	%$
+double	761230.357898	999999999$$999TH	       761$$230TH
+double	5.589	09.999eeee	 5.589e+00
+double	137.3	99990S	  137+
+double	346.0	SG99"z"9.9099FM	+34z6.00
+double	-35.67	9999.99S	  35.67-
+double	0.0745	999999FMS90.	+0
+double	0.9683	9 PL909$.9999999	  +  00$.9683000
+double	-0.00326	"a" RN,	a ############### 
+double	-0.001423	L9.99EEEE x	-1.42e-03
+double	0.0	99PLPL	  0++
+double	-0.07	990.999999990MI	  0.070000000-
+double	-582.0	-G99.SG	- ##.-
+double	0.461	"a" rnSP	a ###############
+double	11719.7114	99EEEE	 1e+04
+double	0.0011309234889660003	99999999999PLMI	          0+ 
+double	12.50	THD%%FM%9thPR	.%%%#
+double	99.5	%L	% 
+double	-1234567.891	th9,SG$PLG	#,-$ ,
+double	-0.34	FM9	-0
+double	5.976	90DSG	 6+
+double	-151.05	FMRNSP	###############
+double	865.0	G0$99VFM0L	0$865 
+double	0.0	,FM09G.99PR	00,.
+double	9.995	9 	 # 
+double	1665.0	xRN	x         MDCLXV
+double	-2149.0	S099D9099	-###.####
+double	-8718926671.510519	 rnSP	 ###############
+double	0.7	99999B99SG0	       +1
+double	NaN	0PL.9"x"%9	 #+.#x%#
+double	NaN	%09MI	%## 
+double	-695482938.9353398	90999	-#####
+double	-542583870.52988	0,.9PL9PL	-#,.# # 
+double	769.0	L0EEEE x	 8e+02
+double	-0.14	FMLS	 
+double	-8.0072	9DS9	8.0-
+double	-1234567.891	G$EEEE%	-1e+06
+double	1e300	999999999FM99TH	###########
+double	485	L00.%9TH	  ##.%#
+double	20827.9	 rnL	 ############### 
+double	-474.8125	FMMI0999	-0475
+double	17.375		
+double	-0.004	FM99 GD99	-0 .
+double	-0.0	9990$0	   -0$0
+double	7.776023706302757	9999999999SG-9.990	          +-7.776
+double	2.599	09	 03
+double	4000	9$$MI 09	#$$  ##
+double	-51.75	FM090SG	052-
+double	3599968487917555.5	S.099	.+
+double	9758.3848	999"x"99	  97x58
+double	-221.7	FM9é9"a,9"0PR	<2é2a,92>
+double	9.73174595195027e+18	0EEEE	 1e+19
+double	-0.5962	C0EEEE x	-6e-01
+double	24.9699	00D909S	24.970+
+double	242.625	99S99909L	    +243 
+double	-Infinity	0EEEE x	 #.####
+double	-420.9	"a" rnL	a ############### 
+double	-43372745.096351914	999FM99D99	-#####.##
+double	-53.7	9999999999FM9	-54
+double	-2.364402645329626e+18	 $0.$	 $-#.$
+double	4.98	 RNth	               V
+double	186.4	éS	é
+double	-76.058228	9LL	-#  
+double	47.2	FMSG9."z"	+#.z
+double	0.1	FMS9	+0
+double	0.00098	99999999999FMth9.09	.0
+double	-4.6507	999	  -5
+double	-617.4375	999-.99PR	<617-.44>
+double	-0.33	99999FMPR	<0>
+double	-41773.54704	"a" rnth	a ###############
+double	-317.5	SG,D9999	- .####
+double	1035.5	FM909th9,.L	1036, 
+double	7274.41213	09999"a,9"S	07274+a,9
+double	966.8	FM99009D999999999999999999PL	966.8+
+double	4557036.789691948	FMS09$-	+##$-
+double	0.5	.	 .
+double	7.881	999990B999PRL	      0008  
+double	0.00012345	99EEEE	 1e-04
+double	-957.9807	9	-#
+double	-0.0028	9999FM0999.99"z"	-0000.z
+double	1.764	990 PR	   2  
+double	-2376.3	99999999999	       -2376
+double	-83.358	999$9th99 0D	   $  -8 3
+double	0.1377590951245906	xrn9	x###############
+double	-0.0019027227510796997	99FM,90éD9$	-0é.$
+double	-91.7	9990D	  -92
+double	0.001	99$.99999999999999"z"	  $ .00100000000000z
+double	1e300	9thTHPR	 # 
+double	0	999999999PL999	         +   0
+double	-0.00031985751073724725	9D99TH	 -.00
+double	-794.0935	999999FM,,PR	<794>,,
+double	-397.875	9D99999999999999999	-#.############
+double	1234567.891	9	 #
+double	4791.27435	FMrn9	###############
+double	0.6226199683792966	,é9FM	é1
+double	7.89	0.9EEEE	 7.9e+00
+double	5055075809877.6875	9.00	 #.##
+double	0.0006	FMrnth	###############
+double	-427.9375	FM$G999	$-428
+double	-56381.88	99999999999$9.90	       -5638$1.88
+double	-350.90879	99999,.909	  -350,.909
+double	67082.13996354873	"x""x".99	xx .##
+double	4533.62	L99EEEE	 5e+03
+double	6791.7037	FM"a,9"BPR	a,9
+double	-0.5749493418459284	FMé0S	é1-
+double	26609.713	99999999999.0FM0	26609.71
+double	1953772182894437.8	9	 #
+double	-128.302	th9G9L	-#,# 
+double	-17.95	09.00TH99	-17.9500
+double	-0.93022	SFM99$	-1$
+double	0.0	99999999999,.909PR	             .000 
+double	-591.625	999999B9.9999999999999999090	    -591.625000000000
+double	801142.8	rnL	############### 
+double	NaN	MIMI	  
+double	-9737.14569	FM9TH9TH99	-9737
+double	-921.7	RN x	############### x
+double	25.542	990FM9,S	26+,
+double	-103.7	9$-SG0999	 $--0104
+double	0.576199	00S	01+
+double	19.4	99FM"x",D9990	19x,.4000
+double	5.304934192893079	09.99eeee	 5.30e+00
+double	-0.5	9,99V999	    -500
+double	0.001	FMrn	###############
+double	-0.0	B$9	$-0
+double	-0.058	00EEEE	-6e-02
+double	-438.1	RNth	###############
+double	-82.4	FMSGéTH0	-é#
+double	7.194707070817403e-07	09.eeee	 7e-07
+double	0.0006	9EEEE	 6e-04
+double	1234567.891	9th	 #
+double	-0.01	PL99 9éth	    -0é
+double	-136511185.66863963	09999GPR	<#####>,
+double	-472.0	,9999SGD999	  472-.000
+double	0.0	9$é99D9L9	 $é   .0 0
+double	3604.734066	99999999999FM.th99PR	3604.73
+double	0.32	9PLSG90D099	 ++ 0.320
+double	-1.69208200529557e-06	MI9.9999999999999999990099	- .00000169208201
+double	-0.0924760279325672		
+double	1e20	V	
+double	-8.801	C.9EEEE x	-8.8e+00
+double	-1.261	xRNL	x############### 
+double	684.92457	09G .99	 ##, .##
+double	-0.0	999999999909S9TH	          -000
+double	-9.995	9%	-#%
+double	-1	$L FMG.	$  -.
+double	0.5	$	$
+double	66667.881	99999	 66668
+double	1	0G	 1,
+double	-0.9	FMB .99S	 .##-
+double	112.7	99999990990TH	        0113TH
+double	1e15	99FMS999"a,9"99	+#####a,9##
+double	-0.001	"x"MI.0	x-.#
+double	617.8461078544422	L9.999EEEE	 6.178e+02
+double	36.625	L09L9	  03 7
+double	-9.995	SG0	-#
+double	-610.0625	999999999MI"a,9".9TH	      610-a,9.1
+double	1234567.891	$	$
+double	5528.361842	9999999909PR	       5528 
+double	-9358.087283942312	99D99PL	-##.## 
+double	68.35112128197719	999999MI99.99	       68.35
+double	53434.6094	FM99GthD999999999999	##,.##########
+double	397.125	FM0,B9D	#,#.
+double	9.995	%0GS%V	%#+,%
+double	392483.1306354604	MI99,	 ##,
+double	-0.00096	00D00EEEE	-9.60e-04
+double	0.5	0FMS,	0+,
+double	-70.1	C99eeee	-7e+01
+double	12.50	 	 
+double	-0.000892	"a" rn,	a ############### 
+double	0.004	9999999FM,990S	0+
+double	1234567.891	9 PLGMITH	# +, 
+double	9.995	,99th$G	  10th$,
+double	NaN	9PLV	 #+
+double	-144.8479512515768	9 9Bth	-# #
+double	-4.509	00EEEE	-5e+00
+double	3999	TH0DG99FM0L	#.### 
+double	Infinity	xRN x	x############### x
+double	-4670.0	9.9999999999999999999999EEEE x	-4.6700000000000000000000e+03
+double	-4.846497479004503e+18	99LD999	-## .
+double	-722.0	x9EEEE	-7e+02
+double	-188857.0	099LGSG	### ,-
+double	5.166	09V9	 052
+double	0.0	G0thFM	0th
+double	330737.8527	9999999999 FM$99.S	3307 $38+
+double	1	SPR 	R 
+double	-4862.5	FM99B.9	-##.#
+double	0.0	FM99B9thSG.99	0+.
+double	-1233.625	FM999"a,9" L	-###a,9  
+double	8703.212269856464	90.99	 ##.##
+double	-67.95684553915305	99999999999999B9DS	             68-
+double	-1652892652621453.8	9999MI990é"x"99D99"z"	####-###éx##.z
+double	0.0	FMLB0.09	 0.0
+double	NaN	VPL	+
+double	-916.7	,09-90.MI	 09-17-
+double	-7592.636	9999B.999S	7592.636-
+double	270539682.6359039	xrn	x###############
+double	8183.7	999999999th09.09	        8183.70
+double	2406.75	MI9$99	 #$##
+double	1652.0	thPL99V990	+ #####
+double	139.5	FM09,é0PR	14,é0
+double	0.4	MIMI999th99.999999999999999999$	       .40000000000000$
+double	1e-300	"a" rnth	a ###############
+double	-0	FM9.9999PL	-0.
+double	0.0008293723632026789	9.999EEEE	 8.294e-04
+double	4764.4	9"a,9"0909.999	 a,9 4764.400
+double	-1460652.979392507	99999-DL	-#####-. 
+double	-0.0006	99999LFMPL90L9D	 -0 0
+double	48681.85653	"x"SG990D99	x+###.##
+double	-973.79379	99"x"9"x".	-97x4x
+double	123456789012345.6	RN	###############
+double	-7.241535339031394e-07	FMé099V9PL	é-0000
+double	485	$%	$%
+double	-8.934697613420356e-05	SG909	- 00
+double	-4727.5	9thFM9	-##
+double	-0.003	FM"x"99D999	x-.003
+double	3999	V0%"x"9S	+#%x#
+double	-1622.0	999999999999FM9V9	-16220
+double	12.50	99	 12
+double	6.640727963662769e+16	MIL9	  #
+double	-2791.54584	9FM$PR	<#>$
+double	0.001	99999999-9999.09PR	        -     .00 
+double	-348.4	9eeee	-3e+02
+double	-131.25	999	-131
+double	1	.	 .
+double	7.056	FMRNFM	VII
+double	654903415589.6107	LRNSP	 ###############
+double	57.25	9999-TH999.999MI	    - 57.250 
+double	1.522684354426529e-06	FM9B.99MI	0.
+double	9.412	9FMMI,99th.09	9.41
+double	-1234567.891	FM	
+double	5e-324	FMS99	+0
+double	-7.426	C9.99999999999999999999eeee	-7.42600000000000015632e+00
+double	0.0008	FM 9	 0
+double	3.27321	9.	 3
+double	-9.995	GV09	 -##
+double	-5000.4	xrn x	x############### x
+double	5144851.456543384	999999999999S99"x"FM99	+51448x51
+double	9.995	0 0	 1 0
+double	28817517935.78311	90.09	 ##.##
+double	-41882.99	FM9	-#
+double	-8.548	G9,D99999	 -8,.54800
+double	55.1	0"a,9"	 #a,9
+double	-8.871092890952492e+18	MI09éD9999	-##é.
+double	-46525.493	9"a,9".009	-#a,9.###
+double	661.25	FMS99999D09	+661.25
+double	461911.1	FM99.PL	##.+
+double	-381.602	9999999FM 9$D909	-38 1$.602
+double	0.5	MI009TH0FM	000TH0
+double	0.6966078821834749	99D99	   .70
+double	-528.142	x99EEEE x	-5e+02
+double	-8727271898556.47	 S	 
+double	-1013.5	FMthPL9D9999999999099	-#.###########
+double	0.008215	GGSG9D	  +0
+double	782434.0316	099DthSG9	###.+#
+double	9028838912.9851	FMRN	###############
+double	87.53	9999999"a,9"9909D$0909	       a,9   87.$5300
+double	8899112745.620152	0.9EEEE	 8.9e+09
+double	-7.419637527377165e-07	9L99	   -0
+double	-1.921380597760982e+17	FML0D9PL	 -#.
+double	-645.179008482007	 RN x	 ############### x
+double	3.313	90thL9D9PR	  0 3.3 
+double	-1597.0	 RNSP	 ###############
+double	-0.0	99999999999999"a,9"9D999S	              a,9 .000-
+double	56.95537	rn,	           lvii 
+double	0.0006	FM$9G	$0,
+double	-48.0652	FM9éPL0	-4é8
+double	-0.07	90DS	 0-
+double	-145.6145	99D99SG	##.##-
+double	1e-300	S0"a,9"9L	+0a,90 
+double	-0.0022084156054727956	x9.EEEE x	-2e-03
+double	920.5	FMRN	CMXX
+double	-0.001	90PL"x"GMI%"x"SG	 0 x,-%x-
+double	-227.18305	TH90S	##-
+double	40.21	 rnSP	              xl
+double	0.0	09.999EEEE	 0.000e+00
+double	0.0	G.0PL	  .#+
+double	424.625	FMth99"x"0.999	42x4.625
+double	444.1	RN,	         CDXLIV 
+double	457.01993	C.9EEEE	 4.6e+02
+double	0.0	999MI99$D9999999999	      $.0000000000
+double	-471332.99543	999999	-471333
+double	-0.001	DththFM9FM	-.#
+double	-94353639022729.55	éL999D9999999999999999990090	é -###.#
+double	4345438151408103.0	9FM999"x"99$SG	####x##$+
+double	8.718410903309373e+16	x0D00EEEE x	 8.72e+16
+double	448.07	 RNL	        CDXLVIII 
+double	-1	TH"x""x"	xx
+double	-393.5	9.99EEEE	-3.94e+02
+double	-9801.269	9999999999th9.99999999999999990	       -9801.26900000000
+double	485	V 	 
+double	284.8	rn	        cclxxxv
+double	2.236059	999.9S	  2.2+
+double	8.494	FM99BPR	8
+double	-939.5	LRN	 ###############
+double	-32176.0	"z"9-"x"99D999	z-#-x##.###
+double	333.25	9THL9DFM9999	# #.####
+double	12.50	%0MI 9L%09	%0  0 %12
+double	0.0	x0eeee	 0e+00
+double	-9.995	 "x"0$MI"x"	 x#$-x
+double	-0.861	L9BD	 -1
+double	196.5	000.99th	 196.50
+double	1234567.891	V	
+double	53.4375	MI0,9"x"D9999TH	 5,3x.4375
+double	1160.0	LRNL	            MCLX 
+double	-494.8	09.999999999999999999999999eeee	-4.948000000000000113686838e+02
+double	477.35	LRNth	        CDLXXVII
+double	-0.5	PL9LFM	-0 
+double	-140216501777638.22	FM0B$90V9	-#$###
+double	-152.5	FM09	-##
+double	-2.2718	9.99EEEE	-2.27e+00
+double	7306219141276613.0	9FMth99DS09	###.+
+double	6505488.227382122	9999999990PLthD999999999999999	    6505488+.22738212
+double	-0.0	9	-0
+double	147.9375	9999"a,9"$D9099	  147a,9$.9375
+double	-0.0009838121189820763	PL-999$9TH.9999999999999999999	 -   $ -.00098381211898
+double	-0.1	99S99909.0	     -00.1
+double	4.7061773705199926e-08	C9.EEEE x	 5e-08
+double	-0.043	99999999999FMPRL	<0> 
+double	-7.654497819665399e-05	9999999999999D0FM9L	-.0 
+double	NaN	0909	 0NaN
+double	-800.9	9,D99	-#,.##
+double	-0.0978	"a" RN9	a ###############
+double	1181.0	999999999999LéD90	         1181 é.00
+double	0	FM,,	
+double	-550.9176	FM99 S	##- 
+double	830.1	99MI9-D9909SG	83 0-.1000+
+double	1.7976931348623157e308	9999999999FM99.0909	############.
+double	-0	99,99PLTHV9$	      -0$
+double	-1234567.891	9L9PL	-# # 
+double	-1043.0	B9L9V	-# #
+double	0.0	99999999999G9D9	              .0
+double	1e-300	999999999999, 9	               0
+double	-2.995	C9.9999EEEE	-2.9950e+00
+double	209.68	9999D9990	  209.6800
+double	123456789012345.6	9999999S9THL.	+######## .
+double	-19565.246867	09THL.99999999999999999999S	## .##########-
+double	0	"x"."x"G%9	x .x %#
+double	5335.469886161049	FM99D09L	##.## 
+double	-3791596.5888980986	999999"z"	-######z
+double	3350.0	999FM"a,9"$.99S9	###a,9$.###+
+double	-60779.788	FMSG9990	-####
+double	1	$FM	$
+double	-9.38992734640122e+18	09eeee	-9e+18
+double	-451.3125	999990.9999	   -451.3125
+double	-84897573212.47844	SGL999	- ###
+double	-1.3554509261653869e+19	00EEEE	-1e+19
+double	669.0	9,PRFM	#,
+double	737.6	FM99099th	738th
+double	-1.0	x.9EEEE	-1.0e+00
+double	-732067.3139138842	99999FMDS99	#####.##-
+double	-49596.96	FMMI9"a,9"-	-#a,9-
+double	6.55182	L.9EEEE	 6.6e+00
+double	314.125	C9.99EEEE	 3.14e+02
+double	-4806.40708472672	L9.999EEEE	-4.806e+03
+double	-327.4	"a" RNL	a ############### 
+double	NaN	9,099V09	   00NaN
+double	-594134567.4718726	9é9MI	#é#-
+double	360.0	90 9	 36 0
+double	-9.2364	9.PR	<9>
+double	99.5	99FM"x"S"x"FMth	##+xx
+double	135.05	"x"09090.99999999FM	x00135.05
+double	345.0	Lrn	          cccxlv
+double	3.903273705268273e-06	9B	 0
+double	42335.51	909"x"D9999$	 ###x.####$
+double	1.9054765213589597e+17	FMrn	###############
+double	-1.080052697512801e+18	FM99990.99	-#####.
+double	-3957.0	0"x"0999B	-0x3957
+double	-0.001	9	-0
+double	0.00024	099.99999999999999999	 000.00024000000000
+double	-651480.0058	PL,	  
+double	-0.3406499147169477	999999L,9TH	        -0
+double	-Infinity	FM,9PL9	-##
+double	-0.0	99	 -0
+double	-9560.176994961084	9"x"9099.999999999999999999990th	 x-9560.17699496108
+double	-7274.2463	FM99,99$0DL	-7,27$4 
+double	5.356	9FMS990	+5
+double	5e-324	999 L9	      0
+double	3999	LRN	       MMMCMXCIX
+double	2760.0	C9Deeee	 3e+03
+double	6.611	99999999999.9099	           6.6110
+double	0.00012345	 %9.LPL	 % 0 +
+double	-6.66481893531106e-07	FMMI09V990TH	-00000
+double	9.995	0	 #
+double	693.2	999999999999 0FM.PL	69 3+
+double	2.3883046896317417e-07		
+double	3999	9	 #
+double	123456789012345.6	FMRN9	###############
+double	0.002114	9B9,9.0SL	    .0+ 
+double	1067.75	999999FMS99999	+1068
+double	2277.8412	99999999999FM-SG,	2278-+,
+double	629.61733	9999999999FMPL9"x"V9MI99TH	62+9x617TH
+double	-832304.608425	FMSGL9.99	- #.##
+double	1e300	FM999THé	###é
+double	-970.0	999999999FM0,0G99D99999999999999990L	-0,9,70.000000000000 
+double	1.0348204437679697e-08	99SGD	 0+
+double	32.991829	RNL	         XXXIII 
+double	-0.381	09DEEEE	-4e-01
+double	433.6	x9.9EEEE x	 4.3e+02
+double	719.288	999PL	 719+
+double	-15116.715	FM0"x"	-#x
+double	0.00012345	PLL"x"	+ x
+double	-0.0	9999FM99909"x"D09PR	<00x.0>
+double	4.701553287384774e-08	99999FMGD999999909SG	.000000047+
+double	156.4	FM99-9.99999999999999099	15-6.400000000000
+double	5e-324	MI9999.9999999999999990FM0	.00000000000000
+double	-59749.73713	FMPLMI099"a,9"	-###a,9
+double	0.5	TH9%	TH 0%
+double	929.6	FM99G99.099PR	9,29.6
+double	7.389702862179104e-07	x0D00EEEE	 7.39e-07
+double	-6.3766	99999.9PR	    <6.4>
+double	807.3950289623452	FM$999D09SG	$807.4+
+double	603.0	L99EEEE x	 6e+02
+double	-32.76468889267641	99	-33
+double	-308776086772.2451	C0EEEE	-3e+11
+double	2196.5	RNSP	        MMCXCVI
+double	702.6	99EEEE	 7e+02
+double	-0.0	FM99-9.99	--0.
+double	-637.0	99999999LFM	-637 
+double	32.1	0PL99th9.	 0+032
+double	3356.5	9FM909"z"99	33z56
+double	0	99999999FM9MI9999D99	0.
+double	0.04705	909	  00
+double	-4687609566624.418	9999999999"a,9"99$.9	-##########a,9##$.#
+double	Infinity	9.9eeee	 #.#####
+double	5.377660750153836e+19	 VFM0	 #
+double	-0.06064	RN,	############### 
+double	3012383254038.222	9$.9999	 #$.##
+double	-0.939	B"a,9"TH	a,9
+double	-0.001	$FMG,999th9	$-0
+double	28577217942672.938	 RNth	 ###############
+double	464.5625	0FM9"x"099	00x465
+double	-9.995	thPLG	  
+double	-5.5	FMrnth	###############
+double	2.743	0th9.9099	 02.7430
+double	-2390.75	FM99MI	##-
+double	-0.96	09.999EEEE	-9.600e-01
+double	8659073237675932.0	99999MI	##### 
+double	-6.7	x.9EEEE	-6.7e+00
+double	0.0	th9S9	th +0
+double	795.5	9,	 #,
+double	3515.0	9 9SL	# #+ 
+double	-6748177284183.128	éL9BD	é -#.
+double	-2936.5	9D0009	-#.####
+double	-9.205196	,FM990.909PRth	<9.205>
+double	-245.75	S9099V	 -246
+double	372.125	$999	$ 372
+double	-1.2163	"a,9"FM"x"	a,9x
+double	-0.0	9990"x"th9DL9S	   0x0. 0-
+double	2.143	999999999999"z"90	            z  2
+double	-366.15	S9.9999	-#.####
+double	830.7	9PL	 #+
+double	-8.869993391220521e+19	"a" RNSP	a ###############
+double	-462.55	FM0999.99SG9th	0462.55-
+double	753335.8116	99D099SG	##.###+
+double	-2.8	9999999FMS90990	-0003
+double	625175.2377070701	0"a,9"D90	 #a,9.##
+double	0.0067	xRNL	x############### 
+double	326.5	D9999999999999999999	 .############
+double	0.0	999999999999MI999,B.9	                 .0
+double	-2.7	FMS,9"z"	-3z
+double	522.375	FM90099D09	0522.38
+double	1124.625	9	 #
+double	-76622.80712	9999FMS99999"z"	-76623z
+double	244.56832	999th9D0999PL	  244.5683+
+double	6.965121544103532e+16	"x"9,.9999S	x#,.+
+double	185027.0	FMrnSP	###############
+double	12.50	PLFM9	+#
+double	87913.2	LRN	 ###############
+double	342.1875	999999$9LPLTH	     34$2 +ND
+double	8.797	FM999PL0$	+9$
+double	98.0	999999	     98
+double	-469.375	999999999999909,	            -469,
+double	-618.5	9"a,9"9.09	-#a,9#.##
+double	38752.0	L0eeee	 4e+04
+double	588.0	L9DEEEE	 6e+02
+double	12.50	 G9FMMI"x"	 #x
+double	1074.5	9EEEE	 1e+03
+double	99.5	."x"$$,	 .x$$ 
+double	-0.29459	09EEEE	-3e-01
+double	-4720.5	RNFM	###############
+double	-284.5625	99D9	-##.#
+double	-93147.705	90FM.909PLTH	-##.###
+double	-Infinity	L99eeee	 ##.####
+double	-9.995	PLD%SG	 .%-
+double	8.28753641720982e+18	999	 ###
+double	-0.0	990"x"	  -0x
+double	5e-324	090	 000
+double	392543963.47431	99	 ##
+double	-36200531.33666985	99EEEE	-4e+07
+double	8.88426	C9.999999999999eeee	 8.884260000000e+00
+double	4.2471632967830744e-05	99999999FM $9	 $0
+double	0.0077	0th,DS	0,+
+double	-592.50237	"a" rn	a ###############
+double	-51285138.72014442	9,99L.99FM	-#,## .##
+double	-255.4	x0EEEE	-3e+02
+double	40.72182	9FMé9.9	4é0.7
+double	-0.27094204485152606	9V0	 -0
+double	0.07032	MISGth00,90D09	 +00,00.07
+double	8.774	S00,.99999999999999990	+08,.77400000000000
+double	0.816144	x9.99EEEE x	 8.16e-01
+double	-5.068742565447073	99D9990	 -5.0687
+double	-0.008	0EEEE x	-8e-03
+double	8502.1	xRN9	x###############
+double	90723.10539	9G99	 #,##
+double	-3310.0	xRN	x###############
+double	76264.0	"a" RNSP	a ###############
+double	201.9375	MIPL,DTH	 + .
+double	99.5	9SG,99FM	1+,00
+double	51.19048	999S999-0é9	      -+5é1
+double	-42.24	L9.999EEEE	-4.224e+01
+double	3.283	 RN,	             III 
+double	-0.0	9,.PR	<0,>
+double	499.375	99999,	   499,
+double	50400.207031139034	FM 0090	 ####
+double	-9.995	th0L$FMV	-# $
+double	-0.5	9	-0
+double	-0.5	thV	
+double	0.01547	99999990D999999999999999S	       0.01547000000000+
+double	4000	thV%90	% ##
+double	1440.882205	99999MI99TH	   14 41ST
+double	9.001484113080096e+17	FM9999	####
+double	90283.9	FM"x""x"PR	xx
+double	0.886562	FM.9	.#
+double	6921.0	Sthth9,0	+#,#
+double	-612.0	9.99EEEE	-6.12e+02
+double	331.8	9FM"a,9"PR	#a,9
+double	-103.3	FM"x"é0.99999999990999	xé-#.############
+double	347.6875	FMrn	cccxlviii
+double	2348.0	00D9SG	##.#+
+double	-6.096389085730088e+17	C9.999eeee	-6.096e+17
+double	616.5	9.EEEE x	 6e+02
+double	43.375	99999999,	       43,
+double	-6126.542	909,-D999999999999999999099	-###,-.###########
+double	2274.0	999999999$.9	      2274$.0
+double	-30313.616013899657	9DEEEE	-3e+04
+double	-175.7	9999999FM0	-176
+double	485	LG%DPL	  % .+
+double	-0.0004990026928790468	99.99999999999999999909PR	  <.00049900269288>
+double	151.4	FMMI99099D99999990099"z"	151.400000000z
+double	2.299654173648291e+16	999999999999FM"a,9"$9.909	############a,9$#.
+double	-95233682978584.92	99	-##
+double	-5.23	9999999999FMé99D9S	é5.2-
+double	-9405.215519	.9EEEE	-9.4e+03
+double	12.50	L	 
+double	0.00749	099	 000
+double	0.07113796150552891	9999FMSG	0+
+double	-2.3126011973432492e+16	FM0L"z"	-# z
+double	3.95387	FM099PR	004
+double	-347.0	99999999999990V9	           -3470
+double	-91672.4	.9EEEE x	-9.2e+04
+double	-0.0	FMG999L9S	 0-
+double	1	D	 .
+double	541.5	9TH0,.9SG9$	##,.#+#$
+double	52558.0	999999FMD9999PL	52558.+
+double	108.5625	 PL	 +
+double	-0.0437	 rn	 ###############
+double	-0.5	V9MI	5-
+double	-0.00043	"a" rn,	a ############### 
+double	184.375	99990	   184
+double	-0.00047015787006346053	S.90	.##-
+double	-9.9	999999S99D	      -10
+double	-155.5	9-MIMI	#---
+double	-9924.73	FMS	
+double	361340.40043	FM99,-PR	##,-
+double	-8387.184	999999999999FM999	-8387
+double	-0.0001	9999,0.9999999FMPR	<0.0001>
+double	-54734.292	990	-###
+double	-366.25	9FM9S	##-
+double	297437852253237.25	0LFM.99PLTH	# .+
+double	247.4375	999999999999G0"x"	           24,7x
+double	-0.0036	FM0,D9099	-0,.0036
+double	-1	9L	-1 
+double	-Infinity	MI9099.9SG0	-####.#-#
+double	-32641.521761537584	909S	###-
+double	471.8	MI9999$9.909	   47$1.800
+double	487.5	,99999BS	   488+
+double	354.7	 RNth	           CCCLV
+double	-1806.0	9999FMSTH9$D0999	-1806$.0
+double	94431.87597977927	FM99.999999999990	##.##########
+double	687.25	L9.999eeee	 6.872e+02
+double	3999	thG9TH	  #
+double	67699.88	999999999B.90	     67699.88
+double	0.5	9$%D%9	 $% .%5
+double	-0.01	FMPL9900	-00
+double	901.5841412588088	99999999999thMIth	        902nd nd
+double	449.75	999999999,9D	        45,0
+double	20.76833	LrnFM	 xxi
+double	-0.00417	999FM"a,9"9S9é."z"	a,9-0éz
+double	-1234567.891	%EEEE	-1e+06
+double	974644436404.5101	99999999	 ########
+double	-1388.0	99"x"990D99MI	 1x388.00-
+double	-0.0007	9999FM099TH0 9	-0000 0
+double	0.00067	0,D099	 0,.001
+double	688.437528033159	MID90	 .##
+double	1e20	EEEE	 1e+20
+double	-7.562762338103948e-05	SG-909	-- 00
+double	1e-300	99"x"99.	  x  0
+double	-43436.6	SG 999TH.90	- ###.##
+double	0.0	C0EEEE	 0e+00
+double	379217.3888	BthD999999999999999999L	 .######### 
+double	0.0	999FMSG9,TH.99	+0.
+double	3.8361552303390244e+18	99999999é999.9999900SG	########é###.+
+double	10.0	"a,9"9990$D99999999999	a,9   10$.00000000000
+double	6177.743307286248	9"a,9"00	 #a,9##
+double	777694.887575	D09	 .##
+double	0.0	999999909909	        00000
+double	-0.03886	9999S999	      -0
+double	529.4	FMRN9	DXXIX
+double	491.85	999999SG99-99	      + 4-92
+double	8132.9	"a" RN9	a ###############
+double	-0.276	0BD99	-0.28
+double	-185.15	C9.999EEEE	-1.852e+02
+double	7.989933413187391	00D00eeee	 7.99e+00
+double	-0.6784	99999999"a,9"L90$	        a,9  -1$
+double	4605.5	FM9THS999	+4TH606
+double	-0.0147	th"x"9S.	x0-
+double	485	0	 #
+double	191581531294026.56	C.9EEEE	 1.9e+14
+double	1681.0	9é,0D9FM9L	#é,#.## 
+double	0.32604	-9L.TH9PR	-   .3 
+double	0	TH9V9$	TH  0$
+double	55625.56	STH999	+###
+double	1	 	 
+double	-0.0004	RN	###############
+double	-4627.5	x9EEEE	-5e+03
+double	20.0	0B9$9	 02$0
+double	5.8854549775219e+16	"a" RN	a ###############
+double	546.25	FM9.9999S	#.####+
+double	394.1	999999999990999D9PR	            0394.1 
+double	-81.0	"a" RNL	a ############### 
+double	494.875	9.EEEE	 5e+02
+double	50.74116	 RNFM	 LI
+double	-0.0	L9.999999999999999EEEE	-0.000000000000000e+00
+double	2.96633	9FM9,0D9990	2.9663
+double	479.0	09DEEEE	 5e+02
+double	9.111783	09.EEEE x	 9e+00
+double	0.06	90099V990FM	0000006
+double	558.9	rnth	           dlix
+double	-1093.5	LRN9	 ###############
+double	50848.2	SG9D9	+#.#
+double	9.995	L9RN	               X
+double	0	rn x	############### x
+double	-0.0	99999Sth9D9	      -.0
+double	56.0	FM"x"L	x 
+double	0.55	00EEEE	 6e-01
+double	574.07	0,S	#+,
+double	-0.4292114443089059	99D09	  -.43
+double	129.125	0MI999.99"z"	0 129.12z
+double	-383.3	xrnFM	x###############
+double	7.85312	0999S	0008+
+double	-1995.5	99999999999FMS9	-1996
+double	485	0 	 # 
+double	0	FMPL"x"FMSG	+x+
+double	-9.301	 rnL	 ############### 
+double	-872694.7	9999FM90909TH	-872695
+double	59.55	FMS,V0	+#
+double	-408.847	FM99THMI	##-
+double	-1.344	999990V0MI9FM	01-3
+double	324.8125	FM9.0990	#.####
+double	355.25	9999999999999999DFMMI99	355.25
+double	434.25	9"a,9"	 #a,9
+double	289.2821	FM999TH99D90	289.28
+double	1074.75	9.999eeee	 1.075e+03
+double	1.7976931348623157e308	09.eeee	 2e+308
+double	-0.001	FM	
+double	2580105734895488.0	9999	 ####
+double	-348.7	99FM99PR	<349>
+double	123456789012345.6	FM."z"	.z
+double	1232.875	S0thL9D9FM9	+# #.##
+double	9.884	 rn9	               x
+double	-0.0	9999999090.999PR	       <000.000>
+double	-5.8991186600195826e+19	09099.999	-#####.
+double	588.375	FM99"x"9G9S9D99"z"	x+5,88.38z
+double	13384.3	99999999"z".	    13384z
+double	0.00012345	D9$PR"x",	 .# $x,
+double	8.74	999999999MI$999TH-.99999	          $  8-.74000
+double	425.7	99,00	  4,26
+double	-0.086912	9999FMMIB9	-0
+double	729158.817433	09.999EEEE	 7.292e+05
+double	248.625	MI.FM909	.###
+double	32.3628	LRNFM	 XXXII
+double	-299.8125	999 DPR	<300 >
+double	-3.295	99999999999,,9.0909SG	             3.2950-
+double	4000	G0MI9TH"x"L	 # #x 
+double	1e-300	0th90	 0th00
+double	0	90FMTH999D9999999999999999	0000.
+double	1234567.891	%,	% 
+double	-1234567.891	0"x"EEEE	-1e+06
+double	-271.375	FM99999.0	-271.4
+double	8.614	FMSG MI9D9999999999999$	+ 8.614$
+double	3999	"x"9$.,SGTHG	x#$. + 
+double	2441.75	L9.99999eeee	 2.44175e+03
+double	5.0	L0EEEE	 5e+00
+double	3999	0$TH$	 #$$
+double	-78.55	0999 0	-0007 9
+double	0.00054	S99D99	  +.00
+double	-0.1	rnFM	###############
+double	NaN	V%  99"x"PL	%   ##x+
+double	-7964377.362638975	x0D00EEEE	-7.96e+06
+double	0.074016	999999999th999D09	             .07
+double	1869.5	xRN9	x       MDCCCLXX
+double	-0.0	0	-0
+double	3977.5	9.99EEEE	 3.98e+03
+double	5.6155197534872237e+17	99999FM999D99PR	########.
+double	485	%"x"	%x
+double	12.50	LV"x"	 x
+double	12.50	9V$S	#+$
+double	5.0	 rn	               v
+double	-0.05576	999.0PL	   -.1 
+double	0.00024053809794967408	PL 099thD99	+  000.00
+double	86770.69418974624	FMTH 99"a,9"	 ##a,9
+double	-0.5	,	 
+double	-0.283796	S9D"z"	-0z
+double	-0.001	THMI$SG,9"x"FM9	-$-x0
+double	12.50	V	
+double	-5.300573315199497e-07	FM90,99D90	-0,00.00
+double	677.0	99EEEE	 7e+02
+double	741.7	rn	        dccxlii
+double	855561.139218	é9,0D9	é #,#.#
+double	-4101.79	Lrn,	 ############### 
+double	7296530367.044478	FMRNFM	###############
+double	9.995	GFM9	#
+double	-49970671114243.65	9-9 99.th	-#-# ##.
+double	6910.0	999999999FM99.PL00	6910.+00
+double	-0.0019821083474497623	FMrnL	############### 
+double	0.660041	99999999999FMSG9	+1
+double	-5.831	00EEEE	-6e+00
+double	-9620.77087	9.999EEEE x	-9.621e+03
+double	9.284329521980798	S990	  +9
+double	99.5	"x" MI0 0	x  # #
+double	0.0629	D	 .
+double	86.55	x0D00EEEE	 8.65e+01
+double	-3.894247553305217e-06	D9S	.#-
+double	-369.45	9PLFM9$	-##$
+double	-0	xrnSP	x###############
+double	-7893.084105	PL9é9.9"z"	 -#é#.#z
+double	0.0	.9S$	.#+$
+double	12.50	0%	 #%
+double	1.0	909D9099	  01.0000
+double	-0.0	99999V9PR	     <0>
+double	-9.995	PR	
+double	0.00015	999999999999FM99V909PLTH	000+TH
+double	-0.500764	SGL90TH09	-  001
+double	0.0027	PL99G .90	+     .00
+double	-1234567.891	$MIFM	$-
+double	-49152.7	FM0"a,9".	-#a,9.
+double	-361568.295385	L,D	  -.
+double	-6.386	999999999900,9V990	          -00,0639
+double	-181.477	SGFM999.9999	-181.477
+double	590.0	9FM	#
+double	0.033596	9999999999999$9.SG9	             $ .+0
+double	0	th9%	th 0%
+double	-0.007	"a" rnL	a ############### 
+double	0.0	FM999.99PL	0.+
+double	-1234567.891	V$$	$$
+double	2510.0	,th00PR	  ## 
+double	-8.294948913834618e-06	PRth	
+double	-290.55	FMrn9	###############
+double	3170546.536532566	9999999S,.9	3170546,.5+
+double	-53845402023189.7	L0D00EEEE x	-5.38e+13
+double	927502.780721	999999,PL	 927503,+
+double	0.5	0	 0
+double	-1385.25	9"x"V9	-#x#
+double	57.85	09Deeee	 6e+01
+double	49399.4117	99999999999FM9SG9099D99$	4+9399.41$
+double	-0.071	FM99th$0D990PR	$<0.071>
+double	3612.5	C9.999EEEE x	 3.612e+03
+double	0.0007906623906804651	RN9	###############
+double	1	"x"$%.MI	x$%. 
+double	-797.5	999$"x"	-798$x
+double	-40.43	FM99D990	-40.430
+double	-780268.114	S9V9th	-##
+double	-0.0081	x0EEEE x	-8e-03
+double	-354299.70502	MI,9é9D9999999999999999999999	- #é#.#########
+double	0.0	9"x"0,L9.0999	 x 0, 0.0000
+double	NaN	xRN x	x############### x
+double	317.375	FM0.9099	#.####
+double	-5.087	9"a,9""x"999	 a,9x  -5
+double	-712.25	999999FM9"x"99D999PL	-7x12.25
+double	-43.5981	9é99S	 é44-
+double	467114.8	C0D00eeee	 4.67e+05
+double	-1301.5	99999999FMMI990BV	1-302
+double	-428.05	"a" RNSP	a ###############
+double	0.04927	9th09.90PL	  00.05+
+double	-21.4986	999,D099S"z"	 21,.499-z
+double	86.0	PL0009	+ 0086
+double	73.62034	9$TH 909	 $TH   74
+double	-0.3114	9999FM 99.999999999999999999MI	 .3114-
+double	1218.75	09990.9999	 01218.7500
+double	800.215	99 9.09	 80 0.22
+double	-0.1	TH0-9-	-0-0-
+double	-0.0091	999999999999B999.99PR	               <.01>
+double	2.015	G9D099	  2.015
+double	5.496839311820663e-06	L9DEEEE	 5e-06
+double	1	0S0"x"G	+01x,
+double	1045.0	0D00EEEE x	 1.04e+03
+double	-777.3	99999D99	  -777.30
+double	-0.063065	PL9TH.99999999999999999999	  -.06306500000000
+double	631653.737798	09	 ##
+double	28.9	FMrn	xxix
+double	-9688466.006637556	0.999999999999999990L	-#.######## 
+double	NaN	999,9	  Na,N
+double	1e15	09"a,9"9.	 ##a,9#.
+double	-1943.5	xrnSP	x###############
+double	-950712239363.2341	Sé	é
+double	-9159051108463.846	.FM999S	.##-
+double	-6.785613628909923e+16	"a" RN	a ###############
+double	-869345782451309.1	SG9.990	-#.
+double	-904.5	FM999B9	-904
+double	-0.7336	99L0D999999999999999	   -0.73360000000000
+double	0.0	00.99	 00.00
+double	-8379.8	09eeee	-8e+03
+double	17877317015.86148	99999990	 ########
+double	-9.553	 rn x	 ############### x
+double	1976.5	999999999990D9FM9S	1976.5+
+double	0.760521	rnFM	i
+double	-9.995	FMMI0EEEESG%"x"9	!"EEEE" is incompatible with other formats
+double	-0.001	90PLPRSGPR9SMI	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	4000	VSGthS	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	1234567.891	SG.TH$D 0	!multiple decimal points
+double	1	MI PRD%DL%S	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	-1	MI"x"RN 	!"RN" is incompatible with other formats
+double	1234567.891	0.."x"9SGDTH	!multiple decimal points
+double	-9.995	THRN,LDPL"x"FM	!"RN" is incompatible with other formats
+double	-9.995	RNthG,D0FM	!"RN" is incompatible with other formats
+double	3999	PL0LPLthMISGPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	12.50	.FM.D	!multiple decimal points
+double	4000	LPR"x"RN.$%S.	!"RN" is incompatible with other formats
+double	-1	.0RNRNEEEE9MI0	!"RN" is incompatible with other formats
+double	1	$0D9,V99EEEE	!cannot use "V" and decimal point together
+double	9.995	9 SV.S 	!cannot use "V" and decimal point together
+double	9.995	$SGEEEE90	!"EEEE" is incompatible with other formats
+double	0.5	DPLTH%PRTH9PR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	0.00012345	LFMMIEEEE0PR9MIV	!"EEEE" is incompatible with other formats
+double	0.00012345	0PRPR0	!"0" must be ahead of "PR"
+double	-0.001	0RN	!"RN" is incompatible with other formats
+double	0.00012345	"x"SRNMISG	!"RN" is incompatible with other formats
+double	0.5	VMIEEEETH0GTH9L	!"EEEE" is incompatible with other formats
+double	485	D0FMRN$	!"RN" is incompatible with other formats
+double	-9.995	TH90SGSTH0EEEE	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	0	%MI9DEEEEPR	!"EEEE" is incompatible with other formats
+double	-9.995	RNTHMI0.SG	!"RN" is incompatible with other formats
+double	NaN	 RNTHthMIVEEEETH9	!"RN" is incompatible with other formats
+double	485	RNLPL	!"RN" is incompatible with other formats
+double	-9.995	0SPLV$.V9"x"	!cannot use "V" and decimal point together
+double	1234567.891	.9.	!multiple decimal points
+double	4000	thSthS,	!cannot use "S" twice
+double	0	RN.TH9	!"RN" is incompatible with other formats
+double	1	RNEEEEVPR09th9	!"EEEE" is incompatible with other formats
+double	-9.995	GL,VTHEEEEPL	!"EEEE" is incompatible with other formats
+double	4000	PRVTHV9L	!"9" must be ahead of "PR"
+double	9.995	LLSSG90LEEEE	!cannot use "S" and "SG" together
+double	485	9MIPRPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	1	RNth,9RNL9MID	!cannot use "RN" twice
+double	485	LEEEEFMVRNSL9	!"EEEE" must be the last pattern used
+double	NaN	LEEEE9 PRSth9RN	!"EEEE" must be the last pattern used
+double	-1	.Sth%S9	!cannot use "S" twice
+double	0.5	09RNSSD$MI	!"RN" is incompatible with other formats
+double	0	0V,9MIPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	1	GRNEEEES0SG9FM	!"EEEE" is incompatible with other formats
+double	0.5	PL90DRN	!"RN" is incompatible with other formats
+double	-0.001	RNSGPR$V,	!"RN" is incompatible with other formats
+double	-9.995	.LRN	!"RN" is incompatible with other formats
+double	-0.001	..,SG	!multiple decimal points
+double	-1	9RN"x"DPR"x"	!"RN" is incompatible with other formats
+double	0	FMEEEE	!"EEEE" is incompatible with other formats
+double	0.5	LSG.MIVPR	!cannot use "V" and decimal point together
+double	0	PL"x"9EEEE"x"EEEE	!"EEEE" is incompatible with other formats
+double	1234567.891	VDVFM,VMIS	!cannot use "V" and decimal point together
+double	-0.5	V.EEEE.	!cannot use "V" and decimal point together
+double	0.00012345	SG"x"TH9DSMI	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	99.5	.S9EEEE"x"MI9VFM	!"EEEE" is incompatible with other formats
+double	485	RNRN09D%GG.	!cannot use "RN" twice
+double	-0.5	thMID S"x"GL	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	0.00012345	RNLFMV	!"RN" is incompatible with other formats
+double	485	SGDMI,0,LSFM	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	0.00012345	"x"990PLPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	-1	LDEEEEDthEEEE	!"EEEE" must be the last pattern used
+double	0	,RN9 9,th.	!"RN" is incompatible with other formats
+double	0.00012345	PLGMI.FM.LEEEE	!multiple decimal points
+double	NaN	9%09MIRN9	!"RN" is incompatible with other formats
+double	1e20	09%0MIEEEE	!"EEEE" is incompatible with other formats
+double	-0.001	 9LG PRFMEEEERN	!"EEEE" is incompatible with other formats
+double	-1234567.891	V .9D.PRth.	!cannot use "V" and decimal point together
+double	-0.001	SEEEERN	!"EEEE" is incompatible with other formats
+double	12.50	EEEEEEEEth9RN	!cannot use "EEEE" twice
+double	0.5	SLSEEEEthRNG09	!cannot use "S" twice
+double	-1	DV$MI	!cannot use "V" and decimal point together
+double	485	MIPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	4000	  PR0th	!"0" must be ahead of "PR"
+double	4000	9GGMISFM	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	1e20	S%.FM .MI9	!multiple decimal points
+double	0.00012345	.PR0900VPR	!"0" must be ahead of "PR"
+double	12.50	9DDPR	!multiple decimal points
+double	NaN	99,9MID9PL.	!multiple decimal points
+double	485	EEEEPLTH	!"EEEE" must be the last pattern used
+double	0.00012345	VPRth0	!"0" must be ahead of "PR"
+double	12.50	PLPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	0.00012345	SGFMGDEEEE	!"EEEE" is incompatible with other formats
+double	-0.5	.TH0.%0RNSGth	!multiple decimal points
+double	485	EEEEPL	!"EEEE" must be the last pattern used
+double	0	EEEEPR0L.9PL9	!"EEEE" must be the last pattern used
+double	0.00012345	VEEEE%FMPRV9V	!"EEEE" is incompatible with other formats
+double	1234567.891	SGPRPL$	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	99.5	G9GLEEEE9	!"EEEE" must be the last pattern used
+double	0.5	9L0PL0 D.TH	!multiple decimal points
+double	NaN	RN.SG,%	!"RN" is incompatible with other formats
+double	0.00012345	RNVthD	!"RN" is incompatible with other formats
+double	-0.001	EEEETH00SG.$EEEEV	!"EEEE" must be the last pattern used
+double	485	"x"RNPL$FMPLSGRNV	!"RN" is incompatible with other formats
+double	485	 9THDDPRSGPL	!multiple decimal points
+double	0	SG09MIMI0EEEE	!"EEEE" is incompatible with other formats
+double	485	GTHLPRPLFMMIEEEESG	!"EEEE" is incompatible with other formats
+double	-9.995	PLVthS	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	1	PLFMEEEE9	!"EEEE" is incompatible with other formats
+double	3999	9SGSGPRPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	1e20	.9V"x"9	!cannot use "V" and decimal point together
+double	1e20	V%RN	!"RN" is incompatible with other formats
+double	-0.001	EEEEFMRN	!"EEEE" must be the last pattern used
+double	NaN	.EEEE%V	!"EEEE" must be the last pattern used
+double	-9.995	FM,.% th9PLPR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	-1234567.891	.0SS090PLRN	!cannot use "S" twice
+double	-9.995	THPR%GSRN,0MI	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	3999	MI0Sth	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	-9.995	0PRMISGPRD	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	99.5	.D 	!multiple decimal points
+double	485	SG9G.PLD"x"9	!multiple decimal points
+double	-1	%D9PRV	!cannot use "V" and decimal point together
+double	-9.995	9%SGSTHGPLS	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	1e20	THPLPRMIPR 0LFM	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	-0.001	MI9PLSD%PL	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	0.00012345	DV9PL	!cannot use "V" and decimal point together
+double	1	90V90D%PR9	!cannot use "V" and decimal point together
+double	1234567.891	FMth9thFM .0V	!cannot use "V" and decimal point together
+double	1	RN9MI	!"RN" is incompatible with other formats
+double	485	0MI9thVSMI%0	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	-1	EEEEPR"x"EEEEG	!"EEEE" must be the last pattern used
+double	9.995	GMIFMV0MIRNVth	!"RN" is incompatible with other formats
+double	-0.5	0EEEETH	!"EEEE" must be the last pattern used
+double	-1	MI90SG0S	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	-1	LDG."x"	!multiple decimal points
+double	NaN	th,PLVPR9	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	0.00012345	0S9S	!cannot use "S" twice
+double	1234567.891	PLPL9S90DV	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	0	MIthEEEERNG	!"EEEE" is incompatible with other formats
+double	1	%9PRDFMPLSRN"x"	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	1e20	9.EEEE0MI"x"LPL	!"EEEE" must be the last pattern used
+double	12.50	V,SGD9EEEES0SG	!cannot use "V" and decimal point together
+double	99.5	EEEEEEEEPLth9EEEEVRN	!cannot use "EEEE" twice
+double	3999	9THEEEEPL	!"EEEE" must be the last pattern used
+double	-1	 $0$EEEE9RNL	!"EEEE" must be the last pattern used
+double	3999	RNSGV$EEEEFM"x".	!"RN" is incompatible with other formats
+double	9.995	0PR$EEEE	!"EEEE" is incompatible with other formats
+double	485	9,%9VSGRN	!"RN" is incompatible with other formats
+double	-9.995	MIDPL9PLS9G"x"	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+double	0	GRNV	!"RN" is incompatible with other formats
+double	NaN	V0DTH9	!cannot use "V" and decimal point together
+double	12.50	$FM$DFMDS	!multiple decimal points
+double	1	th90 9RN.,	!"RN" is incompatible with other formats
+double	-1234567.891	SGRN.thGSG0THV	!"RN" is incompatible with other formats
+double	3999	99DRNL.SG	!"RN" is incompatible with other formats
+double	1234567.891	THPL9LTHPR%9G	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	-1	VPR$9PL.0PR9	!"9" must be ahead of "PR"
+double	0.00012345	$RNDS,	!"RN" is incompatible with other formats
+double	-1	SG0PRS"x"	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+double	-1234567.891	%9THTHVDth	!cannot use "V" and decimal point together
+bigint	882	9$990"a,9"D999999999999	 $ 882a,9.000000000000
+bigint	577056	99V99	 ####
+bigint	-437517	09FM99PR	<####>
+bigint	3124	FM.PR	.
+bigint	-4068616496699557020	9DEEEE	-4e+18
+bigint	1755415284653159907	999 	 ### 
+bigint	-542752	FMRN x	############### x
+bigint	1283	FM99 LD99999999999PR	##  .###########
+bigint	-537780	B9-D99PL09MI	#-.## ##-
+bigint	2927438313459062512	9"a,9"L9909	 #a,9 ####
+bigint	2371194851027807755	9.9eeee	 2.4e+18
+bigint	-8307007288126649578	09.999999999999EEEE	-8.307007288127e+18
+bigint	6790903167929831067	FMRN	###############
+bigint	-905924	"a,9"S	a,9
+bigint	1164	FMRN	MCLXIV
+bigint	1984	999,9V9	 198,40
+bigint	-337966	FMth999D9999999	-###.#######
+bigint	493901	L.9EEEE	 4.9e+05
+bigint	-799966	FM0999S	####-
+bigint	-139247	99.99PR	<##.##>
+bigint	5249120170470396291	0.9eeee	 5.2e+18
+bigint	1735	"a" RN9	a        MDCCXXXV
+bigint	929	L9.99	  #.##
+bigint	-375204	FM$99S	$##-
+bigint	893459	9DEEEE x	 9e+05
+bigint	-173520569291373791	9999SG"x"FM99D99	####-x##.##
+bigint	7923273838625347199	99990D99TH	 #####.##
+bigint	6244442272008379278	9.0$	 #.#$
+bigint	429796	Lrn x	 ############### x
+bigint	8262011438659837953	FM90thPLé9$	##+é#$
+bigint	6062702085755055357	SG	+
+bigint	2375	FM999PL9	237+5
+bigint	-402710	"x"0.	x-#.
+bigint	1803	$9V009	$ ####
+bigint	-441319	L9.999EEEE x	-4.413e+05
+bigint	3855	FMrnth	mmmdccclv
+bigint	3300	PLFM99$99-$	+33$00-$
+bigint	-964771	9"x"09D99	-#x##.##
+bigint	-518553	L9.999EEEE	-5.186e+05
+bigint	8037006191091077973	FM009thTHBD9999	###.####
+bigint	5859009216760697335	9.EEEE	 6e+18
+bigint	531649	é	é
+bigint	2495	99S9"x"th9.99999999	+249x5.00000000
+bigint	2969	9999909	    2969
+bigint	242457	9999.999999999PR	 ####.######### 
+bigint	207208	FM909$D99	###$.##
+bigint	207169	THSG999D9990FM	+###.####
+bigint	1284280608831838692	99999999FM909PR	###########
+bigint	641738	 rnL	 ############### 
+bigint	3423	FM999V99PL	#####+
+bigint	2809	 RN,	        MMDCCCIX 
+bigint	3777	9999-99.909FM0	37-77.0000
+bigint	3423	FMé90$9	é##$#
+bigint	8696937423772918555	rn	###############
+bigint	785768	FMS-9.	-+#.
+bigint	5600049232912393986	RN x	############### x
+bigint	8702764284314205140	00EEEE	 9e+18
+bigint	-326379	9.999EEEE	-3.264e+05
+bigint	7292592075271582058	090S	###+
+bigint	1308	FM99099	1308
+bigint	-818820	é09	é-##
+bigint	3447	9999999999999PRL	          3447  
+bigint	-503191	990	-###
+bigint	1907	99999999FM99"x""z"	1907xz
+bigint	1065	 rnL	            mlxv 
+bigint	2791	9TH9thS9	+###
+bigint	2856	FMS09é999	+02é856
+bigint	407	09.99th9	 ##.###
+bigint	238669	é0$99D999999999999999999999	é #$##.#####################
+bigint	-86186	"a" RNFM	a ###############
+bigint	13661	x9.99EEEE	 1.37e+04
+bigint	-8368495110321174279	xrn,	x############### 
+bigint	438931	LRNL	 ############### 
+bigint	-6048801862846651047	9-9PR	<#-#>
+bigint	4027	999"x"	 ###x
+bigint	2114	999$PR	 ### $
+bigint	3891212265590283427	999999999.0	 #########.#
+bigint	564346	99999999$th9D90S	   56434$6.00+
+bigint	-9079531580513626040	999GFM	-###,
+bigint	1798	999S900D99	  +1798.00
+bigint	5870366020624640944	éé9PL	éé #+
+bigint	8417161963170690212	9$9D99	 #$#.##
+bigint	176	9999999D99	     176.00
+bigint	2755	$0999TH	$ 2755TH
+bigint	3836	099é.999999S	###é.######+
+bigint	177205	9-9"x"DMIL	#-#x.  
+bigint	4138538876849365446	9SGth	#+
+bigint	215073	PL9999th	+ ####
+bigint	851515	999999FM9	851515
+bigint	-4519778443493279792	99L90D99999999FM00SG	## ##.##########-
+bigint	3792	.09	 .##
+bigint	8784296388215396213	FM,009.TH	###.
+bigint	-313029		
+bigint	785874	9999S	####+
+bigint	1898	99S0"a,9"	+###a,9
+bigint	235	 9"x"D$FM	 #x.$
+bigint	814	9-.999SG	#-.###+
+bigint	1983954727880309673	999.990SG	###.###+
+bigint	715	99999999FM00D99	715.
+bigint	-824931	FMSG90099"x"	-#####x
+bigint	3671	9999999FM09L9BD0	367 1.0
+bigint	953751	$BFM999S	$###+
+bigint	1640359945052119862	FMSTH9.9999999	+#.#######
+bigint	-7362937685907316917	99999999FM9999-D9999PRth	<############-.####>
+bigint	3031	09.99EEEE x	 3.03e+03
+bigint	1817	999PR	 ### 
+bigint	663308	9999999.99999999999999999	  663308.00000000000000000
+bigint	-39854	09EEEE	-4e+04
+bigint	-2013964281751651717	9-0999G	-#-####,
+bigint	1194	FM999,9SD9900	119,4.0000+
+bigint	-854692	FM0TH9	-##
+bigint	-409373	C9.99EEEE x	-4.09e+05
+bigint	679122	999999,999B9PR	     67,9122 
+bigint	-325290	th9SGé99	#-é##
+bigint	408	,0.0099	  #.####
+bigint	-382400168072716353	-9.90PRth	-<#.##>
+bigint	735206	th"a,9"9.PR	a,9 #. 
+bigint	3440	0L9	 # #
+bigint	2654	L9.999EEEE	 2.654e+03
+bigint	5676026417264960039	9,099DPR	 #,###. 
+bigint	1122	9MIB0999TH.PL99	  1122.+00
+bigint	324482	9999999999D99S	    324482.00+
+bigint	1797	x9.999999999999eeee	 1.797000000000e+03
+bigint	3220	9999FM"x"9	322x0
+bigint	133832	9é.PR	 #é. 
+bigint	1877	$0"a,9"	$ #a,9
+bigint	3099	x9.9999EEEE	 3.0990e+03
+bigint	73891372202574599	9999999999FM	##########
+bigint	1667	0-,	 #-,
+bigint	-3673588094655688387	C9DEEEE x	-4e+18
+bigint	377350	FMTH9909,VTH	####,
+bigint	321813	9999999999999THMI$	       321813TH $
+bigint	4761275466602691671	RNth	###############
+bigint	-1634405708105271482	9EEEE x	-2e+18
+bigint	-7318205345447859728	9B909D9999	-####.####
+bigint	-699900588584116446	FM999	-###
+bigint	-407349	$99S,9V	$-##,#
+bigint	638023625973130223	999999FMLSG9V0	###### +##
+bigint	-1621026930569658394	SGG$9D900"z"	- $#.###z
+bigint	119	L9.99eeee	 1.19e+02
+bigint	175734	909 D0999	 ### .####
+bigint	4117038414073440920	FM99é"z"D99999999999MI	##éz.###########
+bigint	4048	9PR	 # 
+bigint	-559375	990FM	-###
+bigint	513	9999999999990G990D9999SG	            0,513.0000+
+bigint	-231933	é99	é-##
+bigint	523884	9999--.9S	####--.#+
+bigint	3097	90-B999	  3-097
+bigint	767	999999"x"9$99.9	      x 7$67.0
+bigint	9205186069290467072	S9G0D	+#,#.
+bigint	2407433176179920048	999999999"x"0009	 #########x####
+bigint	7746197421526799584	FM999"a,9"D9SG	###a,9.#+
+bigint	2011	FM09$9.	##$#.
+bigint	-3046897212949037321	9999D99	-####.##
+bigint	3124	99999990DPR	     3124 
+bigint	445	xRNFM	xCDXLV
+bigint	-64965	 RN x	 ############### x
+bigint	762	PL 099	+  762
+bigint	-7191483773445041446	909.9999	-###.####
+bigint	5779852827326696210	B0S 0	+# #
+bigint	-3168341447772950929	SGD"z"00	-.z##
+bigint	-2448609894494660006	999999999 09,9	-######### ##,#
+bigint	7323314546912865567	FM90-9	##-#
+bigint	-418707	MI$9	-$#
+bigint	6483966898379314220	09.99999999999999999999999EEEE x	 6.48396689837931422000000e+18
+bigint	4920859679807340100	90999S	#####+
+bigint	-9029059800732585045	999FM099$PR	<######>$
+bigint	-517023	FMrn9	###############
+bigint	3733	FMS0990.909	+3733.00
+bigint	4034	L0D00EEEE x	 4.03e+03
+bigint	-763934	 rnFM	 ###############
+bigint	4733792828777962122	99999999999FM9909LMI	############### 
+bigint	-753166	-LPR	- 
+bigint	2142398786585186648	9.$	 #.$
+bigint	1674	 RN	        MDCLXXIV
+bigint	975875	9	 #
+bigint	2344398461544242348	990.99	 ###.##
+bigint	4782388936105252739	9B.9009	 #.####
+bigint	976649	999V	 ###
+bigint	1706	99999999.99	     1706.00
+bigint	3207	9"a,9"D999	 #a,9.###
+bigint	1836	C9.99EEEE	 1.84e+03
+bigint	-3684610951260347153	0V	-#
+bigint	2274	9"z"	 #z
+bigint	-12303983887430463	99th9D99999999999999999S	###.#################-
+bigint	3520	00.th9	 ##.#
+bigint	753980	C9.999eeee	 7.540e+05
+bigint	79647	99BD99	 ##.##
+bigint	278	FMSG9L99"x".	+2 78x
+bigint	3783	S99999D99999999	 +3783.00000000
+bigint	2655	FMMIB,D99"z"	.##z
+bigint	8240244535815271707	99G999	 ##,###
+bigint	-1660904200467428938	99EEEE	-2e+18
+bigint	1749	999999999S999D999	        +1749.000
+bigint	-610697	999BL0PL9D	-### # #.
+bigint	-3921163132762561370	FM999 9-SG9D99999999999990TH	### #--#.##############
+bigint	3814	99999999999SG	       3814+
+bigint	1043	99999FMMIth99$9D	104$3
+bigint	3655006450908947644	FMPL,9D90	+#.##
+bigint	1630	09B9MI99D909	016 30.000
+bigint	3237989974366457040	9999L990$	 #### ###$
+bigint	-125318	9.999EEEE	-1.253e+05
+bigint	2169	FM90MITH	##
+bigint	-5522844119388813990	L9.9999999999999999999eeee	-5.5228441193888139900e+18
+bigint	-510028	FM"a,9"99099D9	a,9-#####.#
+bigint	3519	99999MIGV099TH	  351 ,900TH
+bigint	3128	9999999999099S	         3128+
+bigint	-80567	FM-TH99.909MI	-##.###-
+bigint	2029	$9$V90	$ #$##
+bigint	8	x9.999eeee	 8.000e+00
+bigint	-3949823858059326789	xrnL	x############### 
+bigint	678949	99999999SG999D99999999999990	     678+949.00000000000000
+bigint	352869	FM9-99é	#-##é
+bigint	477	MI999D	 477
+bigint	-236714	9.999999999999999th	-#.###############
+bigint	-21370608489363955	"a" rn x	a ############### x
+bigint	-961680	MI,99B9th	- ###
+bigint	558102	99B 99S	## ##+
+bigint	-239114	999.9th	-###.#
+bigint	262153	x9.99eeee	 2.62e+05
+bigint	3627	L99eeee	 4e+03
+bigint	-827407	00999.99999999990PRTH	<#####.###########>
+bigint	211661	0,TH99PRth	 #,## 
+bigint	6433127403788545361	rn x	############### x
+bigint	1064	LRN,	           MLXIV 
+bigint	318	999$9MI	 31$8 
+bigint	600913	-9MI.th9999	-# .####
+bigint	3976		
+bigint	258	L0D00EEEE	 2.58e+02
+bigint	487	909$.999	 487$.000
+bigint	-899380	MI9999	-####
+bigint	2627	$99.09PR	$ ##.## 
+bigint	-557546412322219087	"x"9.99PR	x<#.##>
+bigint	656971	90FMB,.99	##,.##
+bigint	867913	B999	 ###
+bigint	6954852438779858628	FM0.9999999999999999909	#.###################
+bigint	756660	999999.999999999999	 756660.000000000000
+bigint	-8266032442020396082	-009-DPL	--###-. 
+bigint	-82418	SG90099	-82418
+bigint	-577886	99PR	<##>
+bigint	84	L9.EEEE	 8e+01
+bigint	3856748895220540409	909.FM99PR	###.##
+bigint	157727	900D0	 ###.#
+bigint	648	999999999999FM9MI"a,9"9.9990	64a,98.0000
+bigint	7614389173218992952	9.9EEEE	 7.6e+18
+bigint	2800252996306002041	"a,9"th9D9990PR	a,9 #.#### 
+bigint	8968354143952436409	99é0TH	 ##é#
+bigint	-262823054446395805	C9.99999999999999999999999EEEE	-2.62823054446395805000000e+17
+bigint	5669624690038186125	RN x	############### x
+bigint	802385	"x"99MI	x## 
+bigint	104394	FMRNFM	###############
+bigint	37583	"a" RNSP	a ###############
+bigint	1476984597656268526	L9.9EEEE	 1.5e+18
+bigint	-645647	L9.999999999999999999EEEE x	-6.456470000000000000e+05
+bigint	-2716228224266910746	C0D00EEEE x	-2.72e+18
+bigint	417913	L9.9eeee	 4.2e+05
+bigint	1312	99999999B90	       1312
+bigint	-270730	C9.EEEE	-3e+05
+bigint	-7142695849217092278	99	-##
+bigint	-516230	FMRN x	############### x
+bigint	4297601603402891907	99999999999PL9D9909	 ###########+#.####
+bigint	470177	D99FMPR	.##
+bigint	-113758	99Sé99	-##é##
+bigint	-811049883507644471	FM0D99SG	#.##-
+bigint	-4120970718127117762	THFM-9	--#
+bigint	-86678	L9.999EEEE	-8.668e+04
+bigint	-691229	L9.99999999999eeee	-6.91229000000e+05
+bigint	-12	xrn	x###############
+bigint	-666106	09DEEEE x	-7e+05
+bigint	6813226739090494235	S"z"	z
+bigint	-976175	99999999999999$	        -976175$
+bigint	2296956508460729961	00EEEE	 2e+18
+bigint	-6529685999127957047	090$"a,9"	-###$a,9
+bigint	-647357	C9.99EEEE x	-6.47e+05
+bigint	-38245	99-9D00S	##-#.##-
+bigint	221	"a" RN	a           CCXXI
+bigint	-14	S9B999D09	  -14.00
+bigint	-1735666360575039469	9,99th	-#,##
+bigint	8359481842201528707	x9.EEEE x	 8e+18
+bigint	1389	,9G9909PL.L99	    1389+. 00
+bigint	-5017646267789628848	9th90TH"x"99PR	<###x##>
+bigint	185	FM,.9	.#
+bigint	-484131	RN x	############### x
+bigint	256973	99099 D0099	 ##### .####
+bigint	-849965187193003567	099.99	-###.##
+bigint	-585502	S99.9	-##.#
+bigint	817	-999	- 817
+bigint	505326	C9.EEEE	 5e+05
+bigint	3537	-9	- #
+bigint	4122965767897920673	 rn	 ###############
+bigint	-377217088339537933	090	-###
+bigint	2553	FM99thV	##
+bigint	-2919393781838046191	"a" rnSP	a ###############
+bigint	516	FMSG99D	+##.
+bigint	7642676517775856940	9999D99	 ####.##
+bigint	735492	99999FM-9é09V999	735-4é92000
+bigint	1184	S9TH	+#
+bigint	7507024267045470500	999FM00.99S	#####.##+
+bigint	-320789099816818141	,,.999990FM9MI	.#######-
+bigint	1073	FM9$9SG	#$#+
+bigint	1557	PR	
+bigint	-121299	é999 .9099	é-### .####
+bigint	2185	99999999999999TH99.9999999999999999PR	             2185.0000000000000000 
+bigint	233206	999999999	    233206
+bigint	-258202	FM99BD9909	-##.####
+bigint	158	99	 ##
+bigint	447	09EEEE	 4e+02
+bigint	555	 rnFM	 dlv
+bigint	-816656950002403771	 rn	 ###############
+bigint	9142723552365204379	9909D999	 ####.###
+bigint	-7616584619773162073	S"a,9"th.9999	a,9.####-
+bigint	1470537523162427456	9"x"GD9	 #x,.#
+bigint	-4839658933767085201	999G	-###,
+bigint	-945215	99PR	<##>
+bigint	1519	999999999FM0SG0	151+9
+bigint	3581	FMRNL	MMMDLXXXI 
+bigint	5358253216429484423	999FM99	#####
+bigint	2713	9"a,9"99D99	 #a,9##.##
+bigint	-4639971321552699588	9	-#
+bigint	334156	9.9999	 #.####
+bigint	-7512038538819327407	99999999FM$999	-########$###
+bigint	193	D09"z"	 .##z
+bigint	3286	L9B99DTH	  ###.
+bigint	1647	999999FM09909"x"	01647x
+bigint	933698	9999999999FM9,0D9999PR	93369,8.
+bigint	-4013210431306044873	999999999FM0SG9th	##########-#
+bigint	-5989609298969729940	x0D00EEEE x	-5.99e+18
+bigint	61214	THFM9S	#+
+bigint	-99548	,9PL"a,9"FM900D00	-#a,9###.##
+bigint	-476227	FM09909.99	-#####.##
+bigint	-6209541192842707311	BFMVPR	
+bigint	-6460339904601450143	L9.9eeee	-6.5e+18
+bigint	504	C9DEEEE x	 5e+02
+bigint	2249	xRN,	x       MMCCXLIX 
+bigint	1696	9999FMth9D	1696
+bigint	8972344352779936652	RNFM	###############
+bigint	-860808	FM-9PL99"a,9"	--###a,9
+bigint	7197115771775260428	999999909	 #########
+bigint	2642	FMrnFM	mmdcxlii
+bigint	624562	C9.99EEEE	 6.25e+05
+bigint	1256	FM9,99G	#,##,
+bigint	-9170328404617056451	THTH09S9D9999	-###.####
+bigint	966414	FM99 D99	## .##
+bigint	3286	9999.SG9	3286.+0
+bigint	36994	9EEEE	 4e+04
+bigint	1904	SG099D999	+###.###
+bigint	-1496014672200984569	C9.999eeee	-1.496e+18
+bigint	1752	"x"LLPL99	x  + ##
+bigint	-1739162492192173954		
+bigint	2055	9999990"a,9"9.99	     205a,95.00
+bigint	3136227102909441583	99S	##+
+bigint	1294	9090	 1294
+bigint	2831	909S.99	###.##+
+bigint	805486	9999S"x"9.099	+####x#.###
+bigint	-113416343304521343	L9.999EEEE	-1.134e+17
+bigint	7558628412466310360	L99EEEE	 8e+18
+bigint	1394039678400280034	FMSG"x"90D9TH	+x##.#
+bigint	5941507406639732603	FMS99LD9	+## .#
+bigint	-432741	 RN	 ###############
+bigint	2099	C99EEEE	 2e+03
+bigint	870074	"a,9"09$9.	a,9 ##$#.
+bigint	-753108	09099-SG	#####--
+bigint	-180883	9L99S	# ##-
+bigint	2860	999FM9D99PR	2860.
+bigint	-2402501001531696855	9$L99D0	-#$ ##.#
+bigint	2770466087197585851	FMSG99,09th	+##,##
+bigint	-692880966202413751	Lrnth	 ###############
+bigint	3124	999é099TH-99FMPR	é031TH-24
+bigint	1774	FM9.9999PR	#.####
+bigint	1439	99999999999-9999.999999999999999999999	           - 1439.000000000000000000000
+bigint	-340045	9"a,9"9S9D	-#a,9##.
+bigint	-3147762189095481524	999FMSG,D09TH	###-,.##
+bigint	-1989746916909581179	FMrn	###############
+bigint	-361172478659028085	S99.	-##.
+bigint	541375	SG099	+###
+bigint	7909734432077562065	999FMB99D99"z"	#####.##z
+bigint	-141192	C9.9EEEE	-1.4e+05
+bigint	3442	9.99EEEE x	 3.44e+03
+bigint	6198084661209694653	9"x"9	 #x#
+bigint	265	FMTH99999S	TH265+
+bigint	55804	9.909	 #.###
+bigint	-832251	9999999999999999FM.9	-832251.
+bigint	-2697160504386810867	FM999	-###
+bigint	-408513	99999999S99-$FMD9	-408513-$.
+bigint	-4584491803558763641	990L.FM900	-### .###
+bigint	-8742195555335452178	FMS0	-#
+bigint	536809	FM9G99DSth	#,##.+
+bigint	8971564816329479628	FM9B"x"9S90	+#x###
+bigint	1164227259894405276	B9SD	#.+
+bigint	-590188196805417453	9999999999$9thV9FMPR	<##########$##>
+bigint	2434	9	 #
+bigint	1037	L0D00EEEE x	 1.04e+03
+bigint	669380	V099MIth	### 
+bigint	1586574036416089449	xrn	x###############
+bigint	-903526	9,-	-#,-
+bigint	1284	thFM9.099	#.###
+bigint	447	999999999999FMSG9"x"9	4+4x7
+bigint	-746000	FM999S9"x".9999th	-####x.####
+bigint	-2204577958523838614	9PR	<#>
+bigint	18891	RN	###############
+bigint	-714384	99999999PL9999D9999900	      -71 4384.0000000
+bigint	2989	999999999990,th9V9	          298,th90
+bigint	-969618	PL99MI	 ##-
+bigint	-7722455681281602025	FMRNFM	###############
+bigint	3800	x9.EEEE	 4e+03
+bigint	2957935263098622397	FM09"a,9"099.9099	##a,9###.####
+bigint	-795455502338498862	9999999 	-####### 
+bigint	586230	9990990	  586230
+bigint	-478614	009th	-###
+bigint	-4716680351831674599	 rnL	 ############### 
+bigint	4017	FMS9.9999999999	+#.##########
+bigint	2797	xRN,	x     MMDCCXCVII 
+bigint	2196	V09THPR	 ## 
+bigint	-199568	LrnSP	 ###############
+bigint	-847863	FM99.99TH	-##.##
+bigint	-206198	9TH.999PL	-#.### 
+bigint	983608	99FM090	#####
+bigint	125871	FMTH90"x"999D9999L	##x###.#### 
+bigint	689406	C9EEEE	 7e+05
+bigint	2456286654476055455	LrnL	 ############### 
+bigint	76727	PL$"z"	+$z
+bigint	712608	999SB99D90	+#####.##
+bigint	-411278	9999999999PL9 	     -41127 8 
+bigint	6815095583247802896	9,9D990	 #,#.###
+bigint	-8311630912203782479	LB.9	 -.#
+bigint	335	09,9PR	 33,5 
+bigint	2306	S99FM0GLD0990	+###, .####
+bigint	425915	999999FM"x"909,9V090	x425,9150
+bigint	973726	9B90	 ###
+bigint	-289824	9é9é999.th	-#é#é###.
+bigint	1881	9$D0099S	#$.####+
+bigint	-613942	9é9L.FM	-#é# .
+bigint	3933	SG9999	+3933
+bigint	3391	009B"x"09	 033x91
+bigint	-4227197939042324081	FM0090	-####
+bigint	381608	rn	###############
+bigint	568059	"a,9"0FM	a,9#
+bigint	-6454004524717824727	"a" RNL	a ############### 
+bigint	185861	PL9,MI09D9909$	+#, ##.####$
+bigint	3569	09.999999999999999EEEE x	 3.569000000000000e+03
+bigint	-884386	Lrn	 ###############
+bigint	621	9S,90	+6,21
+bigint	2609	99-9D9	 ##-#.#
+bigint	-2983156293530469931	FMSG9G	-#,
+bigint	3253	xrn x	x      mmmccliii x
+bigint	1796164836325637613	99L99.9990	 ## ##.####
+bigint	-830807	9FM9G	-##,
+bigint	2120	09DEEEE	 2e+03
+bigint	7673843129645210166	 rnSP	 ###############
+bigint	6144453999271050650	"a" RN	a ###############
+bigint	1697	9999thPLFM	1697th+
+bigint	2154982333720910600	9999S,99	+####,##
+bigint	-5139744427572435197	9PR	<#>
+bigint	3716188296611537257	"a" rnSP	a ###############
+bigint	6933408022936805794	"a" rn,	a ############### 
+bigint	3209	099TH0.90SG	3209.00+
+bigint	1130	999999999th9D99S	      1130.00+
+bigint	1375	xRNFM	xMCCCLXXV
+bigint	927	.9EEEE	 9.3e+02
+bigint	1757704548830403786	0,L	 #, 
+bigint	691	99.999SL	##.###+ 
+bigint	-6230246435161809559	999$9G	-###$#,
+bigint	-4040898609231760130	990	-###
+bigint	159305	"x"0	x #
+bigint	-4063668539772145078	LRN,	 ############### 
+bigint	1183	SG99B.9	+##.#
+bigint	-671748	FM099	-###
+bigint	1288	FML99"x"	 ##x
+bigint	-156206	C9.EEEE	-2e+05
+bigint	303	999999999999BL.999999999999999999	          303 .000000000000000000
+bigint	46355	999999999999FM"z"MIL 9	4635z  5
+bigint	6171690154445792247	99999999,09099	 ########,#####
+bigint	-3334587951361876045	FMS9099.9909	-####.####
+bigint	3889	PLé9D909	+é #.###
+bigint	1833163560591998399	SG	+
+bigint	2734474798566501059	xRNFM	x###############
+bigint	690453	L9.EEEE x	 7e+05
+bigint	-227101	FMRN	###############
+bigint	355	PL9B9D9999999990	+ ##.##########
+bigint	575619	9999999FM 900	575 619
+bigint	171632	999SG.9999999999PL	###+.##########+
+bigint	3007	0PR	 # 
+bigint	3776	 S,.9	  .#+
+bigint	-97666	,99D999S	 ##.###-
+bigint	999855	09PRth	 ## 
+bigint	4125385635829473862	99990	 #####
+bigint	733087	99999999,TH"z"	   733087,THz
+bigint	-7370180342472309227	9999D000MI	####.###-
+bigint	296330	L0D00eeee	 2.96e+05
+bigint	103089	FM9"a,9"999	#a,9###
+bigint	-14983	FM	
+bigint	237	9$,.0909PR	 #$,.#### 
+bigint	954783	FM	
+bigint	-3574866068710464558	FM909	-###
+bigint	116	FM ,.99PR	 .##
+bigint	1933	9.999EEEE	 1.933e+03
+bigint	1280	9999MI9$099D	     1$280
+bigint	180937	 rn x	 ############### x
+bigint	-941984	909SG	###-
+bigint	-158033	V99S	-##
+bigint	5069223189927273025	9-9"a,9"S"z"	#-#+a,9z
+bigint	2802317165846600123	xrnSP	x###############
+bigint	9060647507662888616	9999999S999	+##########
+bigint	7704545840062222166	09.9EEEE x	 7.7e+18
+bigint	7000955560359083467	xrn	x###############
+bigint	-345667	09.99EEEE	-3.46e+05
+bigint	281926	FM000	###
+bigint	3530	99999V99PR	  353000 
+bigint	-619873	99,9D9	-##,#.#
+bigint	-866341	9SGD99999999th9	#-.#########
+bigint	674911	x9.999EEEE	 6.749e+05
+bigint	-451054	rn x	############### x
+bigint	6581567541335855084	999999999999FM9999TH,.S990	################,.###+
+bigint	7382526691701245251	x9DEEEE	 7e+18
+bigint	1431718351557692696	999909B0.9PL99	 #######.#+##
+bigint	3948	x0EEEE x	 4e+03
+bigint	494	999FMS999D9090L	+494.0000 
+bigint	-1285469088435519694	FM99D999999999999	-##.############
+bigint	1885	09"x"90.FM	18x85
+bigint	-7927675992202713208	9999999999FMMI 0G99.09	##########- #,##.##
+bigint	3071	9999"a,9"9TH9V09PLL	    3a,90TH710+ 
+bigint	-754398463451156502	C9.9EEEE	-7.5e+17
+bigint	223	 rn9	         ccxxiii
+bigint	-77750	LRNL	 ############### 
+bigint	-1242121539054698761	C9.9EEEE x	-1.2e+18
+bigint	6987220010507651024	x9DEEEE	 7e+18
+bigint	3339	999999999999th,.9999	         3339,.0000
+bigint	6507090522802104107	0999B0	 #####
+bigint	4696953501839770308	TH9B0.999	 ##.###
+bigint	-745363	"a" RNSP	a ###############
+bigint	-4330002653743860035	,PR	 
+bigint	10686	x0eeee	 1e+04
+bigint	30	FM9	#
+bigint	-481475	99999SL	#####- 
+bigint	1164	FMPL900L	+### 
+bigint	-5325791174832400431	09909LD0999PL	-##### .#### 
+bigint	1365	é000	é ###
+bigint	4008	Lrnth	 ###############
+bigint	547	FM99	##
+bigint	375160	0"a,9"L0FMD999	#a,9 #.###
+bigint	-783393	xRNFM	x###############
+bigint	7300577198196914773	PL0,9"a,9"9.$09	+ #,#a,9#.$##
+bigint	526533	09L"x"PL	 ## x+
+bigint	134524	S9-Bth	+#-
+bigint	715043	x0eeee	 7e+05
+bigint	268331	99TH0TH99.99999999999999999999	 #####.####################
+bigint	3952	999999999999th999D90	            3952.00
+bigint	917	0éMIPL	#é +
+bigint	862	xrn	x       dccclxii
+bigint	769185	99990"z"	 #####z
+bigint	-6231573471108142	 D9999	 -.####
+bigint	3456	999999FM9B90	3456
+bigint	-2466907116893640862	S9.9	-#.#
+bigint	2162	C9EEEE x	 2e+03
+bigint	7282476913539380612	90"x"	 ##x
+bigint	1890326723078926906	$9D99999999990	$ #.###########
+bigint	-439651	S0999	-####
+bigint	2746	9099- 0D99999999999990SG	 274- 6.00000000000000+
+bigint	6735852837629903102	999999"x"G9	 ######x,#
+bigint	3423	99MI0"x"9	34 2x3
+bigint	1670	9990009DPL99	    1670.+00
+bigint	3905668117765406013	9999FM99L9S	###### #+
+bigint	2777	0D00EEEE	 2.78e+03
+bigint	-598926	rn9	###############
+bigint	4071	S9G9D0999	+#,#.####
+bigint	1753	SGéth9.9	+é#.#
+bigint	1564	S999D9990	+###.####
+bigint	-735338	 rnL	 ############### 
+bigint	356	RNFM	CCCLVI
+bigint	2033	FM999D9999PR	###.####
+bigint	1904	FMSG9.999999999999999	+#.###############
+bigint	3024	9.9EEEE	 3.0e+03
+bigint	819739	999999999999"x"900	          819x739
+bigint	2068	99999PL9D	   206+8
+bigint	-5391138167219718607	09.EEEE	-5e+18
+bigint	-822890	99G999.9999999999999999990S	##,###.###################-
+bigint	2181598782207860579	L9.9999999EEEE	 2.1815988e+18
+bigint	1275	09.0	 ##.#
+bigint	403637	9999999999999"z"00	          4036z37
+bigint	-726595	999999009L	   -726595 
+bigint	196	FM-9D99	-#.##
+bigint	-775240	C9Deeee	-8e+05
+bigint	105759740897804382	-0S	-#+
+bigint	1104	SG9D090	+#.###
+bigint	296959	99-L9D9	 ##- #.#
+bigint	3063	L0D00EEEE x	 3.06e+03
+bigint	7236568834151301933	FMB9V$	#$
+bigint	1690	FMSG	+
+bigint	316735493325956121	FMD99	.##
+bigint	5538280715288111352	FM-090DMI	-###.
+bigint	2161	,FMLD999PR	 .###
+bigint	987850	999909"x"D	 987850x
+bigint	-1268945744307547523	9999.9	-####.#
+bigint	-60213	LRNSP	 ###############
+bigint	1269	999PL$	 ###+$
+bigint	-5626598914879829962	9S"x"9	-#x#
+bigint	626	99.9	 ##.#
+bigint	4116852867772612740	SGFM9	+#
+bigint	768972	FM9.	#.
+bigint	4057	00D00EEEE	 4.06e+03
+bigint	4907	99999MIé.99999999000	 4907 é.00000000000
+bigint	2389	99$900	  2$389
+bigint	3217	"a" RN9	a       MMMCCXVII
+bigint	-508218	9.EEEE x	-5e+05
+bigint	3563	9999999999SG99B,.	        35+63,
+bigint	-831847	0.90	-#.##
+bigint	456987835573293702	"x"9LthS	x#+ 
+bigint	-919063	STH000	-###
+bigint	151904847809872619	PL	+
+bigint	2273	99SG V990	##+ ###
+bigint	4076	,0TH9TH	  ##
+bigint	1587	x0D00EEEE	 1.59e+03
+bigint	538362709594603075	9099D9999999	 ####.#######
+bigint	7272546036019135225	99999999FM99G9	##########,#
+bigint	2346604698621374738	90.	 ##.
+bigint	-861861466264148231	9.9999PL	-#.#### 
+bigint	6104868389669619958	SG099.9999999999999999999	+###.###################
+bigint	7130161027979841848	FM 9SG9V0	 #+##
+bigint	-8757875712482205409	FM-	-
+bigint	-3695815217951166231	rn	###############
+bigint	368	999999999999PR	          368 
+bigint	6663635732647718529	"x"FM9	x#
+bigint	689	.9FM9	.##
+bigint	1277	909	 ###
+bigint	-102131	9	-#
+bigint	686598	9"x"L9SG	#x #+
+bigint	1708	9BTH9	 ##
+bigint	340170	99999999TH099PLth	      340TH170+th
+bigint	4038	FM0909	4038
+bigint	2126	FM999SG0	212+6
+bigint	3060	9	 #
+bigint	2095	FM9,	#,
+bigint	1579	90,D909	 ##,.###
+bigint	3497	rn9	     mmmcdxcvii
+bigint	1292	Sthth09909	ndnd+01292
+bigint	36474625808362006	PL0th0.	+ ##.
+bigint	-251776	90thth0S	###-
+bigint	-7140430779708847580	MI"a,9"	-a,9
+bigint	3405	999999999.9990	      3405.0000
+bigint	-6270741305369628457	0D00EEEE	-6.27e+18
+bigint	2827	xRN,	x    MMDCCCXXVII 
+bigint	6998284043106981644	9999999999999999B	 ################
+bigint	2984	"x"9$	x #$
+bigint	303	PL.9	+ .#
+bigint	1448	x9EEEE	 1e+03
+bigint	-631232	-09	--##
+bigint	-538973	0.9099SGL	#.####- 
+bigint	418	9é0L099D90	 é 0 418.00
+bigint	382074	99th99FM9	#####
+bigint	-8603033772204342944	x9.99999999999999999999999EEEE	-8.60303377220434294400000e+18
+bigint	-424654	90PL"x".999999999999990"z"	-## x.###############z
+bigint	966420	9FM99V99	#####
+bigint	-350769	00D9999	-##.####
+bigint	-748867	xRN,	x############### 
+bigint	307	99éS0D999	+30é7.000
+bigint	2710	99FMS90"x"	+2710x
+bigint	-396537	THFMSG9900	-####
+bigint	3236743283465694119	"a" RN	a ###############
+bigint	-168762466383411170	FMS"a,9"D999	a,9.###-
+bigint	189811	rn,	############### 
+bigint	-2234059638460660003	9999999D99999999999999999990	-#######.####################
+bigint	-836385	rnL	############### 
+bigint	4653224376446989849	99999L	 ##### 
+bigint	-879146	9"z"	-#z
+bigint	5043081470719130372	FM99	##
+bigint	538	L9.eeee	 5e+02
+bigint	2151	FM00TH9"a,9"99D9999999S99	021a,951.+
+bigint	950387	9999999SG909V	    950+387
+bigint	4051	FM"a,9"9SD90TH	a,9#.##+
+bigint	397623	09.EEEE	 4e+05
+bigint	-893525	B0"x"	-#x
+bigint	-8594584579359885049	FM00PR$	<##>$
+bigint	1741	C9DEEEE x	 2e+03
+bigint	458	x.9EEEE x	 4.6e+02
+bigint	1279	9999999FM$0099SG9	$0127+9
+bigint	-7990865633778530529	9PL99990BTHSG	# #####-
+bigint	918331	9th999D99SG	####.##+
+bigint	7683345010509874740	"z"	z
+bigint	173080	FM 9	 #
+bigint	3483	"a,9"9D09PR	a,9 #.## 
+bigint	215989	99999FM.90	#####.##
+bigint	-923482	9099.9909	-####.####
+bigint	-876943	99$9V99	-##$###
+bigint	106631	9999FM99"x"99"z"	1066x31z
+bigint	2795	x0EEEE x	 3e+03
+bigint	1743	90,.FMS	##,.+
+bigint	2037	9999999999th$999th9FM.	$2037
+bigint	4020	SG999	+###
+bigint	141182548020455340	9999VSG	####+
+bigint	2647175648842596984	9GthS	#+,
+bigint	879291	FML9D90	 #.##
+bigint	1929	L9.999EEEE x	 1.929e+03
+bigint	618634	9999999999MI"x"9	     61863 x4
+bigint	994345	0$9,9.99	 #$#,#.##
+bigint	472	99999999999909	            472
+bigint	-195900	9999999"x"9.999999	  -19590x0.000000
+bigint	8535850684996854668	PL9B99D90L	+ ###.## 
+bigint	-182914	99999D99PR	<#####.##>
+bigint	-688102	L99eeee	-7e+05
+bigint	-8005493257845499345	990 9"a,9"9D	-### #a,9#.
+bigint	781299	PL0"x"9G999D90L	+ #x#,###.## 
+bigint	1746	9009B.9900S	1746.0000+
+bigint	986050	xRN,	x############### 
+bigint	381513224698368092	9.999999999999999EEEE x	 3.815132246983681e+17
+bigint	219572	S99	+##
+bigint	1094	9999999THFM9	109TH4
+bigint	-2362230807484425266	STH 909	 -###
+bigint	1118	99999999th09.099PR	       1118.000 
+bigint	1105	D999999999	 .#########
+bigint	363600	099FMD909	###.###
+bigint	-782787476380952967	09999D	-#####.
+bigint	3773379000309502246	C9.9999999999999EEEE	 3.7733790003095e+18
+bigint	4095	$9.099	$ #.###
+bigint	-361304	FM$V999	$-###
+bigint	3214	99PLG9D99	 ##+,#.##
+bigint	4042	999th9.99	 4042.00
+bigint	-810767	099MI	###-
+bigint	2269	9$90L	 #$## 
+bigint	7304215796108520176	9999999999B9D99FM9	###########.###
+bigint	-372259	MI09099,D999	-#####,.###
+bigint	-6044595336066522286	FMPLPL09D099	-##.###
+bigint	630115	999999990V	    630115
+bigint	-4734786354462362160	99th0.9999	-###.####
+bigint	-125064	99999099 L9D9999999999PR	   <12506  4.0000000000>
+bigint	490621	FMé99BD9	é##.#
+bigint	378067	999999thPRTH	 378067 thTH
+bigint	3852	xRNFM	xMMMDCCCLII
+bigint	-8790911589123182835	9999999999999$PR	<#############>$
+bigint	249827	09.99EEEE	 2.50e+05
+bigint	3520	999FMS900é9	+352é0
+bigint	-3315318451588089375	L00.09	 -##.##
+bigint	672332	999$.S"z"	###$.+z
+bigint	-152340	099eeee	-2e+05
+bigint	2939	09G	 ##,
+bigint	-409714	rn	###############
+bigint	661537	09.999eeee	 6.615e+05
+bigint	-954790	FM9999V90PL	-######
+bigint	-8194835650130934033	éTH999.99999999999999999	é-###.#################
+bigint	2157	999D9	 ###.#
+bigint	2460	09.999999999999999EEEE	 2.460000000000000e+03
+bigint	3343	9999999é09D9009PR	      33é43.0000 
+bigint	-5432495173297133364	9,99.99999999999MI	#,##.###########-
+bigint	501	9999999FM 9S99D99	 +501.
+bigint	6968077522321748660	99	 ##
+bigint	-916900	éFM-.9009	é--.####
+bigint	682091	FM99.999PL	##.###+
+bigint	4640068998502509667	th099.999	 ###.###
+bigint	1330	909D9	 ###.#
+bigint	272143613630730507	MI9é0D0999th	 #é#.####
+bigint	424598	C9.99eeee	 4.25e+05
+bigint	466	9MI9D09	# #.##
+bigint	1584	MI99"a,9"9	 ##a,9#
+bigint	2319	x9.eeee	 2e+03
+bigint	-7625532960543295	x9DEEEE	-8e+15
+bigint	-954791	FM999.090	-###.###
+bigint	2377	L99eeee	 2e+03
+bigint	1240	G99D99999999999999999	  ##.#################
+bigint	426441159975137428	FM9TH9.09	##.##
+bigint	8	FM9999D09	8.0
+bigint	-7339376455032266031	9999999-99909S	#######-#####-
+bigint	3909473736753767432	SGTH9.99999999999999999	+#.#################
+bigint	-3648915671479623015	Lrn x	 ############### x
+bigint	-505493	99999999"a,9",S	  505493-a,9,
+bigint	-241976	9999999999MI9.999	     24197-6.000
+bigint	-2510202449747596001	"x"999.9999SG	x###.####-
+bigint	768053	9.99EEEE x	 7.68e+05
+bigint	3068790081028557079	99999TH09PR	 ####### 
+bigint	1371	C9EEEE	 1e+03
+bigint	-680397	x9.99eeee	-6.80e+05
+bigint	1410166629912481055	9FMth	#
+bigint	4518378183664108971	9999999999S9.99	+###########.##
+bigint	1292	9990SG.	1292+
+bigint	-420724	FM0é99PL	-#é##
+bigint	3891	 rnSP	      mmmdcccxci
+bigint	3828	rn x	  mmmdcccxxviii x
+bigint	157268	FM9"x",D999	#x,.###
+bigint	1046	"a,9"D99	a,9 .##
+bigint	3957	9999999999SG"a,9"99é.09	        39+a,957é.00
+bigint	2486	th9"a,9"9L.99	 #a,9# .##
+bigint	3182	9999.09	 3182.00
+bigint	30442	rn,	############### 
+bigint	335217	0$09-.9999999999	 #$##-.##########
+bigint	-205477	9TH99.9999	-###.####
+bigint	3572041271649119757	9,009D90SG	#,###.##+
+bigint	-377645	"a" RNL	a ############### 
+bigint	283104	FMS9"x"90th0D99999999999	+#x###.###########
+bigint	1937	FMRN	MCMXXXVII
+bigint	910538	90th999	 #####
+bigint	2481	rn	      mmcdlxxxi
+bigint	598441	999D9999	 ###.####
+bigint	789674	FMRN x	############### x
+bigint	-4115143095653203053	99$.S90	##$.##-
+bigint	-832680	9999999999,,9PLPL9.9	      -8326,,8  0.0
+bigint	-2150913152259145115	0th9909DFM9	-#####.#
+bigint	3491676140683886214	99999PRL	 #####  
+bigint	-8403335398096247280	rn	###############
+bigint	2406	PL9TH.990	+ #.###
+bigint	2000	FMSG9099D	+2000
+bigint	1744	FMMI,90.09	##.##
+bigint	-6145666839552898236	9.0099"z"	-#.####z
+bigint	-6315552489984145202	L9DEEEE x	-6e+18
+bigint	551319	xRN,	x############### 
+bigint	3565	x0EEEE x	 4e+03
+bigint	-364198	9FM"a,9"9D9999999999990SG	#a,9#.#############-
+bigint	-1973768128748705269	999999999.90S	#########.##-
+bigint	3617	FMSG9"x".9	+#x.#
+bigint	3896192454839988524	99999.9	 #####.#
+bigint	1381	9EEEE x	 1e+03
+bigint	2071	999D999999999	 ###.#########
+bigint	555	90G9.9990S	55,5.0000+
+bigint	2364	99999999999$9S	        236$4+
+bigint	1225	LrnFM	 mccxxv
+bigint	-3357694020003749321	9L09	-# ##
+bigint	111	9999999PL9FM,$9.99	1+1,$1.
+bigint	847	9DEEEE	 8e+02
+bigint	89758415902617495	SG0"a,9".990	+#a,9.###
+bigint	8758530308477088258	 rn	 ###############
+bigint	907627	SG990	+###
+bigint	739	S,99909	   +739
+bigint	2554	FMSG,	+
+bigint	803448	99999999.99999999999999999990	   803448.00000000000000000000
+bigint	443	FM999$PL9V99	44$+300
+bigint	377992	99.0th9	 ##.##
+bigint	175	 9S	 #+
+bigint	-6144375256258278327	99th$0	-##$#
+bigint	762590	$99PR	$ ## 
+bigint	9083654997923622527	99999999999MI990.999	########### ###.###
+bigint	2833	xRNSP	x   MMDCCCXXXIII
+bigint	8187992339194475910	9"a,9"9	 #a,9#
+bigint	2075	FM9"a,9"99S9B.9009	+2a,9075.000
+bigint	688	L9.99eeee	 6.88e+02
+bigint	3106112683456120542	L.9EEEE	 3.1e+18
+bigint	33916	9é	 #é
+bigint	3517	xRNSP	x       MMMDXVII
+bigint	3370797516990735473	9B9B9.09	 ###.##
+bigint	-862325	SG099	-###
+bigint	-560411	C9.9EEEE	-5.6e+05
+bigint	8949795368225602106	9 99G$	 # ##,$
+bigint	2083	99$9	 ##$#
+bigint	3855	FM99,S	##+,
+bigint	7381214282134150654	99B	 ##
+bigint	-7688673732316779478	9,$FMSL	#-,$ 
+bigint	-709533	FM009	-###
+bigint	2328	L9.9999999999999999999EEEE	 2.3280000000000000000e+03
+bigint	186767	"a" RNFM	a ###############
+bigint	-575512	99099th99.99999	 -575512.00000
+bigint	-699495	LrnL	 ############### 
+bigint	-549213	FM$9	$-#
+bigint	1796	rn	       mdccxcvi
+bigint	202	99D99	 ##.##
+bigint	937260	FM99909	#####
+bigint	-2912929101846425872	9FM"a,9"9"a,9"9	-#a,9#a,9#
+bigint	186	FMLé.99$	 é.##$
+bigint	603646	09.EEEE x	 6e+05
+bigint	620	99999999999FM0,é0D00S	62,é0.00+
+bigint	654582	9999D90	 ####.##
+bigint	3237	"x"999.9000	x ###.####
+bigint	1088754287454378135	090L0.99PR	 ### #.## 
+bigint	3481097469991783038	99999999999S9L.90	+############ .##
+bigint	-798932	999999999D9PL9	   -798932.0 0
+bigint	5784690573483986677	99"x".99	 ##x.##
+bigint	3697	FM999G	###,
+bigint	816936	0D90th	 #.##
+bigint	-3037716763040795973	PL0SG999LD9th9	 #-### .##
+bigint	2155677283529895853	FM,MI9,90	#,##
+bigint	672	999999999PL99099.99	         +   672.00
+bigint	-4154281491989724480	999999th909D9090FM	-#########.####
+bigint	-114527	9.9EEEE	-1.1e+05
+bigint	2983	MISG"a,9"	 +a,9
+bigint	-89014	9FMSG	#-
+bigint	1740	x9.99EEEE x	 1.74e+03
+bigint	-3755067588105118899	FMS99D99	-##.##
+bigint	482601	9Sé .	#é .+
+bigint	3991	C9.999EEEE	 3.991e+03
+bigint	3948	09DEEEE	 4e+03
+bigint	2429	FMRNFM	MMCDXXIX
+bigint	3394042994948061968	0G D90	 #, .##
+bigint	1536	999999999999PL$MI99D	          15+$ 36
+bigint	-357590	PL99	 -##
+bigint	698864	 rnSP	 ###############
+bigint	119	C.9eeee	 1.2e+02
+bigint	5815692067005318628	99	 ##
+bigint	436529	999999"a,9"999	    436a,9529
+bigint	2719	FMPL.90	+.##
+bigint	-516161	xrn	x###############
+bigint	551311	99999999.999	   551311.000
+bigint	939176	FM99TH	##
+bigint	1541	09.9eeee	 1.5e+03
+bigint	1776	rn x	      mdcclxxvi x
+bigint	7535904643875743975	999999999FM 99D99999999	######### ##.########
+bigint	-5124108345880848418	 rn x	 ############### x
+bigint	-445348723590516371	FM0BMI,0D99999999999999999	#-,#.#################
+bigint	-3002559790002257524	S	
+bigint	1619137644086197070	909D9	 ###.#
+bigint	-2646430128427651941	999B99PL.999MI	##### .###-
+bigint	2716	,999PR	  ### 
+bigint	826157536729607354	999999FMS90,	+########,
+bigint	2590	FM-99.999999999	-##.#########
+bigint	1887	99999"a,9".099$	  1887a,9.000$
+read	é+13	Sé09	13
+read	 2	,99MI	2
+read	    , 2 3,.00	9,9999,D09	23.00
+read	21	MI999	21
+read	 0,	9,	0
+read	  2.5	LTH9D0	2.5
+read	0+$9 	9	0
+read	 1>é23	9éG00	1
+read	 999,.00+0 	99B9,.999PL9L	999.000
+read	-1,,0	0,,9	-10
+read	-9x.95	FMTH9"x".999	-9.95
+read	0 1.5-	0L9D9S	-1.5
+read	$ 2	$9	2
+read	-00x0.005	FM909"x"B9D9999PL	-0.005
+read	-21.0000	FM9999.9090	-21.0000
+read	9+9$	9SG9$	99
+read	0.	FM0.9	0
+read	 +00 0z	SL00L0"z"	0
+read	-.0	FM99D099	0.0
+read	-12	99PR"z"	-12
+read	é $>-13	é9$99	-13
+read	11	9FM9999PR	11
+read	  -1.25	9TH9 S9.99	-125
+read	-99	FM99999PL.0TH	-99
+read	 +1,3	S99,9	13
+read	-00x2,<	909"x"9FMG	0
+read	99.95	9999.909	99.95
+read	3	FM990D9	3
+read	-999	999	-999
+read	 -01	909D	-1
+read	-0,0  01.250	0,9LL90.099	-1.250
+read	-0.004	0FM	0
+read	-99.	FM00D9999	-99
+read	1	FM999$	1
+read	-999	9é999	-99
+read	-12.00100 	99.9099PL	-12.0010
+read	 00021.00	00990D90	21.00
+read	-03	090	-3
+read	-9.95	G9MI9	-9
+read	0	9"x"$PLMI.9	0
+read	 +.50	09PLD90TH	0.50
+read	 -999	9900	-999
+read	-1é2.50	th0é9.99th	-12.50
+read	 ,9<110>	9TH"a,9"99D9PR	10
+read	é 12.34	é99D99	12.34
+read	-1a,9	0"a,9"	-1
+read	0,	MI9,	0
+read	  1+01z	S9909"z"	101
+read	 +9	S90	9
+read	 999	990	999
+read	0 00+5-	FM0 0.99S9	5
+read	1 9	FM9 99SG	19
+read	1	PL99FM$	1
+read	 00950	00BV099	9.500000000000000000
+read	 2	90.	2
+read	$   99	$9999	99
+read	  -<2	9999	-2
+read	  112	9999	112
+read	-   -1.000	9-9PLG0D999	-1.000
+read	a,9a,9 0100+	"a,9""a,9"90909S	100
+read	03.-	FM909D9999S	-3
+read	$ -1	99$S90	-1
+read	-1$-0	90$-99	-1
+read	-1.25	FM999.9	-1.2
+read	-0.05	9B0090"x"V909	-0.050000000000000000
+read	-3,	PL99B,.	-3
+read	  0	99DPR	0
+read	0.999	PL9-	0
+read	$-12	$09	-12
+read	9.5	0é09MI.09	95
+read	  2.0000$	B99D9909$	2.0000
+read	 0th0th+	0th09thPL	0
+read	x01x+	FM9"x"09"x".S	1
+read	12	90990.909	12
+read	 10x.0	99.9	10
+read	0	999FM9.	0
+read	   0-+	999-SG	0
+read	<02>	FM9099DPR	-2
+read	<25-> <	G,9D	2
+read	13	99990MI	13
+read	12>	0MI	1
+read	0.1	99	0
+read	  .0	9.9	0.0
+read	+101.	FMSG9999.99	101
+read	+0999.000	S0999D999	999.000
+read	-0,99.0000	MI0,99D9099	-99.0000
+read	     .00 	9999D999PR	0.00
+read	0	09,,99.	0
+read	 1991	PL9PLPLG$9	19
+read	$   0 	9 999MI	0
+read	+   10	PL99990-	10
+read	z -0 ,	"z"9PR	0
+read	 01000.0	09099D99	1000.0
+read	 00é$02 .	09é$90PR	2
+read	+1é23450	FMPL0é99V909	1234.500000000000000000
+read	1-3$+2	99$DSG	1
+read	 ,+000.95	S9099D999	0.95
+read	2+9x$0	9,,	2
+read	-   12	SG99999	-12
+read	0.999	099.S	0
+read	1,12th	FM9,9MI0th	11
+read	10	FMth9	1
+read	0.+00	90DSG99	0.00
+read	1	MI99V	1.0000000000000000
+read	-002.50	FM099.00	-2.50
+read	   +1	S9999	1
+read	  0$0,0th	909,0th	0
+read	-9,9	FM9GTH9	-9
+read	2	909D9PR	2
+read	+0x- 	0,	0
+read	1	9G Dth	1
+read	12 5	FM9V900PL	12.50000000000000000
+read	-0001.0	09TH99D99	-1.0
+read	12th	FM99th	12
+read	x0+5$5-	$9SG9	5
+read	  99$99	999$99	9999
+read	+  0	9L9SG999	0
+read	0-#.#	S0D9	0
+read	1.50	999.99	1.50
+read	  1-00 	999SG.90L	-100
+read	  10	9099	10
+read	3	TH9,9.999S	3
+read	999	S999.	999
+read	$ 2xz,.500	$9"z",.999	2.5
+read	0.5	S .9	0.5
+read	<1.25>	 990D99FM99PR	1.25
+read	0   10.00$	9G99D09$	10.0
+read	  2003000+	G009V999PL	20.0300000000000000000
+read	+9999.000	FMS9099.9909	9999.000
+read	+ 0x021	PL0"x"999	21
+read	   12.3	99909D9SG	12.3
+read	-123	999	-123
+read	1	FM9 999.	1
+read	 + 9.990	S 9.999	9.99
+read	-2.5	FM99D9	-2.5
+read	$  0.0z	$90D9"z"	0.0
+read	   9.5-000- 	9999.9990SGL	-9.5000
+read	1<+>	9FM9"x" 	1
+read	  9099	99999	9099
+read	1000	00999.	1000
+read	21	999PR	21
+read	.1<5	.G9	0.1
+read	0	999PR	0
+read	   é-02x.50	999é09"x"D09	2.50
+read	1-+	V,9,	0.10000000000000000
+read	  00.5	909TH.99	0.5
+read	5 $-	G099$	5
+read	.001	99999FM.0099	0.001
+read	-1	MIPL,99FM	-1
+read	-1.250	FM99999.990	-1.250
+read	11 TH2+	FM909 TH0SG	112
+read	<9<	GGthG0	9
+read	-23	FMPL9B99	-23
+read	$    0	9$9999	0
+read	 0000  	MI0909 9B	0
+read	-101	B99FM9V	-101.0000000000000000
+read	-11.00	99B0D99	-11.00
+read	 12x	99"x"	12
+read	+009.0	S099D9	9.0
+read	219+$	9 PLG$	2
+read	+.1	FM99SG9D99	0.1
+read	 1é2	9é00	12
+read	9.00z	MI9TH.90"z"	9.00
+read	-101	FM90Lé.9$	-10
+read	009.990-	9G,099.999S	-9.990
+read	 13.0000	99D0990	13.0000
+read	100	99,9SGVFM9	10.00000000000000000
+read	9.9500	99.9999	9.9500
+read	xx-12.	FM"x"99.9999	-12
+read	2.+	FM990D99S	2
+read	$  0099.250	$9th0099D90	99.25
+read	99.00+	L 99S.99	9.00
+read	a90	FM99"a,9"99	9
+read	x3>+	FM"x"99SG	3
+read	z-1	FM"z"999,9DPL	-1
+read	0,-55+	9MI99	0
+read	<1-00>	0-99thPR	-100
+read	-11	FM999-	-11
+read	+0.5	FMS909.9	0.5
+read	   .00 	LL9.99MI	0.00
+read	$999	009.	999
+read	-0$99	FMS0$9.09	-99
+read	     +.05	STH99999D99	0.05
+read	13	99V9	1.30000000000000000
+read	 2.500z	0PLD999"z"	2.500
+read	  - 1 	9LMI0MI	-1
+read	  0-1	999D	1
+read	2.5	PLGth9D999	2.5
+read	2+	th9SL	2
+read	$+21.5+	9,9L	2
+read	01. 25	FM09D0999PR	1.25
+read	   0,1,0++	9900,9PL	10
+read	12.5	 909-.99S	2.5
+read	 00>1 0,1$.00	MI0999,0$D90	101
+read	0	99999DPR	0
+read	-13	FM999	-13
+read	  -.950z	9thGD999"z"	0.95
+read	  000	9MI9009.	0
+read	92	th9	9
+read	-0.95	éé.MI9999	0.95
+read	 a,90th099+ 	9"a,9"0th999SGL	99
+read	-12345.00	90G990.09	-12345.00
+read	- .0500	MI9DTH9999	-0.0500
+read	112	9099	112
+read	$11	0Dth	1
+read	-3$x	FM90$"x"D	-3
+read	-1	0th0	-1
+read	-1.25	S9.99L	-1.25
+read	 12.5000x$	99.9999$	12.5000
+read	+0009+$.0	SG0999$.0	9
+read	$.00	FM9G$.0099	0
+read	a.,9+.####	S"a,9"9D9909th	9
+read	 11+	9thTH99.S	11
+read	  -10 0	th9999PL0	-100
+read	a,9--112.0	"a,9"-999D99TH	-112.0
+read	09.9+	099D9999FMS	9.9
+read	 + .000	99SG9D099	0.000
+read	 -01	099V	-1.0000000000000000
+read	9.95	,99TH	9
+read	  001	,0V00	0.0000000000000000
+read	-0.005	9990D999S	-0.005
+read	 ,1+	90DS	1
+read	<15+	SGFM9VG 	1.0000000000000000
+read	0.004	FM99D9	0.0
+read	  a,9 + 2	99"a,9"9PL9	2
+read	-13	S9"a,9"é	-1
+read	    .9500	999.0909	0.9500
+read	 99$50	990$D90MI	990
+read	é    .0000+	é99999.0099S	0.0000
+read	< 0	G S9D0 	0
+read	 -9.950	99.990	-9.950
+read	     . 9,	999G99,	9
+read	 $ 2	99	2
+read	x-10,.	99,LD99FM9PL	-10
+read	   0	9L99	0
+read	0+	FM9SG	0
+read	3.0000	FM0.9900PR	3.0000
+read	12.50	FM9990.90th	12.50
+read	   -3	S9999.	-3
+read	0	9	0
+read	-13	MI909"a,9"99.99	-13
+read	  -1	S9$99	1
+read	 0	9	0
+read	-0.5	$S9"x"99	5
+read	-1$	FMS9$th	-1
+read	-2<5,	0	-2
+read	0+é+,	0éFM,S	0
+read	-15	FM-9V9	1.50000000000000000
+read	 1 01.010	9L99D099	101.010
+read	2+	FM999DS	2
+read	0+1	FM0THSG9TH.	1
+read	2.5	9FM.0PR	2.5
+read	9.99	S9,G9	9
+read	-0.004	990.09	0.00
+read	.999	FM9D990	0.999
+read	+10TH+	FM9PL90TH	10
+read	    11.0	9,999.9	11.0
+read	+121.	GPL999.FM99TH	121
+read	  234>.500	G999TH9.099	234.50
+read	<2.0>	FM99999,D0PR	-2.0
+read	1234.5	SG-99"a,9".99	23
+read	x-##0	"x"V990	0.000000000000000000
+read	-10	9999FM	-10
+read	+0 00x00	S0 99"x"99	0
+read	0009.	FM0099.99	9
+read	-25	FM9V9	-2.50000000000000000
+read	+0$0 01	S0$0L990	1
+read	00>+	FMthth99909.S	0
+read	 0,.50	0,D09	0.50
+read	   00.9990+	99909.0090S	0.9990
+read	-99	9V0	-99.0000000000000000
+read	 $<12345>	$09999PR	-1234
+read	 00	00B	0
+read	 0.	thD	0
+read	-13	FM99909S	-13
+read	 ####0	9.909	0
+read	112.00	999.90PR	112.00
+read	$0	FM$9G9	0
+read	1+	FMMI9SG	1
+read	-1.25	FM,99S99"a,9"9	-125
+read	00003.00+	09B999D99SG	3.00
+read	-0	0-9TH099D9990PL	0
+read	x+1>	9D9FMSG"x"	1
+read	 x.0000	9"x"0.9099	0
+read	a,9 -9	"a,9"99B	-9
+read	99.5	FM900L	99
+read	10, 9é	FM909"a,9"é	10
+read	9.5+	99G90.999FM9S	9.5
+read	-00.05	909.99	-0.05
+read	x099x	FM"x"909V99	0.990000000000000000
+read	  +11 	FM9 PL999L	11
+read	  x 10	99"x",0V9PL	1.00000000000000000
+read	-1	999D99"z"	-1
+read	x1.25	9FM9.99	1.25
+read	  0x1,x3	90"x"9,9	1
+read	 000-.0000	09TH0.9999	0.000
+read	-999	FM900D	-999
+read	  1	 9	1
+read	0>x.-0	9"x"9,,	0
+read	10+a,9th	FM99SG"a,9"th	10
+read	   -1000	999TH9.999	-1000
+read	2	FM990é.PLPL	2
+read	 1,0	9,99	10
+read	 10 	9PR	1
+read	-000100	FMPL0PL999V999	-0.1000000000000000000
+read	-9.5	999G9.99SG	-9.5
+read	1	MITH99L900D99	1
+read	00,0 1.25	FM909G9 9.99MI	1.25
+read	-25	FM99Vth99	-0.250000000000000000
+read	a,9 +112.0	S"a,9",909D9	112.0
+read	0.1	9"x"éD9$	0
+read	.5+0	99G99.0FM9PL	0.50
+read	 9,.5000	99GD9099	9.5000
+read	-2 1.00	S9 9D99	-21.00
+read	  st001+	FML th9099PL	1
+read	  0x00.1000	G0"x"99D9999	0.100
+read	$x-009.950	S$"x"099D909	-9.950
+read	-101	9,99B	-101
+read	012.z50	9099."z"99PR	12.0
+read	1,.3	FM0,.9	1
+read	  , .0+	B999.9Sth	0.0
+read	0000a,9	FMMI0099"a,9"	0
+read	-11	09$9th	-11
+read	9.99	99"a,9".	9
+read	- $-100z	-9$9V99"z"	1.000000000000000000
+read	a,9112	"a,9"099DMITH	112
+read	-00123.46	FM09999D99	-123.46
+read	   3 	999	3
+read	- 10	9-99	0
+read	-12	9L9PRth	-12
+read	-01$	S99,09.$	-1
+read	- 00x	-00"x"	0
+read	+11 ,	SG99 9,	11
+read	101	FM009PR	101
+read	  3.0+00 	99.999PR	3.00
+read	-99	9990D9PR	-99
+read	 x+010a,9	S9"x"099"a,9"	10
+read	<1235>	FM9th9909PR	-1235
+read	 x-10	S9"x"00	10
+read	0	FM9	0
+read	 #0#.	B99.	0
+read	-001	099D	-1
+read	12x.34	9 FM99.90PR	1.34
+read	  012.0 	909 9D99L	1.0
+read	 +0	MIPL9	0
+read	 1,1.000 	0,9BD999PR	11.000
+read	 -2	999D	-2
+read	-112	99THPL	-11
+read	 0$,1	0,9V0	0.0000000000000000
+read	-21	FM9B9	-21
+read	1x0	99"x"9VPR	1.0000000000000000
+read	1.5	FMMI9.99	1.5
+read	-99.95$0	FM9TH99.90$0	-99.95
+read	-9.95	MI9FMth99,99D99	-9.95
+read	+99.0	FMS99D09	99.0
+read	.00	99.99	0.00
+read	112,.00	9999,th.99	112.00
+read	2	FM9	2
+read	t h0	FM90th0	0
+read	-9-9.00	9-0D99	-99.00
+read	 -999-9	9999-9	-999
+read	100 	9MI9V090FMPLL	10.00000000000000000
+read	+1.5	FMSth9.99$	1.5
+read	99	FMMI9,9.99	99
+read	-0010	0FM099D	-10
+read	$+0.50	SG0D9th9	0.50
+read	100	FM9th9909.S	100
+read	.95-	FM9D90MI	-0.95
+read	  -10	9999D	-10
+read	-10.00	99B99.090thFM9	-10.00
+read	    0, 1.25$	9990GL9D99$	1.25
+read	     -1	S,L9999	-1
+read	9.95	"x"THD9	0.9
+read	-9.5	FM 9D9090PR	9.5
+read	+   2.0+0	SG,,90D999	2.00
+read	0.004	99D09MI	0.00
+read	0-	9-L	0
+read	9é.000	FM,9éD990	9.000
+read	99.95	FMPL90	99
+read	 12	99	12
+read	    -1 0	9G999PL9	-10
+read	 0-+z	9 9-.SG"z"	0
+read	1   x  3+	9L9"x"990PL	13
+read	    00	99900	0
+read	-10$,	S00$,	-10
+read	Tx00+z	TH"x"VFM00S"z"	0.0000000000000000
+read	 - 09+	9-9099S	-9
+read	  3.00+0	L9.th00PL09	3.000
+read	-9999	FM99909	-9999
+read	     +.0200	S99th99D009	0.020
+read	a,9000.	"a,9"99009FM.099	0
+read	    2-	99999MI	-2
+read	-123	FM999	-123
+read	-9.950	th999D999	-9.950
+read	 -0123	,09th909	-123
+read	 $ a,9 0z	9$9"a,9"9D"z"	0
+read	--11é.	FM-90S9é.9	-11
+read	1	FMS0D9	1
+read	3+rd	9thS	3
+read	   1 TH	9999THPR	1
+read	999	FMSG9990V0	999.0000000000000000
+read	 2$é1.00+	99$é0D09SG	2.00
+read	-01.250z	99SG09.999"z"	-1.250
+read	$100	$th99999FM.PR	100
+read	2,	PLG9	2
+read	, <2>	99PR	-2
+read	+-.2###	FMSG-D099	0.2
+read	11	FM90PR	11
+read	-12.34	SGth09D9	-12.3
+read	  0 	9B9PRL	0
+read	-000.950	SG099D9999	-0.950
+read	-10	9MI99	-10
+read	   0	990	0
+read	-1-,1	90-,9	-11
+read	 x    .005-	9"x"9999DS999	-0.005
+read	   0+	9G9SG	0
+read	12.50	09FM0PR	12
+read	1	9SPL	1
+read	$-99990	S$99V090	-9999.00000000000000000
+read	5 >+	SPL9FM	5
+read	x11-	FM"x"999BMI	-11
+read	x1	9.,9MIPL$	1
+read	<3>	FM99B990PR	-3
+read	100 ,	FM999G.	100
+read	  13.00$	999D99$	13.00
+read	10	90L	10
+read	-100	9099PL	-100
+read	-99.5	FMPL0-	-9
+read	9	0.99"z"	9
+read	-0.999	9.FM90	-0.99
+read	9.99	FM099PL9	999
+read	-1234	FM0909D99	-1234
+read	13	99L	13
+read	99 .2	FM99LD9	99.2
+read	00z	0FM9"z"	0
+read	 -09.500	09.999	-9.500
+read	-   010	-99000	10
+read	-9.00	FMPL9SG99.90	-9.00
+read	99. 95+	FM99.999SG	99.95
+read	 00009.0	$FML09990MID09	9.0
+read	,101+	099S	10
+read	 0000 0a,9+	0999L0"a,9".PL	0
+read	12.34	999	12
+read	 09	099D	9
+read	,9	FM90,0	9
+read	0	09,9GPL	0
+read	+  000005	PL99099V990	0.050000000000000000
+read	 2>.50	99D99	2.50
+read	+9> .>0	9thFM	9
+read	,<955,0	S9th9	9
+read	 +0	9S0	0
+read	+010$	S0999$	10
+read	 -99	999	-99
+read	  9.950+	 99D999S	9.950
+read	 x +0	S9909	0
+read	$  101.00	$9TH099D99	101.00
+read	0	,9FM9	0
+read	0.0001	,99.9MI	0.0
+read	$.5-0	$9.9SG9	-0.50
+read	1 .25	FMth9 D999	1.25
+read	-1	99"x"99thD9	-1
+read	 -0.9990	,0D9999	-0.9990
+read	a,9 1.25	"a,9"9D99PR	1.25
+read	0	99999V9	0.00000000000000000
+read	+2	FMS 990thD	2
+read	-##-#2	FMMI-99-0	-2
+read	 -003	9099	-3
+read	 10	99	10
+read	+   10	PL,990	10
+read	003-	FM099Sth	-3
+read	-3.0	S9DFM09	-3.0
+read	 02,01	09,09	201
+read	- 9999.000	MI99990.999	-9999.000
+read	1,2,-.500	FM9G9,SGD9909	-12.5
+read	-1000	FM999PL	-100
+read	1	FM9	1
+read	5<0>	V9,MI	0.50000000000000000
+read	0.0001	FM09é.999MI	0.001
+read	2	9G9S9	2
+read	0013-	90999SG	-13
+read	0x.+	FM999"x"D99S	0
+read	010.0	FM9099.09	10.0
+read	2	9PR ,	2
+read	  .05-	FM9 LG.0999SG	-5
+read	1,2.34	FM9990G0.09	12.34
+read	 09999.0	TH09099D9	9999.0
+read	+ 10	9S0	1
+read	x-1	FM9"x"99	1
+read	+ 0é10x	SG90é90"x"	10
+read	-.5	FM9999D9999	-0.5
+read	-<012,345	000V009	-12.30000000000000000
+read	1.	FM99,TH.9	1
+read	-1234x	0999.	-1234
+read	20	9FM9	20
+read	-x1 0.	9L9.0	-10
+read	-101	999"x"FM99D9MI	-101
+read	-0.1	FM999S	-1
+read	-12345	FM9S9990.90	-12345
+read	  3.00	990Dth999	3.00
+read	$ 123.46	$909.90	123.46
+read	 .0-	99D9MI	0.0
+read	1x.5+$	FMth9"x".9S9$	1.5
+read	--  10000	MIMI9990V090	-1000.00000000000000000
+read	-9999	PLL9999FMD9999	-9999
+read	  9.99	9999	99
+read	-+   -2	-9999	2
+read	> 00010$	09990	1
+read	1,01	FM999G99PR	101
+read	 0$ 1.+00	90$MI9DSG90	1.00
+read	-0.5	S99.099	-0.5
+read	0+-#	FMSG9TH	0
+read	- 011$2.000	-099$0.909	112.000
+read	-99.0000	th,99D9909	-99.0000
+read	-1235	B9999.	-1235
+read	0000.050	90999D909PR	0.050
+read	123.456	B,09FM99D99	123.45
+read	 0002.0000+z	0900D0909PL"z"	2.0000
+read	,9<9.95>	99,FM"a,9"999D999PR	995
+read	-12	FM999	-12
+read	-1.5	9é9B"z"	-15
+read	-1.	990DFM0999	-1
+read	+  13.0000 	PL99TH9.9909L	13.0000
+read	10	999	10
+read	00-2 	FM099LPR	0
+read	  0th0	99th	0
+read	-101	999DPL	-101
+read	-0.004	FMTH,999D0999	-0.004
+read	$123.5	FM$,999D9	123.5
+read	-100z	LPL999"z"	-100
+read	-5<$	9D	-5
+read	0100	FM90999	100
+read	1 -	99.SG	-1
+read	-9-	FMPL0-	-9
+read	+0-00,12.500	S0-99,99.900	12.500
+read	9.00	FM"x"99D990PR	0.00
+read	000TH-th+	090TH-thSG	0
+read	-0.0001	SG,990éD9FM	0.0
+read	0.5	FM$D09L	0.5
+read	3+RD	990STH	3
+read	1100> 	9TH0V99PRL	11.000000000000000000
+read	0+	9999PLMI	0
+read	99	MI990-éD99	99
+read	0 0	990$FM9L0	0
+read	z-0##	"z"FM99	0
+read	   100,$	99999G$	100
+read	a,92.500-	"a,9"9.099S	-2.500
+read	5,,->2	90FMthGFML	5
+read	0000.--1	0999DSG9TH	0
+read	-10	MI-th99999	0
+read	-21	99S0LD	-21
+read	12	 thSG0FMPL	2
+read	0	0PL$	0
+read	  $ 1 	9,$9PR	1
+read	0-01	FM0SGTH99$	-1
+read	.0	FM9D90	0.0
+read	999 .00	999L.90	999.00
+read	0.004	MI9BTH99	0
+read	1.25	90999.99PR	1.25
+read	-2.+	FMTH9.9S	-2
+read	-101	S999D	-101
+read	3	0L9$90th	3
+read	-101.01	099THV900	-1010.10000000000000000
+read	0a,93	0"a,9"0	3
+read	0	FML9 	0
+read	$   0+	$9990SG	0
+read	0.004	D9	0
+read	-1,	9G	-1
+read	-99.00	9,999D99	-99.00
+read	    2+	9,999S	2
+read	11.	FMPL99D099	11
+read	99.5	FM9999"x"MI.99	99.5
+read	 123+	099PLD	123
+read	 -1.500	PL0.999	-1.500
+read	01.5	900.9	1.5
+read	13	FM,99"x"9.999	13
+read	0+	FMMI99SG.	0
+read	 000$x00.0 	099"x"99D9PR	0
+read	#-.##0##	FM9-THD0099	0.0
+read	  1x12.0	99"x"00D9	112.0
+read	0.05	DPL	0
+read	+-.99.5	FMPL-90D09	0.99
+read	 -100-z	FM9THVMI990MI"z"	-1.000000000000000000
+read	 0,.950$	0,TH.990$	0.950
+read	12éx$3.5	FM99é"x"09.99	123.5
+read	30	FM909V99	0.300000000000000000
+read	-10	909PL	-10
+read	010+,,	099SGG,.	10
+read	 +01-.25	0BS9-D90	1.25
+read	 1.25	9.99	1.25
+read	1250	FM90V999SG	1.2500000000000000000
+read	 é  11-2.	9é909-9D9	112
+read	  <13	999	1
+read	$-99	9FM$00	99
+read	  00	,09	0
+read	01.	FM9900D99	1
+read	-0.005	S99909"a,9"$.9	0.0
+read	++  0a,900-1	PL90"a,9"99-9.	901
+read	$3-	TH$09DS	-3
+read	. 005	99 DL999	0.05
+read	x00	9FM"x"909MI	0
+read	 <2a,91.00>	99"a,9"9D99PR	-2.00
+read	 1.50+	99B9.99S	1.50
+read	 0101..0	0999th.9	101
+read	9.99	9.99MI	9.99
+read	1$ 01	FM999 99PR	10
+read	-0.5	-099D999MI	0.5
+read	, 9 9.	,9PR	9
+read	1000+z	9099S"z"	1000
+read	   9.0	999D99	9.0
+read	0+	FM990SD	0
+read	xx-2 $-	FMS$9V0	-2.0000000000000000
+read	+0	FM99S990	0
+read	-1.25	99900"x"D09	-1.25
+read	<00.9500>	09.0099PR	-0.9500
+read	02.5	FM09.99	2.5
+read	+10	SG9G999FM	10
+read	-12	999th9	-12
+read	a,9 +0001	"a,9"FMS 0999	1
+read	0+0 0000	009FM9V09	0.00000000000000000
+read	05	9	0
+read	2.000$	9.990$	2.000
+read	11-	99S	-11
+read	-99.5	9th9.FM9999	-99.5
+read	13	999	13
+read	2	0-99	2
+read	1x00.0-	9"x"90.9SG	-100.0
+read	-0,2	FM,90G9th	-2
+read	 -1000z	FML99999."z"	-1000
+read	a,9 <1234>$	"a,9"90V909$PR	-12.340000000000000000
+read	 0a,9	9é"a,9"Dth	0
+read	.99	FMth9.099S	0.99
+read	2-10	FM999	21
+read	 9.9900	FM 99D9990	9.9900
+read	-09 .9,9	09 .99	-9.9
+read	TH0TH	FMTH9TH	0
+read	-00x2.5000$	00"x"9D9999$	-2.5000
+read	-2 	9PR	-2
+read	1x$	0$9FM	1
+read	3	FM0D99L	3
+read	+00.0	STH099D09	0.0
+read	9<-	,0L.	9
+read	  -1	99th9	-1
+read	00021,	FM09999,	21
+read	+ #0,..	SG,9GD	0
+read	+   -0$1	SG999-0$9V	1.0000000000000000
+read	 0.00 	0D99PRTH	0.00
+read	   009.00	99009D00	9.00
+read	é-12.	FM999é90D9	-1
+read	<010,> 	9999FMPRL	-10
+read	 $-00+0950	9$0009V990S	9.500000000000000000
+read	-0 	S999LB	0
+read	0.1	9PL	0
+read	9.50-z	9DS99"z"	-9.50
+read	   01.50+	9900.99PL	1.50
+read	5xx-x	0G	5
+read	 2.1	9FM.9	2.1
+read	0.1	B-D09MI	0.1
+read	-12.5	B09999.99	-12.5
+read	é1+2-.5	FM9é9SG9-.9	12.5
+read	-3.00	FM999D0090	-3.00
+read	<13>	FM9909PR	-13
+read	99	PL990	99
+read	11	0-99SG	1
+read	 1 234.500+	0L999.9099PL	1234.500
+read	  a,9  +.0	S9,"a,9"99.9	0.0
+read	 $1-	999S	-1
+read	   101.01 0 	99999.99L9PR	101.010
+read	+    0	SG9 99V9	0.00000000000000000
+read	10.0 	99.9PR	10.0
+read	  10,.0	9999G.9	10.0
+read	10	TH99,	10
+read	$ -.10$	$B9D99$	-0.10
+read	  0é00.5	,0é99.99	0
+read	10	9	1
+read	999.	FMMI99999D99	999
+read	-0.1	FM99,G909.999thPR	-0.1
+read	-0.95	SG909-th	-9
+read	x    <.50>	TH"x"9999.99PR	-0.50
+read	x .950-	"x"9D999S	-0.950
+read	-00.5000	000.9999	-0.5000
+read	+ 0é,9	SG90é,9	9
+read	-### .#1###	999 D99TH99FM	-0.1
+read	-99.95	9 9PL	-9
+read	éx-2.	FMé"x"0THD9	-2
+read	-$ 1	MI$ 9FM	-1
+read	100+-x	FM999S	100
+read	21	00909 S	21
+read	-1.0	9TH9thL999D9	-1.0
+read	10 0	909L9	100
+read	00000.50+	09999.99S	0.50
+read	  2-9.0	,9th9.9	29
+read	13-.00+	90-.90SG	13.00
+read	13z	S9B9"z"	13
+read	 01+$	099PL$	1
+read	-123 .46	FM99990D99	-123.46
+read	9.5	THFM9.9	9.5
+read	-100	99999	-100
+read	-  2000	99-99V999	-0.2000000000000000000
+read	 0	09	0
+read	   .004	9TH9.099	0.004
+read	20	FM99999S	20
+read	 0+	909.SG	0
+read	  0,.950 	909,.999PR	0.950
+read	1$23400	FM0$9MI9V909	1234.000000000000000000
+read	5++1<$	"x""x"MI00	1
+read	-21	MI,999	-21
+read	0< -9	"x"VPLGMIFM0	-9.0000000000000000
+read	é-100	é999th0	-100
+read	  1-	990SG	-1
+read	5<x>.5$	SGthth9	5
+read	 3.-	 9D9S	-3
+read	   .0040	9 .9999	0.0040
+read	x.5+	FM9"x"99D0S	5
+read	    -1	G9999	-1
+read	0a,9.500	0"a,9"D099	0.500
+read	-10	FM9TH999	-10
+read	-.05	th999GFM9MID99PL	-0.05
+read	+$x10x	SG99MIFMPL.	1
+read	1234	9909	1234
+read	100	FM999	100
+read	0000	FM90999	0
+read	9.95	FM999D99PR	9.95
+read	+1	FMS9,99	1
+read	-2,.,5000	999th,FMD0990	-2.5000
+read	a,90	FM"a,9"B9	0
+read	-2.5	PL9FM0BD999	-2.5
+read	-3	,9SG	-3
+read	012.0$	FM09th9D09$	12.0
+read	101.010-	999D909S	-101.010
+read	-10a,9	FMS99"a,9"	-10
+read	+123 .456	FMSG99009.999	123.456
+read	+1234.5	FM999S0D99	1234.5
+read	0	FM99999B	0
+read	+001th1$	FMSGB099th0$	11
+read	      -.9990	PL99999.9999TH	-0.9990
+read	-1 01	99 99	-10
+read	  0	90	0
+read	xth13	9"x"thFM999	13
+read	+  009.5000	PL9099.0999	9.5000
+read	--1.250	-9D999	-1.250
+read	 9,1+	90S,.	91
+read	-0.	FM99 9-9.99	0
+read	1.25	FM99,MI99D	1
+read	10.-	FM99D999STH	-10
+read	1$2 	FM999MI$0	12
+read	0.5	D9909	0.5
+read	   --0 	,999MI	0
+read	+,-13TH	SG-99TH	1
+read	1a,92.5	9"a,9"9.9	12.5
+read	0.1	999,9LD909	0.1
+read	9-.95-	FM990D99SG	-9.95
+read	 9	FM9B99.99PR	9
+read	$$.5+	FM99$90$.999S	5
+read	T2H10	FM999TH9L0	210
+read	00-23.46	FM09MI099D90	-23.46
+read	-21,.0	99,.9	-21.0
+read	123+	,999PL	123
+read	9x9+	FM0"x"9D99S	99
+read	+1##+	PLth99thSG	1
+read	 a,9 <10	L"a,9"90D	10
+read	1 2 -1 12	999L9B0	1211
+read	-101	SG9	-1
+read	-12$3.46	9999$0.90FM	-12346
+read	  <-9.9500 	9G9D0990PL	9.95
+read	 z  101.0	"z"9999D09	101.0
+read	.0	9SG9MI	0
+read	0	9	0
+read	+0	FM9PL99é0.	0
+read	-009a,99.0000	SG099"a,9"9.9990	-99.0000
+read	0.5	DS99	0.5
+read	$001 12	MI$099FML99	112
+read	12.50-	90D99MI	-12.50
+read	0	9.,PL,	0
+read	x0+$	FM"x"V0$S	0.0000000000000000
+read	0.0001	FM9THB	0
+read	$000,,	MIDth"x"$PL	0
+read	-0.999	9.990S	-0.999
+read	 RD  3	9TH99	3
+read	00-1	0th9MI9.	-1
+read	 591+>	MI9FM	5
+read	 $   -2	9$L99V0	-2.0000000000000000
+read	-101	FMS99L990	-101
+read	-0	FM$909SG09	0
+read	<99>	090PR	-99
+read	x-0. 3	"x"0 9	-3
+read	-0001	90FM999	-1
+read	1 $-	MI9$thV	1.0000000000000000
+read	-10+	FMSG99B9	-10
+read	9.99+	9th990.99THSG	9.99
+read	+.0$	FMS G9.0$	0.0
+read	-1234.5	PL0FM999.9	-1234.5
+read	  00 1.000  	G09L9.9999PRL	1.000
+read	  +1xSTst	S9990THth	1
+read	-1$ 	FM0$9L	-1
+read	1,.0.	FM99,.099th	1.0
+read	 -10 1.0	S9999.9	-101.0
+read	0.005	9.9PLL	0.0
+read	-12	9FM,MI09	-12
+read	-12.50	PL"x"PL09	12
+read	 x$-999	9$9999	-999
+read	 0th	9th"z"	0
+read	-1>2.34	MI9-999DFM99	-12.34
+read	-10a,	FM09"a,9"9	-10
+read	  -1000.0000	PL99909.9999	-1000.0000
+read	0+z	9S"z"	0
+read	0x0	SB0"x"0	0
+read	  -1	9SL9	-1
+read	009-0$	TH9099$SFM	-90
+read	9	990.90	9
+read	  -21	9G99	-21
+read	-010.00	090.99th	-10.00
+read	 -13	S990	-13
+read	+ 9.5000	SG99.9099	9.5000
+read	  -.050	99D0099	-0.050
+read	é-950	999é,FMV909	-0.900000000000000000
+read	 12+	9,9PL	12
+read	1.5	999BL.90MI0L	1.5
+read	   é.00+	99éD99SG	0.00
+read	00.0040	FMG9909.9990PR	0.0040
+read	  0	FMMI 09	0
+read	0	09FM	0
+read	é  10,00	é909,V09	100.00000000000000000
+read	0+0><+,	VLL09	0.00000000000000000
+read	+999	FMSB909.99TH	999
+read	 x9.00	9"x"0th.99	0.00
+read	x 01	 9"x"09	0
+read	3.0	FM99D0999	3.0
+read	--9<9	9D	-9
+read	-002é0	B099é	-2
+read	 z 0TH+	9"z"9THPL	0
+read	2.5	99909THD9	2.5
+read	z995	"z"FM999V9	99.50000000000000000
+read	+0000z	SG,0999"z"	0
+read	-0.0001	FM9999.	0
+read	-00.1	00.9	-0.1
+read	  01.5	,0TH9.9	1
+read	  +0z02	9G0"z"0S9	2
+read	0-#é$#	FM9é$9	0
+read	2	FMB99	2
+read	 00000.1	09909D9	0.1
+read	  9x9é9.00 	999"x"9é0.99MI	99.00
+read	   110	9999D	110
+read	99.5	MI999.999	99.5
+read	 999.00	909.99	999.00
+read	1.5	0D9	1.5
+read	 999 	909 	999
+read	 29-99.00	9-09.09	299.0
+read	1234.5-	FM99999.9999MIL	-1234.5
+read	1.25	FM99990TH.99	1.25
+read	-#-1 ##$	0 99$	-1
+read	-.05,00-	FM9-D0090SG	-0.500
+read	 1.00	09G.99	1.00
+read	99.95	"a,9"9"x"99D90S	9
+read	-3	99900D9$	-3
+read	-099	0FM99.	-99
+read	<2>	9999G9PR	-2
+read	<9>	9thPR	-9
+read	-99	FM0TH99th99	-99
+read	0TH	990TH	0
+read	-3	9.	-3
+read	3	FM99L99-9D9009	3
+read	-1 .5.	9-9L.FM099	-1.5
+read	 +.00	S9.09	0.00
+read	-1.5	TH99990PR	-15
+read	-0.0001	TH9D99	0.00
+read	0é1.5+	0é9.9FM9S	1.5
+read	   9.5000+	999.0999PL	9.5000
+read	a,9 99.9.0000	"a,9"990D9990	99.9000
+read	-101.01	09 000D9TH09PL	-10.01
+read	--9.95	FM-999.90"z"	-9.95
+read	0.	GS99	0
+read	 th 000	9th099	0
+read	-00,010	09,999	-10
+read	0.0001	,L99.99S	0.00
+read	   -.50	99 .909	0.0
+read	 01.+	00DPL	1
+read	  .004+z	99.S999"z"	0.004
+read	21	FM999	21
+read	3 RD	9 TH	3
+read	1 .5	FM9LB.TH999PR	1.5
+read	a,9010a,9	"a,9"90FM99"a,9"DMI	10
+read	0+-,	FM9990GS	0
+read	+9+$0,5	999	9
+read	2.5	FM0PR	2
+read	# #z1	FMMI9 0"z"	1
+read	 000.00	099.99	0.00
+read	0,.	FM990,D9	0
+read	x  +  2	9"x"G9PL99	2
+read	-9.95	FM99S"a,9"D9099th	-9
+read	 +.00	Sth9.99	0.00
+read	55-09x9	9PR"x",	5
+read	 1 0	99 9	10
+read	13-	FM999MI	-13
+read	100	MI099DL	100
+read	<0010.> 	FM9099B0.9PRL	-10
+read	1-.92..,	0	1
+read	+13	S90	13
+read	    1.00+	9,L99.99S	1.00
+read	-123- 	FM-9999V0MIL	-123.0000000000000000
+read	  0120	9909V90	12.00000000000000000
+read	  .##+	L,.99S	!number
+read	-.###	D999	!number
+read		FM9B9	!number
+read	 -	L9	!number
+read	-## #.### 	99THLth0D999PL	!number
+read	+ #.####	SG,9D9099	!number
+read	 -.####	,.9999	!number
+read	.	L0.,	!number
+read	+##	FMPL90	!number
+read	.1	V ,L	!number
+read	.+	D	!number
+read	#.	9FM9thDPR$	!number
+read	$1<0,,	SVGS	!cannot use "S" twice
+read	#.##-	9D99SG	!number
+read	- x.#	MI,"x"D99	!number
+read	 >	,	!number
+read	9.5	PL,TH.99	!overflow
+read	$	$	!number
+read	-3	PL .99PL9L	!overflow
+read	$ #	$09	!number
+read	5>$x<,	S"x","x"	!number
+read	-2.5	FM"a,9".0999	!overflow
+read	#.#x#-	FM0D09S	!number
+read	+, 0>x..	VSGPL0MIV	!number
+read	$,,<- 9	"x"	!number
+read	.+>	9.0	!number
+read	>	thS09 $	!number
+read	  1	,,VPR	!number
+read	$5529	"x"9.,9th	!overflow
+read	-#é#	FM9é9	!number
+read	x-#.####	"x"9.9909	!number
+read	 x+x5	9	!number
+read	.#$$#	FM.0$9	!number
+read	-99	9FMTH.0909	!overflow
+read	>99x	FM0PLPR,	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+read	,<x.1	MISGDFMD	!multiple decimal points
+read	 - 	,LPR	!number
+read	-#.	FM9.	!number
+read	0.1	é9S	!number
+read		MI	!number
+read	+ 	S9THLD	!number
+read	--#.###	-MI9D009	!number
+read	 1.$0	thSPRth9S9	!number
+read	> 2>	V9th"x"9th	!number
+read	--0 ,95	.GPR"x"	!number
+read	-#	 thV99	!number
+read	x.###-	"x"B.900"z"S	!number
+read	>,11-0,>	th9L	!number
+read	 - 	L0L	!number
+read	55	,SG	!number
+read	+20	S0D	!overflow
+read	-#	FMthMIPL0V	!number
+read	-112	$	!number
+read	0+ 	PR "x"9.S	!"9" must be ahead of "PR"
+read	#+	FM,9PL	!number
+read	-21	 S	!number
+read	 #.z#	9."z"9	!number
+read	>>1x9	.FM	!number
+read	29$,>2.	FM	!number
+read	0.005	FMPR	!number
+read	+# ##,.	thSG999G.	!number
+read	+>	GGFM	!number
+read	# .z	FM9 .PR"z"	!number
+read	< +0$	9D$G99	!number
+read	9-	SD	!overflow
+read	-#	FMth99	!number
+read	5--$99	"x"9GL	!number
+read	-#.###$	0.909$	!number
+read	.####	FMS,D9090	!number
+read	$0<	FMB9	!number
+read	 é<.###>	 é.9999PR	!number
+read	é  .## $	é .90PR$	!number
+read	5	GPLDPL 9PR	!cannot use "PR" and "S"/"PL"/"MI"/"SG" together
+read	20.5	SMISGPRth	!cannot use "S" and "MI" together
+read	$ 2+<5,,	V	!number
+read	<x19 	LL9PLD	!overflow
+read	<	th,"x"	!number
+read	+	MIFMMIVPL$,	!number
+read	#.#-	9.9MI	!number
+read	-##	th9V9	!number
+read	9.9-.	FMSGVFM. 	!cannot use "V" and decimal point together
+read	x5$	9MIMIMI	!number
+read	-#,	9,	!number
+read	,2x	GPL	!number
+read	.x 5>$	PL	!number
+read	12345	"x"99D99	!overflow
+read	-#$  #	0$ L9	!number
+read	<	.FM	!number
+read	<-1 	 	!number
+read	.+2,	SG"x"D	!number
+read	<#,.>	FM0G.PR	!number
+read	 .1+9010	thSG"x"	!number
+read	.##+	V00S	!number
+read	-	 990S,	!number
+read	-#	FMS9	!number
+read	1x5.1	.SG9DPR	!multiple decimal points
+read	 ST+ - 	9TH9-9	!number
+read	 ,	"x"	!number
+read	-#.###	FM9D909	!number
+read		FMS	!number
+read	x<9.-2	9$SGSG 	!number
+read	#.#	FM9,th.09PR	!number
+read	  x-0++	99"x"-0SG	!number
+read	-##,.##	99,.99	!number
+read	a,9#.####	"a,9"0FM.9999TH	!number
+read	-#	G9PL	!number
+read	 ###	099TH	!number
+read	 #$ #+	L0$MI9PL	!number
+read	291x25	thPRFM$PR	!number
+read	 ###	90D0	!number
+read	#+x.#	FM9PL.09MI	!number
+read	1x0 1	$DGGS	!number
+read	+x-#.#	PL"x"-9.9FMTH	!number
+read	  .##1 >	,D09PR	!number
+read	.x9	MIV9.0D9	!cannot use "V" and decimal point together
+read	+	thPRPLS	!cannot use "S" and "PL"/"MI"/"SG"/"PR" together
+read	-#	SG0	!number
+read	2	PLB.99	!overflow
+read	x# .##	"x"9FMLD900TH	!number
+read	-,. 2-.-	thL9Gth	!number
+read	$<5+<,55	.$,0$PL	!overflow
+read	1.-	FM.S	!overflow
+read	,90	"x"0.,"x"	!overflow
+read	z ##,9-	"z"09"a,9"-	!number
+read	é	Gé	!number
+read		FM	!number
+read	+-$#x	0"x"V	!number
+read	#	FM9V	!number
+read	+0	L	!number
+read	99	FM,-.9	!overflow
+read	+  -2,	PL90,	!number
+read	-#.	S0.9FM	!number
+read	9999	FM"x"	!number
+read	, ++0,x	S99,"x"D	!number
+read	.9	G	!number
+read	 ##>.	99D	!number
+read	100	FMSG$	!number
+read	##	,thFM99	!number
+read	z	"z"FM	!number
+read	5$>9+5	V.SG9,.	!cannot use "V" and decimal point together
+read	#.#+#	0D9SG9	!number
+read	-2+0$x1.	,thSFMPL	!cannot use "S" and "PL" together
+read	###+	th999SFM	!number
+read	  #	MI9	!number
+read		9PRFM	!number
+read	<x-2	9	!number
+read	#.##	9.99	!number
+read	12.50	S9th9,FM9	12
+numeric	-0.001	VDFM	!cannot use "V" and decimal point together
+double	538.5	09THth90D99	 0538.50
+read	x 1	MIMIL	!number
+double	6.658	FM909.999999999999999990099PR	06.65800000000000
+double	272.74582	909.9999999999909S	272.745820000000+
+double	0.002212	999.9999999999090S	   .0022120000000+
+double	2.73	FM0990.999999999999999990PR	0002.73000000000000
+double	427.0625	9999999999900.009S	          427.062+
+double	-5.612	999999999999909.99999999999999999990PR	             <05.61200000000000>
+double	1030.5	9009.9999999999999099S	1030.50000000000+
+double	-6013786154510.053	999999999999999.9909S	  6013786154510.05-
+double	-2027.5	9999,9.999999999909S	 202,7.50000000000-
+double	-40285523638399.44	99999999999909.99PR	<40285523638399.4>
+double	-0.31081681035640685	009.9999999999999999909PR	<000.31081681035641>
+double	-206.4	999999999999999.9999S	            206.4000-
+double	385.2	999999999909,99.999PR	           03,85.200 
+double	-180.0	FM9099.9999999999900PR	<180.000000000000>
+double	-3639.0	9999999.999999999999999S	   3639.00000000000-
+double	0	9999999999.99999999S	          .00000000+
+double	-0.005194	99.9999999999999999999PR	  <.00519400000000>
+double	-138.05	9009.999999999999PR	 <138.050000000000>
+double	-636.5	9999999999990090.9PR	            <0636.5>
+double	1e-300	99999999999990999.9999S	             0000.0000+
+double	0.0	0.999999999990999PR	 0.00000000000000 
+double	Infinity	FM9é0MI9thD999999999999999	#é##.#######
+double	-Infinity	FMPL09G.99999990990	-##,.#######
+double	Infinity	0.999999999999999999	 #.#######
+double	Infinity	,,SD99999999FM9	.#######+
+double	Infinity	9$-.9999999999909S	#$-.#######+
+double	-Infinity	FM0éD99999999999999999999	-#é.#######
+double	Infinity	909THD999999999999999	 ###.#######
+double	Infinity	9 9D999999990	 # #.#######
+double	Infinity	0B90é.99999999999999999999	 ###é.#######
+double	-Infinity	099TH.9999999999999999999	-###.#######
+double	-84.6	9999990,99.999999999999999FM990S	0,84.6000000000000-
+double	739991.781670639	999999 $9.9999999999999"z"99S	 73999 $1.781670639+z
+double	-1.25	9.99999999999999"x"9999PR	<1.25000000000000>x
+double	-1.25	9.99999999999999"x"9999"y"PR	<1.25000000000000>xy
+double	-1.25	9.99999999999999"x"9999S	1.25000000000000-x
+double	-123.5	999.9999999999"x"99999"y"99S	123.5000000000x00-y
+read	12	9RN	!number
+read	x	9brn	!number
+bigint	1	RN9b	              I
+read	12	9RN9	!number
+read	M-	RN99	-1000
+read	71	rn9b	!number
+read		0beeee	!"EEEE" not supported for input
+bigint	1	99bRN	              I
+read	 a	RN9B	!number
+read	M+1	RN9	!overflow
+read		9bSPRN	!number
+read	d	RN 9b	500
+read	XIV1	RN9	!overflow
+read	XIV-	RN9	-14
+read	12 9	9RN	!number
+bigint	-1	 9RNb	 ###############
+read	a	RN99,B	!number
+bigint	0	TH9RNb	###############
+read	0	0BEEEE	!"EEEE" not supported for input
+read	a59	99RN	!number
+bigint	-1	99bRN	###############
+bigint	21	99RNb	            XXI
+bigint	-1	9BRN 	############### 
+read	XIV 1	RN9	!overflow
+read	12XIV	9RN	!number
+read	XIV1	9RN9	!overflow
+read	XIV-	9RN9	-4
+read	12 9	9RN9	!number
+read	XIV1	RNL9	!overflow
+read	XIV-	RNL9	-14
+read	1x9	9G9RN	!number
+read	XIV1	RN,9	!overflow
+read	XIV-	RN,9	-14
+read	S7	99LbRN	7
+bigint	0	FMrn99b	###############
+read	XIV	C9brn	4
+numeric	56	FM9RNB	LVI
+read	03	9SPRN,	!number
+numeric	-6	rn,99B	############### 
+read	15+	RN,9B	!number
+read	5	99rnBFM	5
+read	5	RN99thb	!number
+read	x	99bRNth	!number
+read	355.	99rn	!number
+bigint	1	0b.eeee	 1e+00
+double	0	TH99bRN	###############
+read	99	,9bRNL	!number
+read	XIVa1	RN99	!overflow
+read	XIV.5	RN99	!overflow
+read	XIV,1	RN99	!overflow
+read	12IIII	9RN	!number
+read	XIV12	RN 9	!overflow
+read	XIV 1	RN 9	!overflow
+read	XIVa1	RN 9	!overflow
+read	XIV.5	RN 9	!overflow
+read	XIV,1	RN 9	!overflow
+read	XIV-5	RN 9	!overflow
+read	XIV 1	9RN9	!overflow
+read	12XIV	9RN9	!number
+read	1x9	99RN99	!number
+read	XIV 1	RNL9	!overflow
+read	XIVa1	RNL9	!overflow
+read	12 9	9G9RN	!number
+read	XIV 1	RN,9	!overflow
+read	XIV,1	RN,9	!overflow
+read	XIV12	RNx9	!overflow
+read	XIV 1	RNx9	!overflow
+read	XIVa1	RNx9	!overflow
+read	XIV.5	RNx9	!overflow
+read	XIV,1	RNx9	!overflow
+read	XIV-5	RNx9	!overflow
+bigint	1234	9BCRN	       MCCXXXIV
+numeric	2.1	RNL99B	             II 
+read	H	9CBBEEEE	!"EEEE" not supported for input
+read	x95	9RNbRN	!cannot use "RN" twice
+read	32	9rnSP, 	!number
+bigint	0	0Btheeee	 0e+00
+numeric	0.5	9RN bL	              I  
+read	 5-x	9RN9L	!number
+read	224	9bRNth	!number
+numeric	9	L99bEEEE	 9e+00
+read		99FMrnbTH	!number
+read	XIV	9RNBSP	4
+numeric	22	9LbEEEE	 2e+01
+numeric	0	9beeee0,	!"EEEE" must be the last pattern used
+read	512	th99RN	!number
+read	4	9999,RNB	4
+bigint	21	9"x"RNB	x            XXI
+read	T820	99RNL	!number
+double	2	RN 99Brn	!cannot use "RN" twice
+read	+	FM9BFMRN	!number
+read	71-<	9RNLB	!number
+read	€	9B,Ceeee	!"EEEE" not supported for input
+read	2-	99bEEEE	!"EEEE" not supported for input
+read	4428	99RNL	!number
+double	0.9	9BEEEE	 9e-01
+numeric	093	9b99RN	          XCIII
+numeric	9.5	RN9BTH	              X
+read	538é	99LRN	!number
+numeric	955	9CCRNb	           CMLV
+bigint	12	9RNBTHC	            XII
+read	749t2	99rn	!number
+read	12IIII	9RN9	!number
+read	XIV1	RN99FM	!overflow
+read	XIV-	RN99FM	-14
+numeric	0.7	0BEEEE0	!"EEEE" must be the last pattern used
+read	95XIV	9rnSP	!number
+read	-tHS	RNTH9b	!number
+bigint	12	0thBEEEE	 1e+01
+read	+x a	0BEEEE	!"EEEE" not supported for input
+numeric	86.2	9BB RN	          LXXXVI
+read	- +	99,BRN 	!number
+double	-0.24	99bRN	###############
+numeric	39	99"x"Brn	x          xxxix
+bigint	21	rn99"x"b	            xxix
+double	9.5	9rn,bSP	              x 
+read	-121x-	9RNB	!number
+read	74T6	9RNBSP	!number
+bigint	12	,99RNbFM	XII
+numeric	59.5	RN9 BB	             LX 
+bigint	21	9999 RNb	             XXI
+read	VX	9B99eeee	!"EEEE" not supported for input
+bigint	1	99FMbrnRN	!cannot use "RN" twice
+numeric	9	99B0LEEEE	 9e+00
+read	3h389	FM9rn	!number
+numeric	0.2	RN99B9C	###############
+read	7I06	99CRN9	!number
+double	1e30	rn99BB	###############
+numeric	5.82	99LrnB	              vi
+read	x 12	99RNFM	!number
+double	04	rn99BBSP	             iv
+read	XIVa1	99RN99	!overflow
+read	XIV.5	99RN99	!overflow
+read	XIV,1	99RN99	!overflow
+read	12IIII	9G9RN	!number
+read	XIV 1	RN99FM	!overflow
+read	XIVa1	RN99FM	!overflow
+read	XIV.5	RN99FM	!overflow
+read	XIV,1	RN99FM	!overflow
+read	M94M	RN99 B,	!overflow
+read	.IIII	0RNRNb	!"RN" is incompatible with other formats
+read	MMMDCCCLXXXVIII  Miv	S,b	!number
+read	M 9	BL	!number
+numeric	058	9TH	 #
+numeric	9.5	L9RN	               X
+numeric	-0.051	RNCEEEE"x"S	!"EEEE" is incompatible with other formats
+read		9b	!number
+numeric	7.39	RNth TH	            VII 
+bigint	-1	RN	###############
+numeric	9.0	b99EEEERN	!"EEEE" is incompatible with other formats
+bigint	12	99EEEERNRNrn	!"EEEE" must be the last pattern used
+numeric	-5.092	L Bthb	  
+numeric	5.5	EEEERNSBRN	!"EEEE" must be the last pattern used
+double	0.76	RNMIBrn	!"RN" is incompatible with other formats
+read	8+	bRNth0	!"RN" is incompatible with other formats
+read	M85H7-73rt	THC	!number
+numeric	500450091.5529	0RN, th	!"RN" is incompatible with other formats
+read	2010650	99bthSP	20
+read	9XIV	thEEEEb9999	!"EEEE" must be the last pattern used
+bigint	12	S9eeeeB	!"EEEE" is incompatible with other formats
+numeric	299.5910	rn	            ccc
+read	I81440S.	MIEEEEthB	!"EEEE" is incompatible with other formats
+read	09	TH	!number
+bigint	9223372036854775807	b	
+read	.iv	RN	!number
+double	97	0EEEE99thS	!"EEEE" must be the last pattern used
+read	83xn9S324	thFMBRN	!"RN" is incompatible with other formats
+read	n$ 9	BRN 	!"RN" is incompatible with other formats
+double	95.0	b,0eeee	!"EEEE" is incompatible with other formats
+bigint	99999	099bTHRN	!"RN" is incompatible with other formats
+read	a12	eeee"x"RN	!"EEEE" must be the last pattern used
+numeric	599	,CMIb	  
+double	-0.55	RNTHTH99	###############
+bigint	21	CRNTH9	            XXI
+read	xa	B	!number
+numeric	7.09	eeee.theeeeSP	!"EEEE" must be the last pattern used
+numeric	43518.0	 RN 	 ############### 
+double	-50950	Lth99LSP	 -## 
+numeric	-49004950039524.49135	RNBrnRN99	!"RN" is incompatible with other formats
+bigint	9223372036854775807	RNrn"x"Crn	!cannot use "RN" twice
+numeric	0.08	EEEERN"x"S	!"EEEE" must be the last pattern used
+read	1..MMMDCCCLXXXVIII	RNSPRNEEEE	!cannot use "RN" twice
+read	120	LRNC	!number
+numeric	-10.6	.THRNrn	!"RN" is incompatible with other formats
+read	7X1M	B	!number
+read	-a	eeeern	!"EEEE" must be the last pattern used
+read	S 	,RNS9.	!"RN" is incompatible with other formats
+double	-94359050300.8	 eeeeb	!"EEEE" must be the last pattern used
+read	XIVa	RN 9	14
+double	0.5076	thCMI9"x"	st 1x
+read	XIV.5	9G9RN	5
+double	-5852.593555	.L99RN	!"RN" is incompatible with other formats
+read	+iv9	rn	!number
+numeric	0.999	 RNSP	               I
+numeric	80.470	th"x".th"x"	x .x
+double	905	0b	 #
+read	iv	99RNthRN	!cannot use "RN" twice
+numeric	077760915740598500.706	MIB9 SP	 # 
+double	0.5	RN	###############
+numeric	-9	,BRNSMI	!"RN" is incompatible with other formats
